@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# New experiments of the revision: zero-sum attack and detector-gated adversary, synthetic and public-history probes.
+# New experiments of the revision: zero-sum attack (R2#2) and detector-gated adversary (R1#13, R2#3, R3#1), synthetic and public-history probes.
 cd "$(dirname "$(readlink -f "$0")")/src"; PY=${PY:-/venv/main/bin/python}; declare -A CH=([metr_la]=40 [pemsd7m]=32 [pems_bay]=24)
 M=fedavg,median,fltrust,probe2,probe2_fl; S=0,1,2,3,4
 for DS in metr_la pems_bay pemsd7m; do C="--dataset $DS --norm 1 --delta $DK --tau $TK --chunk ${CH[$DS]} --seeds $S"

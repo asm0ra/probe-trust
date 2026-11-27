@@ -1,4 +1,4 @@
-# Revision 1 (work in progress)
+# Revision 1
 
 Code and raw results added while revising the manuscript. The files outside this folder describe the earlier version.
 
@@ -16,5 +16,9 @@ Code and raw results added while revising the manuscript. The files outside this
 | `llm_rerun/` | repeated runs: prompts, raw answers, model hashes and settings (`manifest.json`) |
 | `strong/` | cross-silo residual STGCN and persistence-anchored GRU: code, raw runs, per-sensor error sums |
 | `empirics/` | rule violations on real traffic, event definitions, crash-record comparison, proposition, cost |
+| `results/` | recomputed main grid of the GRU simulator with the per-step score, one JSON line per run; thresholds delta=0.5 sigma, tau=0.1 sigma except in the sensitivity and threshold-selection files |
+| `paper/` | `make_tables.py` (rows of the revised GRU-simulator tables, text numbers) and `make_figs.py` (three figures); both read `../results/` |
 
-The recomputed main grid is not in this folder yet; it will be added when the runs finish. Datasets, model files and downloaded crash records are not redistributed. Scripts were collected from separate working directories; some expect the datasets under `../data/` or a copy of `data.py` and `h1_v6.py` from `src/`, and have not been re-run from a clean checkout.
+During the recomputation the root-quality block was first run with the wrong thresholds (a threshold file on the server had been overwritten); those runs were discarded and the block was repeated with the thresholds of the main grid. `run_redo.sh` and `run_rootweak.sh` show the corrected launch.
+
+Datasets, model files and downloaded crash records are not redistributed. Scripts were collected from separate working directories; some expect the datasets under `../data/` or a copy of `data.py` and `h1_v6.py` from `src/`, and have not been re-run from a clean checkout.

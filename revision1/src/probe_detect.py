@@ -1,4 +1,4 @@
-"""Detectability test: can a classifier tell the server's probes from real windows? (If yes, an attacker can behave honestly on probes and harm on real data.)
+"""Reviewer test: can a classifier tell the server's probes from real windows? (If yes, an attacker can behave honestly on probes and harm on real data.)
 Real windows: from the training part (to train the detector) and the test part (to evaluate), separately "matched range" (last speed in the probe range) and "all windows".
 Probes: make_probes / make_probes_free with norm=True (as in the paper), or PT_PROBEGEN=same / borrow (probes from real windows)."""
 import sys, json, numpy as np, torch
