@@ -22,3 +22,20 @@ Code and raw results added while revising the manuscript. The files outside this
 During the recomputation the root-quality block was first run with the wrong thresholds (a threshold file on the server had been overwritten); those runs were discarded and the block was repeated with the thresholds of the main grid. `run_redo.sh` and `run_rootweak.sh` show the corrected launch.
 
 Datasets, model files and downloaded crash records are not redistributed. Scripts were collected from separate working directories; some expect the datasets under `../data/` or a copy of `data.py` and `h1_v6.py` from `src/`, and have not been re-run from a clean checkout.
+
+## Scripts and tables
+
+Table numbers refer to the revised manuscript.
+
+| Tables / figures | Script |
+|---|---|
+| Tables 3, 4, 6-16, 18-22 | `paper/make_tables.py` (from `results/`) |
+| Table 5 | `paper/paired.py` (from `results/`) |
+| Table 17 (probe detectability; unchanged) | `src/probe_detect.py` |
+| Figures 1-3 | `paper/make_figs.py` (from `results/`) |
+| Figure 4, Tables 28-33, S1-S6 | `llm_scoring/` (`make_tables.py`, `make_fig.py`), repeated runs in `llm_rerun/` |
+| Tables 23-24, S7-S14 | `strong/` (`report.py`, `compact.py`, `extra_report.py`) |
+| Table 2 | `empirics/an_proposition.py` |
+| Tables 25-27, S15-S18 | `empirics/` (`an_violations.py`, `an_harm.py`, `an_events.py`, `an_incidents.py`, `an_timing.py`, `make_tables.py`) |
+
+Paths: the simulator expects the traffic datasets under `data/` next to `src/` (see `src/data.py`). The LLM scripts read the cached answers in `../agentic/` and `llm_rerun/`; model weights are identified by hashes in `llm_rerun/manifest.json`.
