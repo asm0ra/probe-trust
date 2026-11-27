@@ -1,0 +1,12 @@
+Qwen3-30B                          max |reproduced - stored| = 8.44e-14
+Mistral-7B                         max |reproduced - stored| = 6.57e-14
+Llama-3.1-8B                       max |reproduced - stored| = 2.31e-14
+Gemma-2-9B*                        max |reproduced - stored| = 1.71e-13
+Qwen2.5-14B                        max |reproduced - stored| = 1.42e-13
+Phi-4 (14B)                        max |reproduced - stored| = 1.14e-13
+Mistral-Nemo-12B*                  max |reproduced - stored| = 1.14e-13
+Gemma-2-27B                        max |reproduced - stored| = 1.71e-13
+Qwen3-30B (weak)                   max |reproduced - stored| = 3.91e-14
+Gemma-2-9B (no added sentence)     max |reproduced - stored| = 0.00e+00
+of them undefined (NaN) in both the stored summary and the reproduction: 76 (all in Gemma-2-9B without the added sentence)
+compared harm values: 654; worst absolute difference: 1.71e-13

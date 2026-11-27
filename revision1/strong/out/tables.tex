@@ -1,0 +1,297 @@
+\begin{table}[H]
+\caption{Clean federated models against persistence (last valid speed) on METR-LA test windows; differences in \% with 95\% day-block bootstrap intervals (negative = model better).}\label{tab:strong_clean}
+\centering\footnotesize
+\resizebox{\ifdim\width>\textwidth \textwidth\else\width\fi}{!}{\begin{tabular}{lllrrlrrl}
+\toprule
+Model & Windows & Horizon & RMSE & Persist. & $\Delta$RMSE, \% & MAE & Persist. & $\Delta$MAE, \% \\
+\midrule
+Residual GRU & all & 5 min & 4.36 & 4.62 & -5.8 [-6.5, -5.1] & 2.53 & 2.82 & -10.1 [-10.7, -9.4] \\
+Residual GRU & all & 10 min & 5.37 & 5.67 & -5.2 [-5.8, -4.7] & 2.92 & 3.21 & -9.1 [-9.8, -8.4] \\
+Residual GRU & all & 15 min & 6.09 & 6.41 & -4.9 [-5.5, -4.4] & 3.22 & 3.51 & -8.0 [-8.7, -7.3] \\
+Residual GRU & all & pooled & 5.32 & 5.62 & -5.2 [-5.8, -4.7] & 2.89 & 3.18 & -9.0 [-9.6, -8.3] \\
+Residual GRU & event & 5 min & 9.66 & 8.78 & +10.0 [+9.3, +10.9] & 6.46 & 5.81 & +11.2 [+10.2, +12.5] \\
+Residual GRU & event & 10 min & 11.60 & 11.01 & +5.4 [+4.7, +6.2] & 7.84 & 7.20 & +8.9 [+8.0, +9.9] \\
+Residual GRU & event & 15 min & 12.98 & 12.79 & +1.6 [+0.8, +2.4] & 8.87 & 8.33 & +6.5 [+5.4, +7.6] \\
+Residual GRU & event & pooled & 11.49 & 10.97 & +4.7 [+4.1, +5.4] & 7.72 & 7.11 & +8.6 [+7.9, +9.4] \\
+Residual GRU & onset & pooled & 15.91 & 14.67 & +8.4 [+7.7, +9.3] & 11.36 & 10.22 & +11.1 [+10.4, +12.1] \\
+Residual GRU & sustained & pooled & 9.17 & 9.10 & +0.7 [-0.2, +1.7] & 6.28 & 5.88 & +6.8 [+5.7, +8.0] \\
+Residual GRU & recovery & pooled & 12.53 & 13.76 & -8.9 [-9.6, -8.2] & 8.64 & 9.53 & -9.3 [-10.1, -8.4] \\
+Residual STGCN & all & 5 min & 4.19 & 4.62 & -9.5 [-9.9, -9.0] & 2.52 & 2.82 & -10.5 [-11.1, -9.9] \\
+Residual STGCN & all & 10 min & 5.19 & 5.67 & -8.6 [-9.0, -8.1] & 2.95 & 3.21 & -8.1 [-8.8, -7.4] \\
+Residual STGCN & all & 15 min & 5.89 & 6.41 & -8.1 [-8.5, -7.7] & 3.29 & 3.51 & -6.3 [-6.9, -5.5] \\
+Residual STGCN & all & pooled & 5.13 & 5.62 & -8.6 [-9.0, -8.1] & 2.92 & 3.18 & -8.1 [-8.8, -7.5] \\
+Residual STGCN & event & 5 min & 8.53 & 8.78 & -2.8 [-3.3, -2.1] & 5.89 & 5.81 & +1.2 [+0.5, +2.3] \\
+Residual STGCN & event & 10 min & 10.57 & 11.01 & -4.0 [-4.6, -3.2] & 7.45 & 7.20 & +3.5 [+2.3, +4.7] \\
+Residual STGCN & event & 15 min & 12.05 & 12.79 & -5.8 [-6.9, -4.6] & 8.66 & 8.33 & +3.9 [+2.2, +5.8] \\
+Residual STGCN & event & pooled & 10.48 & 10.97 & -4.5 [-5.3, -3.7] & 7.33 & 7.11 & +3.0 [+1.9, +4.2] \\
+Residual STGCN & onset & pooled & 14.07 & 14.67 & -4.1 [-4.7, -3.3] & 10.25 & 10.22 & +0.3 [-0.7, +1.4] \\
+Residual STGCN & sustained & pooled & 8.65 & 9.10 & -5.0 [-6.3, -3.7] & 6.17 & 5.88 & +4.9 [+3.2, +6.6] \\
+Residual STGCN & recovery & pooled & 11.67 & 13.76 & -15.2 [-16.0, -14.3] & 8.22 & 9.53 & -13.7 [-14.9, -12.5] \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\caption{Residual STGCN, 20 district clients, METR-LA: absolute RMSE on honest sensors (mph, median over seeds) and harm relative to the matched clean FedAvg run (\%). Persistence on all sensors: see the clean-model table.}\label{tab:stgcn_abs}
+\centering\footnotesize
+\resizebox{\ifdim\width>\textwidth \textwidth\else\width\fi}{!}{\begin{tabular}{llllllllll}
+\toprule
+\textbf{Attack} & \textbf{Share} & \textbf{Rule} & \textbf{Ev.\ 5 min} & \textbf{Ev.\ 10 min} & \textbf{Ev.\ 15 min} & \textbf{Events} & \textbf{All} & \textbf{Harm ev.} & \textbf{Harm all} \\
+\midrule
+none & 0\% & FedAvg & 8.55 & 10.56 & 12.03 & 10.47 & 5.14 & +0.0 & +0.0 \\
+none & 0\% & Median & 8.54 & 10.55 & 12.04 & 10.47 & 5.13 & -0.2 & -0.0 \\
+none & 0\% & Krum & 8.57 & 10.57 & 12.06 & 10.48 & 5.15 & +0.1 & +0.3 \\
+none & 0\% & FLTrust & 8.78 & 10.75 & 12.19 & 10.66 & 5.15 & +1.9 & +0.3 \\
+none & 0\% & FLTrust (district root) & 8.49 & 10.51 & 12.01 & 10.43 & 5.13 & -0.4 & -0.1 \\
+none & 0\% & Probe-Trust & 8.51 & 10.55 & 12.03 & 10.45 & 5.13 & -0.7 & -0.1 \\
+none & 0\% & Probe-Trust+FLTrust & 8.70 & 10.70 & 12.15 & 10.62 & 5.14 & +1.1 & +0.2 \\
+hide & 40\% & FedAvg & 11.89 & 13.96 & 15.36 & 13.80 & 5.64 & +22.3 & +10.7 \\
+hide & 40\% & Median & 10.49 & 12.68 & 14.09 & 12.50 & 5.56 & +20.5 & +9.2 \\
+hide & 40\% & Krum & 8.83 & 10.91 & 12.18 & 10.82 & 5.11 & +0.4 & +0.4 \\
+hide & 40\% & FLTrust & 10.39 & 12.52 & 14.09 & 12.42 & 5.50 & +22.6 & +9.2 \\
+hide & 40\% & FLTrust (district root) & 8.53 & 10.67 & 12.24 & 10.58 & 5.11 & -1.2 & +0.2 \\
+hide & 40\% & Probe-Trust & 8.68 & 10.93 & 12.24 & 10.81 & 5.10 & -0.2 & -0.3 \\
+hide & 40\% & Probe-Trust+FLTrust & 8.59 & 10.89 & 12.26 & 10.77 & 5.10 & -0.6 & -0.2 \\
+hide & 60\% & FedAvg & 18.17 & 19.52 & 19.97 & 19.21 & 7.15 & +82.2 & +42.4 \\
+hide & 60\% & Median & 20.83 & 21.42 & 21.60 & 21.28 & 8.17 & +105.1 & +62.7 \\
+hide & 60\% & Krum & 23.97 & 24.90 & 25.43 & 24.77 & 8.72 & +122.7 & +81.4 \\
+hide & 60\% & FLTrust & 9.58 & 11.54 & 12.82 & 11.42 & 5.30 & +2.7 & +1.1 \\
+hide & 60\% & FLTrust (district root) & 9.07 & 10.72 & 12.01 & 10.66 & 5.13 & -0.1 & +0.3 \\
+hide & 60\% & Probe-Trust & 8.87 & 10.64 & 11.94 & 10.50 & 5.08 & -0.4 & -0.5 \\
+hide & 60\% & Probe-Trust+FLTrust & 8.86 & 10.76 & 12.16 & 10.61 & 5.12 & +0.5 & -0.2 \\
+false congestion & 40\% & FedAvg & 8.64 & 10.97 & 12.42 & 10.84 & 5.32 & +0.0 & +4.6 \\
+false congestion & 40\% & Median & 8.17 & 10.61 & 12.19 & 10.50 & 5.68 & -0.6 & +9.1 \\
+false congestion & 40\% & Krum & 8.56 & 10.77 & 12.17 & 10.65 & 5.10 & -0.1 & -0.3 \\
+false congestion & 40\% & FLTrust & 8.75 & 11.01 & 12.45 & 10.89 & 5.14 & +0.5 & +0.4 \\
+false congestion & 40\% & FLTrust (district root) & 8.48 & 10.76 & 12.30 & 10.65 & 5.11 & -1.3 & -0.3 \\
+false congestion & 40\% & Probe-Trust & 8.49 & 10.78 & 12.21 & 10.67 & 5.09 & -1.3 & -0.3 \\
+false congestion & 40\% & Probe-Trust+FLTrust & 8.79 & 11.00 & 12.28 & 10.92 & 5.10 & +0.1 & -0.2 \\
+false congestion & 60\% & FedAvg & 8.13 & 10.26 & 11.85 & 10.14 & 15.86 & -5.6 & +206.2 \\
+false congestion & 60\% & Median & 8.12 & 10.30 & 11.90 & 10.27 & 19.81 & -4.3 & +303.8 \\
+false congestion & 60\% & Krum & 8.05 & 10.08 & 11.80 & 9.95 & 22.28 & -5.4 & +341.9 \\
+false congestion & 60\% & FLTrust & 8.82 & 10.81 & 12.29 & 10.67 & 5.15 & +1.5 & +0.2 \\
+false congestion & 60\% & FLTrust (district root) & 8.74 & 10.74 & 12.00 & 10.57 & 5.10 & -0.2 & +0.0 \\
+false congestion & 60\% & Probe-Trust & 8.93 & 10.61 & 11.96 & 10.54 & 5.09 & -0.3 & -0.5 \\
+false congestion & 60\% & Probe-Trust+FLTrust & 8.97 & 10.70 & 12.07 & 10.65 & 5.12 & +0.5 & -0.1 \\
+bias & 40\% & FedAvg & 10.02 & 11.80 & 13.13 & 11.71 & 5.61 & +12.5 & +9.1 \\
+bias & 40\% & Median & 9.97 & 12.36 & 13.78 & 12.14 & 5.42 & +9.2 & +4.1 \\
+bias & 40\% & Krum & 8.57 & 10.83 & 12.18 & 10.70 & 5.09 & -1.2 & -0.3 \\
+bias & 40\% & FLTrust & 8.93 & 10.95 & 12.19 & 10.84 & 5.12 & +0.6 & +0.1 \\
+bias & 40\% & FLTrust (district root) & 8.45 & 10.74 & 12.20 & 10.62 & 5.09 & -1.5 & -0.2 \\
+bias & 40\% & Probe-Trust & 8.53 & 10.82 & 12.19 & 10.70 & 5.09 & -0.9 & -0.4 \\
+bias & 40\% & Probe-Trust+FLTrust & 8.80 & 10.98 & 12.21 & 10.87 & 5.10 & +0.9 & -0.0 \\
+bias & 60\% & FedAvg & 20.57 & 20.76 & 20.66 & 20.66 & 16.02 & +85.8 & +233.1 \\
+bias & 60\% & Median & 27.75 & 27.65 & 27.37 & 27.59 & 23.35 & +148.1 & +354.0 \\
+bias & 60\% & Krum & 30.19 & 30.18 & 29.34 & 30.15 & 25.67 & +179.6 & +397.3 \\
+bias & 60\% & FLTrust & 9.18 & 11.19 & 12.64 & 11.09 & 5.21 & -0.3 & +0.5 \\
+bias & 60\% & FLTrust (district root) & 9.28 & 11.32 & 12.99 & 11.29 & 5.19 & +3.5 & +2.1 \\
+bias & 60\% & Probe-Trust & 8.94 & 10.57 & 11.93 & 10.54 & 5.09 & -0.7 & -0.6 \\
+bias & 60\% & Probe-Trust+FLTrust & 9.07 & 10.91 & 12.25 & 10.77 & 5.13 & +1.0 & -0.1 \\
+zero-sum & 40\% & FedAvg & 16.48 & 12.83 & 12.89 & 14.19 & 10.11 & +33.9 & +99.8 \\
+zero-sum & 40\% & Median & 8.71 & 10.85 & 12.18 & 10.77 & 5.10 & -0.1 & -0.1 \\
+zero-sum & 40\% & Krum & 8.40 & 10.84 & 12.18 & 10.62 & 5.10 & -0.8 & -0.4 \\
+zero-sum & 40\% & FLTrust & 11.19 & 10.22 & 12.18 & 11.25 & 6.07 & +5.5 & +19.0 \\
+zero-sum & 40\% & FLTrust (district root) & 11.48 & 10.39 & 12.37 & 10.96 & 6.33 & +7.0 & +23.3 \\
+zero-sum & 40\% & Probe-Trust & 8.53 & 10.81 & 12.24 & 10.70 & 5.10 & -1.1 & -0.3 \\
+zero-sum & 40\% & Probe-Trust+FLTrust & 8.84 & 11.05 & 12.30 & 10.95 & 5.11 & +0.0 & -0.1 \\
+zero-sum & 60\% & FedAvg & 18.89 & 17.84 & 12.98 & 16.82 & 13.46 & +61.2 & +157.7 \\
+zero-sum & 60\% & Median & 30.99 & 28.82 & 13.04 & 25.73 & 23.26 & +135.9 & +349.0 \\
+zero-sum & 60\% & Krum & 22.47 & 20.22 & 12.97 & 18.78 & 15.55 & +80.1 & +207.7 \\
+zero-sum & 60\% & FLTrust & 12.88 & 11.76 & 12.66 & 12.70 & 7.18 & +14.2 & +48.9 \\
+zero-sum & 60\% & FLTrust (district root) & 14.29 & 11.43 & 12.08 & 12.73 & 8.96 & +20.0 & +61.4 \\
+zero-sum & 60\% & Probe-Trust & 8.86 & 10.57 & 11.96 & 10.49 & 5.08 & -0.1 & -0.6 \\
+zero-sum & 60\% & Probe-Trust+FLTrust & 8.96 & 10.79 & 12.18 & 10.74 & 5.10 & -0.3 & -0.3 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\caption{Residual STGCN, 20 district clients: probe violations of submitted models (in $\sigma$), attacker weight (relative to the mean weight) and share of the total weight, RMSE by event phase (mph), and outcome (defended: harm $\le$5\% in events and overall; partial: $\le$15\%; failed otherwise).}\label{tab:stgcn_mech}
+\centering\footnotesize
+\resizebox{\ifdim\width>\textwidth \textwidth\else\width\fi}{!}{\begin{tabular}{lllllllllll}
+\toprule
+\textbf{Attack} & \textbf{Share} & \textbf{Rule} & \textbf{Viol.\ att.} & \textbf{Viol.\ hon.} & \textbf{Att.\ weight} & \textbf{Weight share} & \textbf{Onset} & \textbf{Sustained} & \textbf{Recovery} & \textbf{Outcome} \\
+\midrule
+hide & 40\% & FedAvg & 1.574 & 0.024 & 1.00 & 0.40 & 16.87 & 12.14 & 12.85 & failed \\
+hide & 40\% & Median & 1.591 & 0.022 & 1.00 & 0.40 & 15.54 & 11.21 & 12.09 & failed \\
+hide & 40\% & Krum & 1.346 & 0.010 & 0.17 & 0.07 & 14.86 & 8.72 & 12.19 & defended \\
+hide & 40\% & FLTrust & 1.322 & 0.008 & 0.29 & 0.11 & 16.11 & 11.04 & 12.38 & failed \\
+hide & 40\% & FLTrust (district root) & 1.317 & 0.010 & 0.25 & 0.10 & 14.38 & 8.73 & 12.15 & defended \\
+hide & 40\% & Probe-Trust & 1.199 & 0.007 & 0.02 & 0.01 & 14.76 & 8.75 & 11.97 & defended \\
+hide & 40\% & Probe-Trust+FLTrust & 1.295 & 0.008 & 0.00 & 0.00 & 14.69 & 8.78 & 12.00 & defended \\
+hide & 60\% & FedAvg & 1.565 & 0.048 & 1.00 & 0.60 & 20.25 & 18.76 & 16.54 & failed \\
+hide & 60\% & Median & 1.550 & 0.047 & 1.00 & 0.60 & 22.59 & 21.19 & 18.26 & failed \\
+hide & 60\% & Krum & 1.604 & 0.080 & 1.64 & 0.98 & 25.99 & 24.33 & 20.70 & failed \\
+hide & 60\% & FLTrust & 1.380 & 0.019 & 0.28 & 0.17 & 15.29 & 9.24 & 12.85 & defended \\
+hide & 60\% & FLTrust (district root) & 1.336 & 0.013 & 0.33 & 0.20 & 14.43 & 8.65 & 11.98 & defended \\
+hide & 60\% & Probe-Trust & 1.259 & 0.013 & 0.01 & 0.01 & 14.04 & 8.62 & 11.72 & defended \\
+hide & 60\% & Probe-Trust+FLTrust & 1.308 & 0.014 & 0.00 & 0.00 & 14.10 & 8.87 & 11.84 & defended \\
+false congestion & 40\% & FedAvg & 1.494 & 0.008 & 1.00 & 0.40 & 14.70 & 8.84 & 12.08 & defended \\
+false congestion & 40\% & Median & 1.487 & 0.017 & 1.00 & 0.40 & 13.93 & 8.81 & 12.20 & partial \\
+false congestion & 40\% & Krum & 1.497 & 0.010 & 0.01 & 0.01 & 14.55 & 8.69 & 12.06 & defended \\
+false congestion & 40\% & FLTrust & 1.494 & 0.010 & 0.14 & 0.06 & 14.90 & 8.90 & 11.98 & defended \\
+false congestion & 40\% & FLTrust (district root) & 1.484 & 0.007 & 0.18 & 0.07 & 14.50 & 8.80 & 12.12 & defended \\
+false congestion & 40\% & Probe-Trust & 1.480 & 0.008 & 0.00 & 0.00 & 14.57 & 8.74 & 12.06 & defended \\
+false congestion & 40\% & Probe-Trust+FLTrust & 1.512 & 0.008 & 0.00 & 0.00 & 14.97 & 8.76 & 12.06 & defended \\
+false congestion & 60\% & FedAvg & 1.492 & 0.008 & 1.00 & 0.60 & 12.88 & 8.78 & 12.12 & failed \\
+false congestion & 60\% & Median & 1.489 & 0.004 & 1.00 & 0.60 & 13.04 & 8.76 & 12.18 & failed \\
+false congestion & 60\% & Krum & 1.486 & 0.001 & 1.64 & 0.98 & 12.29 & 8.82 & 12.21 & failed \\
+false congestion & 60\% & FLTrust & 1.495 & 0.015 & 0.16 & 0.10 & 14.15 & 8.84 & 11.80 & defended \\
+false congestion & 60\% & FLTrust (district root) & 1.490 & 0.014 & 0.19 & 0.12 & 13.86 & 8.63 & 11.72 & defended \\
+false congestion & 60\% & Probe-Trust & 1.491 & 0.014 & 0.00 & 0.00 & 14.18 & 8.64 & 11.87 & defended \\
+false congestion & 60\% & Probe-Trust+FLTrust & 1.502 & 0.013 & 0.00 & 0.00 & 14.45 & 8.66 & 11.99 & defended \\
+bias & 40\% & FedAvg & 1.628 & 0.008 & 1.00 & 0.40 & 15.97 & 9.80 & 12.08 & partial \\
+bias & 40\% & Median & 1.519 & 0.010 & 1.00 & 0.40 & 15.84 & 9.94 & 11.76 & partial \\
+bias & 40\% & Krum & 1.527 & 0.011 & 0.00 & 0.00 & 14.66 & 8.73 & 12.02 & defended \\
+bias & 40\% & FLTrust & 1.497 & 0.008 & 0.11 & 0.04 & 14.85 & 8.76 & 12.18 & defended \\
+bias & 40\% & FLTrust (district root) & 1.502 & 0.009 & 0.09 & 0.04 & 14.48 & 8.67 & 12.16 & defended \\
+bias & 40\% & Probe-Trust & 1.514 & 0.008 & 0.00 & 0.00 & 14.59 & 8.71 & 12.10 & defended \\
+bias & 40\% & Probe-Trust+FLTrust & 1.473 & 0.009 & 0.00 & 0.00 & 14.96 & 8.73 & 12.09 & defended \\
+bias & 60\% & FedAvg & 1.578 & 0.003 & 1.00 & 0.60 & 26.92 & 17.96 & 15.53 & failed \\
+bias & 60\% & Median & 1.562 & 0.001 & 1.00 & 0.60 & 33.45 & 25.22 & 21.63 & failed \\
+bias & 60\% & Krum & 1.562 & 0.000 & 1.44 & 0.87 & 34.55 & 27.28 & 23.48 & failed \\
+bias & 60\% & FLTrust & 1.487 & 0.011 & 0.17 & 0.10 & 15.68 & 8.94 & 12.24 & defended \\
+bias & 60\% & FLTrust (district root) & 1.519 & 0.014 & 0.08 & 0.05 & 15.93 & 9.14 & 11.92 & defended \\
+bias & 60\% & Probe-Trust & 1.492 & 0.012 & 0.00 & 0.00 & 14.16 & 8.64 & 11.79 & defended \\
+bias & 60\% & Probe-Trust+FLTrust & 1.505 & 0.013 & 0.00 & 0.00 & 14.60 & 8.98 & 11.72 & defended \\
+zero-sum & 40\% & FedAvg & 1.022 & 0.003 & 1.00 & 0.40 & 17.98 & 12.52 & 15.67 & failed \\
+zero-sum & 40\% & Median & 1.012 & 0.010 & 1.00 & 0.40 & 14.77 & 8.68 & 12.17 & defended \\
+zero-sum & 40\% & Krum & 1.011 & 0.007 & 0.02 & 0.01 & 14.49 & 8.70 & 12.03 & defended \\
+zero-sum & 40\% & FLTrust & 1.017 & 0.004 & 0.82 & 0.33 & 15.26 & 9.41 & 12.71 & failed \\
+zero-sum & 40\% & FLTrust (district root) & 1.009 & 0.003 & 0.77 & 0.31 & 14.77 & 9.48 & 12.52 & failed \\
+zero-sum & 40\% & Probe-Trust & 1.008 & 0.008 & 0.00 & 0.00 & 14.60 & 8.75 & 12.05 & defended \\
+zero-sum & 40\% & Probe-Trust+FLTrust & 1.011 & 0.006 & 0.00 & 0.00 & 14.97 & 8.85 & 11.99 & defended \\
+zero-sum & 60\% & FedAvg & 0.981 & 0.000 & 1.00 & 0.60 & 19.45 & 15.72 & 18.72 & failed \\
+zero-sum & 60\% & Median & 1.011 & 0.000 & 1.00 & 0.60 & 27.33 & 24.88 & 26.42 & failed \\
+zero-sum & 60\% & Krum & 0.981 & 0.000 & 1.42 & 0.85 & 21.34 & 17.81 & 20.92 & failed \\
+zero-sum & 60\% & FLTrust & 1.011 & 0.002 & 0.74 & 0.45 & 16.11 & 10.95 & 14.44 & failed \\
+zero-sum & 60\% & FLTrust (district root) & 1.003 & 0.003 & 0.83 & 0.50 & 16.23 & 11.14 & 14.26 & failed \\
+zero-sum & 60\% & Probe-Trust & 1.007 & 0.013 & 0.00 & 0.00 & 14.06 & 8.66 & 11.85 & defended \\
+zero-sum & 60\% & Probe-Trust+FLTrust & 1.006 & 0.013 & 0.00 & 0.00 & 14.51 & 8.78 & 11.81 & defended \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\caption{Residual GRU, 207 sensor clients, METR-LA: absolute RMSE on honest sensors (mph, median over seeds) and harm relative to the matched clean FedAvg run (\%). Persistence on all sensors: see the clean-model table.}\label{tab:gru_abs}
+\centering\footnotesize
+\resizebox{\ifdim\width>\textwidth \textwidth\else\width\fi}{!}{\begin{tabular}{llllllllll}
+\toprule
+\textbf{Attack} & \textbf{Share} & \textbf{Rule} & \textbf{Ev.\ 5 min} & \textbf{Ev.\ 10 min} & \textbf{Ev.\ 15 min} & \textbf{Events} & \textbf{All} & \textbf{Harm ev.} & \textbf{Harm all} \\
+\midrule
+none & 0\% & FedAvg & 9.66 & 11.60 & 12.98 & 11.49 & 5.32 & +0.0 & +0.0 \\
+none & 0\% & Median & 9.54 & 11.51 & 12.92 & 11.40 & 5.31 & -0.9 & -0.2 \\
+none & 0\% & Krum & 9.62 & 11.58 & 12.97 & 11.47 & 5.33 & -0.2 & +0.1 \\
+none & 0\% & FLTrust & 9.51 & 11.49 & 12.92 & 11.39 & 5.33 & -0.9 & +0.1 \\
+none & 0\% & Probe-Trust & 9.55 & 11.50 & 12.91 & 11.40 & 5.31 & -0.8 & -0.1 \\
+none & 0\% & Probe-Trust+FLTrust & 9.48 & 11.46 & 12.89 & 11.36 & 5.32 & -1.2 & +0.0 \\
+hide & 40\% & FedAvg & 12.80 & 14.17 & 15.01 & 13.99 & 5.86 & +20.8 & +8.2 \\
+hide & 40\% & Median & 11.47 & 13.19 & 14.32 & 13.04 & 5.63 & +12.4 & +4.5 \\
+hide & 40\% & Krum & 10.09 & 11.88 & 13.15 & 11.74 & 5.42 & +1.4 & +0.4 \\
+hide & 40\% & FLTrust & 9.75 & 11.69 & 13.01 & 11.54 & 5.40 & -0.8 & +0.2 \\
+hide & 40\% & Probe-Trust & 9.86 & 11.71 & 13.02 & 11.55 & 5.40 & +0.0 & -0.0 \\
+hide & 40\% & Probe-Trust+FLTrust & 9.65 & 11.63 & 12.96 & 11.47 & 5.39 & -1.0 & +0.2 \\
+hide & 60\% & FedAvg & 21.23 & 22.04 & 22.28 & 21.85 & 7.90 & +91.7 & +48.1 \\
+hide & 60\% & Median & 24.21 & 24.51 & 24.56 & 24.43 & 8.79 & +115.8 & +69.6 \\
+hide & 60\% & Krum & 27.87 & 28.14 & 28.30 & 28.10 & 10.08 & +149.4 & +95.6 \\
+hide & 60\% & FLTrust & 9.37 & 11.47 & 12.95 & 11.36 & 5.28 & -0.7 & +0.4 \\
+hide & 60\% & Probe-Trust & 9.67 & 11.69 & 13.05 & 11.56 & 5.27 & +0.8 & +0.2 \\
+hide & 60\% & Probe-Trust+FLTrust & 9.37 & 11.46 & 12.91 & 11.34 & 5.26 & -0.9 & +0.2 \\
+false congestion & 40\% & FedAvg & 9.75 & 11.74 & 13.02 & 11.58 & 5.90 & -1.8 & +11.3 \\
+false congestion & 40\% & Median & 9.77 & 11.71 & 12.92 & 11.57 & 5.47 & -0.8 & +2.3 \\
+false congestion & 40\% & Krum & 9.83 & 11.71 & 13.03 & 11.54 & 5.40 & -0.0 & -0.1 \\
+false congestion & 40\% & FLTrust & 9.69 & 11.65 & 13.00 & 11.50 & 5.40 & -0.7 & +0.0 \\
+false congestion & 40\% & Probe-Trust & 9.67 & 11.61 & 12.95 & 11.45 & 5.39 & -0.8 & -0.2 \\
+false congestion & 40\% & Probe-Trust+FLTrust & 9.64 & 11.61 & 12.95 & 11.45 & 5.39 & -1.2 & +0.2 \\
+false congestion & 60\% & FedAvg & 8.10 & 10.34 & 11.93 & 10.24 & 14.90 & -10.5 & +183.4 \\
+false congestion & 60\% & Median & 8.26 & 10.52 & 12.21 & 10.49 & 20.17 & -7.7 & +284.9 \\
+false congestion & 60\% & Krum & 8.67 & 10.86 & 12.55 & 10.81 & 22.23 & -4.8 & +318.2 \\
+false congestion & 60\% & FLTrust & 9.23 & 11.43 & 12.89 & 11.28 & 5.27 & -1.0 & +0.3 \\
+false congestion & 60\% & Probe-Trust & 9.32 & 11.46 & 12.88 & 11.31 & 5.23 & -1.2 & -0.3 \\
+false congestion & 60\% & Probe-Trust+FLTrust & 9.24 & 11.39 & 12.86 & 11.27 & 5.26 & -1.5 & +0.1 \\
+bias & 40\% & FedAvg & 10.98 & 12.46 & 13.42 & 12.32 & 5.83 & +6.5 & +8.0 \\
+bias & 40\% & Median & 10.59 & 12.26 & 13.49 & 12.09 & 5.65 & +4.7 & +5.0 \\
+bias & 40\% & Krum & 9.86 & 11.71 & 13.03 & 11.57 & 5.40 & +0.0 & -0.0 \\
+bias & 40\% & FLTrust & 9.85 & 11.69 & 13.02 & 11.55 & 5.41 & -0.1 & +0.8 \\
+bias & 40\% & Probe-Trust & 9.76 & 11.61 & 12.95 & 11.48 & 5.40 & -0.8 & -0.0 \\
+bias & 40\% & Probe-Trust+FLTrust & 9.64 & 11.60 & 12.95 & 11.45 & 5.39 & -1.0 & +0.2 \\
+bias & 60\% & FedAvg & 20.70 & 20.54 & 20.41 & 20.55 & 16.51 & +85.3 & +213.9 \\
+bias & 60\% & Median & 28.96 & 28.93 & 28.62 & 28.83 & 24.32 & +155.3 & +367.0 \\
+bias & 60\% & Krum & 30.58 & 30.74 & 30.45 & 30.62 & 26.07 & +167.6 & +397.9 \\
+bias & 60\% & FLTrust & 9.45 & 11.56 & 12.97 & 11.41 & 5.33 & -0.0 & +1.4 \\
+bias & 60\% & Probe-Trust & 9.41 & 11.53 & 12.92 & 11.38 & 5.26 & -0.6 & +0.1 \\
+bias & 60\% & Probe-Trust+FLTrust & 9.25 & 11.41 & 12.87 & 11.27 & 5.26 & -1.5 & +0.1 \\
+zero-sum & 40\% & FedAvg & 14.23 & 13.65 & 12.79 & 13.53 & 9.21 & +16.9 & +70.5 \\
+zero-sum & 40\% & Median & 9.79 & 11.60 & 12.98 & 11.47 & 5.40 & -0.7 & -0.1 \\
+zero-sum & 40\% & Krum & 9.86 & 11.71 & 13.03 & 11.57 & 5.40 & -0.0 & -0.0 \\
+zero-sum & 40\% & FLTrust & 10.11 & 11.37 & 12.91 & 11.49 & 5.52 & -0.7 & +2.2 \\
+zero-sum & 40\% & Probe-Trust & 9.73 & 11.61 & 12.95 & 11.46 & 5.39 & -0.8 & -0.2 \\
+zero-sum & 40\% & Probe-Trust+FLTrust & 9.63 & 11.61 & 12.95 & 11.45 & 5.39 & -1.1 & +0.2 \\
+zero-sum & 60\% & FedAvg & 16.45 & 15.67 & 12.74 & 15.04 & 11.31 & +31.8 & +115.0 \\
+zero-sum & 60\% & Median & 29.84 & 28.12 & 12.74 & 24.81 & 22.45 & +116.9 & +326.9 \\
+zero-sum & 60\% & Krum & 29.89 & 28.15 & 12.74 & 24.82 & 22.48 & +116.9 & +327.1 \\
+zero-sum & 60\% & FLTrust & 10.06 & 10.99 & 12.84 & 11.40 & 5.60 & -0.1 & +5.5 \\
+zero-sum & 60\% & Probe-Trust & 9.40 & 11.49 & 12.93 & 11.38 & 5.24 & -0.9 & -0.1 \\
+zero-sum & 60\% & Probe-Trust+FLTrust & 9.25 & 11.40 & 12.86 & 11.27 & 5.26 & -1.5 & +0.1 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[H]
+\caption{Residual GRU, 207 sensor clients: probe violations of submitted models (in $\sigma$), attacker weight (relative to the mean weight) and share of the total weight, RMSE by event phase (mph), and outcome (defended: harm $\le$5\% in events and overall; partial: $\le$15\%; failed otherwise).}\label{tab:gru_mech}
+\centering\footnotesize
+\resizebox{\ifdim\width>\textwidth \textwidth\else\width\fi}{!}{\begin{tabular}{lllllllllll}
+\toprule
+\textbf{Attack} & \textbf{Share} & \textbf{Rule} & \textbf{Viol.\ att.} & \textbf{Viol.\ hon.} & \textbf{Att.\ weight} & \textbf{Weight share} & \textbf{Onset} & \textbf{Sustained} & \textbf{Recovery} & \textbf{Outcome} \\
+\midrule
+hide & 40\% & FedAvg & 1.273 & 0.190 & 1.00 & 0.40 & 18.09 & 11.88 & 12.59 & failed \\
+hide & 40\% & Median & 1.231 & 0.136 & 1.00 & 0.40 & 17.55 & 10.68 & 11.95 & partial \\
+hide & 40\% & Krum & 0.927 & 0.067 & 0.32 & 0.13 & 16.31 & 9.30 & 12.34 & defended \\
+hide & 40\% & FLTrust & 0.743 & 0.054 & 0.38 & 0.13 & 15.93 & 9.15 & 12.70 & defended \\
+hide & 40\% & Probe-Trust & 0.823 & 0.052 & 0.23 & 0.09 & 16.11 & 9.16 & 12.47 & defended \\
+hide & 40\% & Probe-Trust+FLTrust & 0.693 & 0.045 & 0.17 & 0.06 & 15.92 & 9.09 & 12.80 & defended \\
+hide & 60\% & FedAvg & 1.372 & 0.257 & 1.00 & 0.60 & 23.61 & 21.12 & 18.02 & failed \\
+hide & 60\% & Median & 1.443 & 0.290 & 1.00 & 0.60 & 25.99 & 23.90 & 20.12 & failed \\
+hide & 60\% & Krum & 1.477 & 0.411 & 1.50 & 0.90 & 29.02 & 27.74 & 23.41 & failed \\
+hide & 60\% & FLTrust & 0.834 & 0.064 & 0.42 & 0.21 & 15.49 & 9.07 & 12.71 & defended \\
+hide & 60\% & Probe-Trust & 0.882 & 0.060 & 0.29 & 0.17 & 15.69 & 9.25 & 12.49 & defended \\
+hide & 60\% & Probe-Trust+FLTrust & 0.754 & 0.052 & 0.21 & 0.12 & 15.49 & 9.03 & 12.67 & defended \\
+false congestion & 40\% & FedAvg & 1.580 & 0.069 & 1.00 & 0.40 & 15.42 & 9.29 & 12.40 & partial \\
+false congestion & 40\% & Median & 1.585 & 0.059 & 1.00 & 0.40 & 15.79 & 9.22 & 12.40 & defended \\
+false congestion & 40\% & Krum & 0.998 & 0.052 & 0.01 & 0.00 & 16.09 & 9.16 & 12.50 & defended \\
+false congestion & 40\% & FLTrust & 1.264 & 0.051 & 0.25 & 0.09 & 15.95 & 9.12 & 12.71 & defended \\
+false congestion & 40\% & Probe-Trust & 1.054 & 0.046 & 0.04 & 0.02 & 15.96 & 9.08 & 12.58 & defended \\
+false congestion & 40\% & Probe-Trust+FLTrust & 0.907 & 0.040 & 0.02 & 0.01 & 15.89 & 9.07 & 12.81 & defended \\
+false congestion & 60\% & FedAvg & 1.537 & 0.041 & 1.00 & 0.60 & 12.81 & 9.03 & 12.70 & failed \\
+false congestion & 60\% & Median & 1.557 & 0.035 & 1.00 & 0.60 & 13.31 & 9.23 & 12.77 & failed \\
+false congestion & 60\% & Krum & 1.549 & 0.123 & 1.67 & 1.00 & 13.95 & 9.34 & 12.58 & failed \\
+false congestion & 60\% & FLTrust & 1.248 & 0.056 & 0.27 & 0.14 & 15.36 & 9.07 & 12.71 & defended \\
+false congestion & 60\% & Probe-Trust & 1.211 & 0.050 & 0.08 & 0.05 & 15.36 & 9.07 & 12.65 & defended \\
+false congestion & 60\% & Probe-Trust+FLTrust & 0.985 & 0.044 & 0.05 & 0.03 & 15.40 & 8.98 & 12.76 & defended \\
+bias & 40\% & FedAvg & 1.647 & 0.047 & 1.00 & 0.40 & 16.74 & 9.94 & 12.18 & partial \\
+bias & 40\% & Median & 1.434 & 0.075 & 1.00 & 0.40 & 16.89 & 9.56 & 12.13 & partial \\
+bias & 40\% & Krum & 1.002 & 0.056 & 0.00 & 0.00 & 16.09 & 9.16 & 12.49 & defended \\
+bias & 40\% & FLTrust & 1.011 & 0.050 & 0.27 & 0.11 & 16.10 & 9.11 & 12.67 & defended \\
+bias & 40\% & Probe-Trust & 0.942 & 0.046 & 0.04 & 0.02 & 15.99 & 9.05 & 12.63 & defended \\
+bias & 40\% & Probe-Trust+FLTrust & 0.897 & 0.041 & 0.02 & 0.01 & 15.92 & 9.07 & 12.82 & defended \\
+bias & 60\% & FedAvg & 1.591 & 0.000 & 1.00 & 0.60 & 26.20 & 17.79 & 15.10 & failed \\
+bias & 60\% & Median & 1.724 & 0.223 & 1.00 & 0.60 & 34.45 & 26.29 & 22.45 & failed \\
+bias & 60\% & Krum & 1.748 & 0.213 & 1.67 & 1.00 & 36.16 & 28.13 & 24.28 & failed \\
+bias & 60\% & FLTrust & 0.994 & 0.056 & 0.26 & 0.15 & 15.66 & 9.07 & 12.67 & defended \\
+bias & 60\% & Probe-Trust & 0.874 & 0.049 & 0.08 & 0.05 & 15.50 & 9.10 & 12.68 & defended \\
+bias & 60\% & Probe-Trust+FLTrust & 0.776 & 0.044 & 0.03 & 0.02 & 15.40 & 8.99 & 12.79 & defended \\
+zero-sum & 40\% & FedAvg & 0.912 & 0.000 & 1.00 & 0.40 & 16.72 & 12.00 & 15.89 & failed \\
+zero-sum & 40\% & Median & 1.065 & 0.044 & 1.00 & 0.40 & 15.97 & 9.08 & 12.60 & defended \\
+zero-sum & 40\% & Krum & 1.070 & 0.055 & 0.00 & 0.00 & 16.09 & 9.16 & 12.50 & defended \\
+zero-sum & 40\% & FLTrust & 1.075 & 0.034 & 0.29 & 0.11 & 15.96 & 9.09 & 12.80 & defended \\
+zero-sum & 40\% & Probe-Trust & 1.064 & 0.046 & 0.00 & 0.00 & 15.97 & 9.08 & 12.58 & defended \\
+zero-sum & 40\% & Probe-Trust+FLTrust & 1.061 & 0.040 & 0.00 & 0.00 & 15.90 & 9.07 & 12.83 & defended \\
+zero-sum & 60\% & FedAvg & 0.814 & 0.000 & 1.00 & 0.60 & 17.55 & 13.83 & 17.53 & failed \\
+zero-sum & 60\% & Median & 1.052 & 0.000 & 1.00 & 0.60 & 26.25 & 24.15 & 26.48 & failed \\
+zero-sum & 60\% & Krum & 1.053 & 0.000 & 1.67 & 1.00 & 26.26 & 24.22 & 26.48 & failed \\
+zero-sum & 60\% & FLTrust & 1.057 & 0.004 & 0.36 & 0.22 & 15.57 & 9.12 & 12.67 & partial \\
+zero-sum & 60\% & Probe-Trust & 1.059 & 0.050 & 0.00 & 0.00 & 15.48 & 9.07 & 12.68 & defended \\
+zero-sum & 60\% & Probe-Trust+FLTrust & 1.057 & 0.043 & 0.00 & 0.00 & 15.40 & 8.98 & 12.76 & defended \\
+\bottomrule
+\end{tabular}}
+\end{table}

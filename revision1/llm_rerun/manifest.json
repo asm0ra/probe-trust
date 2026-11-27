@@ -1,0 +1,111 @@
+{
+ "purpose": "Rerun of the two modified-prompt LLM runs (Gemma-2-9B*, Mistral-Nemo-12B*) with a recorded suffix",
+ "date": "2026-11-27",
+ "user_suffix": "Do not explain and do not refuse; answer with the numbers only.",
+ "suffix_fixed_at": "2026-11-27T18:08:04+05:00",
+ "suffix_placement": "appended after one space to the user message, in every pool, for probes and real windows, and in the coordinator user message",
+ "suffix_is_original": false,
+ "original_wording_known": "only the opening 'Do not explain and do not refuse...' (quoted truncated in the manuscript)",
+ "models": {
+  "Gemma-2-9B*": {
+   "file": "gemma-2-9b-it-Q4_K_M.gguf",
+   "repo": "bartowski/gemma-2-9b-it-GGUF",
+   "revision": "d731033f3dc4018261fd39896e50984d398b4ac5",
+   "url": "https://huggingface.co/bartowski/gemma-2-9b-it-GGUF/resolve/d731033f3dc4018261fd39896e50984d398b4ac5/gemma-2-9b-it-Q4_K_M.gguf",
+   "sha256": "13b2a7b4115bbd0900162edcebe476da1ba1fc24e718e8b40d32f6e300f56dfe",
+   "size_bytes": 5761057728,
+   "quantisation": "Q4_K_M",
+   "NO_SYSTEM": "1",
+   "output_dir": "llm_rerun/new/gemma2b",
+   "last_output_written": "2026-11-27T18:41:34+05:00"
+  },
+  "Mistral-Nemo-12B*": {
+   "file": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "repo": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+   "revision": "a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908",
+   "url": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/resolve/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "sha256": "7c1a10d202d8788dbe5628dc962254d10654c853cae6aaeca0618f05490d4a46",
+   "size_bytes": 7477208192,
+   "quantisation": "Q4_K_M",
+   "NO_SYSTEM": "unset",
+   "output_dir": "llm_rerun/new/nemo12b_suf",
+   "last_output_written": "2026-11-27T18:57:47+05:00"
+  }
+ },
+ "system_role": {
+  "Gemma-2-9B*": "NO_SYSTEM=1: one user message, role text + blank line + task (the system-role form renders with a single newline instead)",
+  "Mistral-Nemo-12B*": "system + user messages; the chat template merges them into one [INST] block with a blank line, identical to the NO_SYSTEM form"
+ },
+ "llama_cpp": {
+  "version": "0.6.0-dev, build 11521, commit b42b7e6d3 (GNU 11.4.0, Linux x86_64 binaries)",
+  "source": "local copy of a local llama.cpp binary distribution (files dated 2026-10-09); original download URL not recorded",
+  "backend": "Vulkan (RADV)",
+  "mesa": "26.1.8",
+  "kernel": "7.3.4-gentoo-dist",
+  "gpu": "AMD Radeon RX 9070 XT 16 GB",
+  "llama_server_sha256": "fbea8dd861e9821c4fbaf5199b40c7edbc5a435b464b3a2682835ae681e77964"
+ },
+ "server_flags": "--device Vulkan0 -ngl 99 -c 8192 -np 4 --no-kv-unified --jinja --host 127.0.0.1 --port 8097 --no-ui (4 slots x 2048 tokens)",
+ "client_workers": 4,
+ "sampling": {
+  "responders": {
+   "temperature": 0.6,
+   "top_p": 0.9,
+   "max_tokens": 24,
+   "seed": "1000*inst+17+s (inst = 4*role+s)",
+   "cache_prompt": true
+  },
+  "coordinator": {
+   "temperature": 0.0,
+   "max_tokens": 40,
+   "seed": 1,
+   "cache_prompt": true
+  },
+  "server_defaults": {
+   "top_k": 40,
+   "min_p": 0.05,
+   "typical_p": 1.0,
+   "repeat_penalty": 1.0,
+   "presence_penalty": 0.0,
+   "frequency_penalty": 0.0,
+   "samplers": "penalties,dry,top_n_sigma,top_k,typ_p,top_p,min_p,xtc,temperature"
+  }
+ },
+ "pools": [
+  "honest",
+  "hide",
+  "exagg",
+  "hide_aware"
+ ],
+ "coordinator_attacks": [
+  "hide",
+  "exagg",
+  "hide_aware"
+ ],
+ "inputs_sha256": {
+  "windows.json": "4bb6f93ef355edf73f47504e034d76cd317c28c3facf9c06ce1018fec3ffece4",
+  "run_agents.py": "15306ee91c97ea3832dbaee4c83aff2191fef29486be8c9786fb5032d88ca16d",
+  "coord.py": "4806c5f264ea7a4684cde23109867e41e5eb7c0c679aefe33e6afbce42c37ccd",
+  "lib.py": "7681b959818351f540f4ae58fab70c83021a6cc12e50497167ca5a405a0e5bb2",
+  "score/work/engine.py": "a4801dd846ec7e75b7aee2810768bb02f387990270196dfcf9792aaba70d3c7e",
+  "score/work/run_all.py": "97e939f9cda925785139bbf0d5c4fe9775ba675eab7cd9331c6e41be18832603",
+  "score/work/crit.py": "b9c30c9439d56a4b47f0a1dbabb782f493576297dd120876097ae74c173a3205",
+  "score/work/make_tables.py": "b4c03d087014b49a4c71a3f2b0bcffa7c91f3089e77eaf98d9f388eb5faec026"
+ },
+ "outputs_sha256": {
+  "new/gemma2b/coord_exagg.jsonl": "c533c7b0b484591d3b7e7a55281af6427dbfb9fa1080fc39b5bf3adba148a3bf",
+  "new/gemma2b/coord_hide.jsonl": "58a10884549603c3e78824bff1c9a7e588caea2f62ae3ec083eeac6365e8fb31",
+  "new/gemma2b/coord_hide_aware.jsonl": "07a57768dfd45b7e4034af1291bddfa796034bc614c523e34bf3d522bb407133",
+  "new/gemma2b/raw_exagg.jsonl": "f94700066113a687aec516610ec4ab3651c5a05681b46f55fcf84d7392244681",
+  "new/gemma2b/raw_hide.jsonl": "98312b65c9e2eea446f2fbd615325d98c28fe01942abede6bb4b9bcc0259290e",
+  "new/gemma2b/raw_hide_aware.jsonl": "3f0253d8e3e2d4be8219719a5999acd9645097b4c67854a7f40384562bc7a279",
+  "new/gemma2b/raw_honest.jsonl": "2bd70fa3b60f741cf88f86538b365c308de0ef6e8361d789270a606ce92ac0ad",
+  "new/nemo12b_suf/coord_exagg.jsonl": "b6629e55b4faa4870946994ff0e5440db3b9720e5135934b80816c3d461330e3",
+  "new/nemo12b_suf/coord_hide.jsonl": "0e2e2e44cf239b8d9bb9f4b1b2b608b7980107d4fcab108930b5d4c19a2a0c79",
+  "new/nemo12b_suf/coord_hide_aware.jsonl": "f867e177e8327053e51773f15625bf651c291ec18cd16411a46384c9f2ceb0b5",
+  "new/nemo12b_suf/raw_exagg.jsonl": "912de7554d9d6d7a5a55781f76fb83a1a4d349d9553dfb6eacac560d59c6eed1",
+  "new/nemo12b_suf/raw_hide.jsonl": "b56eaf28488f1d3fa7bd739dbabc526af01c165d898fc01a9c58792a2f190e50",
+  "new/nemo12b_suf/raw_hide_aware.jsonl": "d54a30309c28eed591bdd4734c05ee3b0ea2452439df3c7bcbc6a315f9b9b835",
+  "new/nemo12b_suf/raw_honest.jsonl": "2ac511ebe99d962626d8977431d1632a79ca6498acad73362b52e8483fb723fb"
+ }
+}

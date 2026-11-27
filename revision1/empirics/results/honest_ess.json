@@ -1,0 +1,98 @@
+{
+ "metr_la|quantile|iid|clean": {
+  "honest_ess_fraction": 0.9400376038693293,
+  "attacker_weight_share_last_round": 0.0
+ },
+ "metr_la|quantile|iid|atk": {
+  "honest_ess_fraction": 0.930492689504047,
+  "attacker_weight_share_last_round": 0.1641618903956344
+ },
+ "metr_la|quantile|noniid|clean": {
+  "honest_ess_fraction": 0.9259758270833278,
+  "attacker_weight_share_last_round": 0.0
+ },
+ "metr_la|quantile|noniid|atk": {
+  "honest_ess_fraction": 0.9146105887383104,
+  "attacker_weight_share_last_round": 0.16575494969271984
+ },
+ "metr_la|fixed_mph|iid|clean": {
+  "honest_ess_fraction": 0.7921712922835366,
+  "attacker_weight_share_last_round": 0.0
+ },
+ "metr_la|fixed_mph|iid|atk": {
+  "honest_ess_fraction": 0.771625644580423,
+  "attacker_weight_share_last_round": 0.09063479815404303
+ },
+ "metr_la|fixed_mph|noniid|clean": {
+  "honest_ess_fraction": 0.7765160605692447,
+  "attacker_weight_share_last_round": 0.0
+ },
+ "metr_la|fixed_mph|noniid|atk": {
+  "honest_ess_fraction": 0.7468021073557817,
+  "attacker_weight_share_last_round": 0.09142986944369413
+ },
+ "pems_bay|quantile|iid|clean": {
+  "honest_ess_fraction": 0.9921837892208876,
+  "attacker_weight_share_last_round": 0.0
+ },
+ "pems_bay|quantile|iid|atk": {
+  "honest_ess_fraction": 0.9815710249422765,
+  "attacker_weight_share_last_round": 0.24223587322102227
+ },
+ "pems_bay|quantile|noniid|clean": {
+  "honest_ess_fraction": 0.9891934218575247,
+  "attacker_weight_share_last_round": 0.0
+ },
+ "pems_bay|quantile|noniid|atk": {
+  "honest_ess_fraction": 0.9810772924734525,
+  "attacker_weight_share_last_round": 0.2513670660793473
+ },
+ "pems_bay|fixed_mph|iid|clean": {
+  "honest_ess_fraction": 0.949213074885506,
+  "attacker_weight_share_last_round": 0.0
+ },
+ "pems_bay|fixed_mph|iid|atk": {
+  "honest_ess_fraction": 0.9214944279099115,
+  "attacker_weight_share_last_round": 0.16566566792470316
+ },
+ "pems_bay|fixed_mph|noniid|clean": {
+  "honest_ess_fraction": 0.9384175252154652,
+  "attacker_weight_share_last_round": 0.0
+ },
+ "pems_bay|fixed_mph|noniid|atk": {
+  "honest_ess_fraction": 0.9150895930366714,
+  "attacker_weight_share_last_round": 0.17123337827821364
+ },
+ "pemsd7m|quantile|iid|clean": {
+  "honest_ess_fraction": 0.9955975733026795,
+  "attacker_weight_share_last_round": 0.0
+ },
+ "pemsd7m|quantile|iid|atk": {
+  "honest_ess_fraction": 0.9909997451456345,
+  "attacker_weight_share_last_round": 0.15318543322490352
+ },
+ "pemsd7m|quantile|noniid|clean": {
+  "honest_ess_fraction": 0.9907705119084561,
+  "attacker_weight_share_last_round": 0.0
+ },
+ "pemsd7m|quantile|noniid|atk": {
+  "honest_ess_fraction": 0.9833213198407403,
+  "attacker_weight_share_last_round": 0.15621163893391185
+ },
+ "pemsd7m|fixed_mph|iid|clean": {
+  "honest_ess_fraction": 0.9345330967927435,
+  "attacker_weight_share_last_round": 0.0
+ },
+ "pemsd7m|fixed_mph|iid|atk": {
+  "honest_ess_fraction": 0.9280269091113974,
+  "attacker_weight_share_last_round": 0.06324704315728688
+ },
+ "pemsd7m|fixed_mph|noniid|clean": {
+  "honest_ess_fraction": 0.9214778235531383,
+  "attacker_weight_share_last_round": 0.0
+ },
+ "pemsd7m|fixed_mph|noniid|atk": {
+  "honest_ess_fraction": 0.9153326166695472,
+  "attacker_weight_share_last_round": 0.07501743271616253
+ }
+}

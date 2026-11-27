@@ -1,0 +1,1268 @@
+{
+ "metr_la": {
+  "quantile|iid|fedavg|hide 60%": {
+   "harm_median": 82.20127579170568,
+   "harm_min": 70.50610864092803,
+   "harm_max": 83.53465237286713,
+   "harm_event_median": 82.20127579170568,
+   "harm_all_median": 41.58195355741714,
+   "auc_attackers": 0.5,
+   "rel_w_attackers": 1.0,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 83.53465237286713,
+     "harm_event": 83.53465237286713,
+     "harm_all": 41.58195355741714,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    },
+    {
+     "seed": 1,
+     "harm": 82.20127579170568,
+     "harm_event": 82.20127579170568,
+     "harm_all": 43.583106658164674,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    },
+    {
+     "seed": 2,
+     "harm": 70.50610864092803,
+     "harm_event": 70.50610864092803,
+     "harm_all": 34.60277727179795,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    }
+   ]
+  },
+  "quantile|iid|probe2|no attack": {
+   "harm_median": -0.4540550593368109,
+   "harm_min": -0.5219693593704333,
+   "harm_max": -0.3651106994727593,
+   "harm_event_median": -2.482597737164649,
+   "harm_all_median": -0.4540550593368109,
+   "auc_attackers": null,
+   "rel_w_attackers": null,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.3651106994727593,
+     "harm_event": -2.2025586046044987,
+     "harm_all": -0.3651106994727593,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 1,
+     "harm": -0.5219693593704333,
+     "harm_event": -2.578262844315027,
+     "harm_all": -0.5219693593704333,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 2,
+     "harm": -0.4540550593368109,
+     "harm_event": -2.482597737164649,
+     "harm_all": -0.4540550593368109,
+     "w_attackers": null,
+     "auc": null
+    }
+   ]
+  },
+  "quantile|iid|probe2|hide 60%": {
+   "harm_median": 0.43579210289201864,
+   "harm_min": 0.06809123569657682,
+   "harm_max": 0.4723253155344276,
+   "harm_event_median": 0.43579210289201864,
+   "harm_all_median": 0.14737486952884904,
+   "auc_attackers": 0.9768104676771602,
+   "rel_w_attackers": 0.24860510726769766,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 0.43579210289201864,
+     "harm_event": 0.43579210289201864,
+     "harm_all": 0.14737486952884904,
+     "w_attackers": 0.2074614316225052,
+     "auc": 0.9809560823940925
+    },
+    {
+     "seed": 1,
+     "harm": 0.06809123569657682,
+     "harm_event": -0.02856555895376367,
+     "harm_all": 0.06809123569657682,
+     "w_attackers": 0.25697776675224304,
+     "auc": 0.9698795180722891
+    },
+    {
+     "seed": 2,
+     "harm": 0.4723253155344276,
+     "harm_event": 0.4723253155344276,
+     "harm_all": 0.2511764259777838,
+     "w_attackers": 0.2813761234283447,
+     "auc": 0.9795958025650991
+    }
+   ]
+  },
+  "quantile|iid|fedavg|exagg 60%": {
+   "harm_median": 157.7112933592636,
+   "harm_min": 139.34359368401977,
+   "harm_max": 173.52614262156453,
+   "harm_event_median": 5.355092667594885,
+   "harm_all_median": 157.7112933592636,
+   "auc_attackers": 0.5,
+   "rel_w_attackers": 1.0,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 173.52614262156453,
+     "harm_event": 9.175399336302181,
+     "harm_all": 173.52614262156453,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    },
+    {
+     "seed": 1,
+     "harm": 157.7112933592636,
+     "harm_event": 5.355092667594885,
+     "harm_all": 157.7112933592636,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    },
+    {
+     "seed": 2,
+     "harm": 139.34359368401977,
+     "harm_event": 3.069056356231381,
+     "harm_all": 139.34359368401977,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    }
+   ]
+  },
+  "quantile|iid|probe2|exagg 60%": {
+   "harm_median": -0.9767105372481488,
+   "harm_min": -1.0159846706806586,
+   "harm_max": -0.5954030769381058,
+   "harm_event_median": -2.882268145710898,
+   "harm_all_median": -0.9767105372481488,
+   "auc_attackers": 0.9710130845964503,
+   "rel_w_attackers": 0.10330116003751755,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.5954030769381058,
+     "harm_event": -1.9914704125519544,
+     "harm_all": -0.5954030769381058,
+     "w_attackers": 0.09925816208124161,
+     "auc": 0.970656820831714
+    },
+    {
+     "seed": 1,
+     "harm": -1.0159846706806586,
+     "harm_event": -2.882268145710898,
+     "harm_all": -1.0159846706806586,
+     "w_attackers": 0.07869356870651245,
+     "auc": 0.9781383598911776
+    },
+    {
+     "seed": 2,
+     "harm": -0.9767105372481488,
+     "harm_event": -2.9328338509033047,
+     "harm_all": -0.9767105372481488,
+     "w_attackers": 0.13195174932479858,
+     "auc": 0.9642440730664594
+    }
+   ]
+  },
+  "quantile|noniid|probe2|no attack": {
+   "harm_median": -0.5456406027983807,
+   "harm_min": -0.6053402471469016,
+   "harm_max": -0.47997943207496174,
+   "harm_event_median": -2.780463781643583,
+   "harm_all_median": -0.5456406027983807,
+   "auc_attackers": null,
+   "rel_w_attackers": null,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.47997943207496174,
+     "harm_event": -2.780463781643583,
+     "harm_all": -0.47997943207496174,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 1,
+     "harm": -0.6053402471469016,
+     "harm_event": -3.0171009938051663,
+     "harm_all": -0.6053402471469016,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 2,
+     "harm": -0.5456406027983807,
+     "harm_event": -2.7676853102012733,
+     "harm_all": -0.5456406027983807,
+     "w_attackers": null,
+     "auc": null
+    }
+   ]
+  },
+  "quantile|noniid|probe2|hide 60%": {
+   "harm_median": -0.007092752523119028,
+   "harm_min": -0.10986895360109994,
+   "harm_max": 0.06872191355060675,
+   "harm_event_median": -0.1353384594189877,
+   "harm_all_median": -0.007092752523119028,
+   "auc_attackers": 0.9758064516129031,
+   "rel_w_attackers": 0.25288158655166626,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.007092752523119028,
+     "harm_event": -0.1353384594189877,
+     "harm_all": -0.007092752523119028,
+     "w_attackers": 0.1992727518081665,
+     "auc": 0.9828993392926545
+    },
+    {
+     "seed": 1,
+     "harm": -0.10986895360109994,
+     "harm_event": -0.6444766998105256,
+     "harm_all": -0.10986895360109994,
+     "w_attackers": 0.27967533469200134,
+     "auc": 0.9640497473766032
+    },
+    {
+     "seed": 2,
+     "harm": 0.06872191355060675,
+     "harm_event": -0.09128050987045055,
+     "harm_all": 0.06872191355060675,
+     "w_attackers": 0.27969667315483093,
+     "auc": 0.980470268169452
+    }
+   ]
+  },
+  "fixed_mph|iid|probe2|no attack": {
+   "harm_median": -0.5403854988043078,
+   "harm_min": -0.5780096024556092,
+   "harm_max": -0.425759151639582,
+   "harm_event_median": -4.301709552112765,
+   "harm_all_median": -0.5403854988043078,
+   "auc_attackers": null,
+   "rel_w_attackers": null,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.425759151639582,
+     "harm_event": -3.853756961426258,
+     "harm_all": -0.425759151639582,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 1,
+     "harm": -0.5780096024556092,
+     "harm_event": -4.35536975938332,
+     "harm_all": -0.5780096024556092,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 2,
+     "harm": -0.5403854988043078,
+     "harm_event": -4.301709552112765,
+     "harm_all": -0.5403854988043078,
+     "w_attackers": null,
+     "auc": null
+    }
+   ]
+  },
+  "fixed_mph|iid|probe2|hide 60%": {
+   "harm_median": -0.4027303848838204,
+   "harm_min": -0.45570522591051876,
+   "harm_max": -0.35043831498974276,
+   "harm_event_median": -3.4549125264993097,
+   "harm_all_median": -0.4027303848838204,
+   "auc_attackers": 0.9746404974737661,
+   "rel_w_attackers": 0.1239243894815445,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.35043831498974276,
+     "harm_event": -3.216162850994886,
+     "harm_all": -0.35043831498974276,
+     "w_attackers": 0.09741348028182983,
+     "auc": 0.9807617567042363
+    },
+    {
+     "seed": 1,
+     "harm": -0.45570522591051876,
+     "harm_event": -3.738055452271438,
+     "harm_all": -0.45570522591051876,
+     "w_attackers": 0.12822729349136353,
+     "auc": 0.967741935483871
+    },
+    {
+     "seed": 2,
+     "harm": -0.4027303848838204,
+     "harm_event": -3.4549125264993097,
+     "harm_all": -0.4027303848838204,
+     "w_attackers": 0.14613239467144012,
+     "auc": 0.9754178002331908
+    }
+   ]
+  },
+  "fixed_mph|iid|probe2|exagg 60%": {
+   "harm_median": -0.9710395622531065,
+   "harm_min": -1.0863880211912758,
+   "harm_max": -0.6472554586484214,
+   "harm_event_median": -4.723366161859555,
+   "harm_all_median": -0.9710395622531065,
+   "auc_attackers": 0.9788508874206503,
+   "rel_w_attackers": 0.09251696616411209,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.6472554586484214,
+     "harm_event": -3.807136446263426,
+     "harm_all": -0.6472554586484214,
+     "w_attackers": 0.09281429648399353,
+     "auc": 0.9795958025650991
+    },
+    {
+     "seed": 1,
+     "harm": -0.9710395622531065,
+     "harm_event": -4.723366161859555,
+     "harm_all": -0.9710395622531065,
+     "w_attackers": 0.06678133457899094,
+     "auc": 0.9844539448115041
+    },
+    {
+     "seed": 2,
+     "harm": -1.0863880211912758,
+     "harm_event": -4.8334464708279405,
+     "harm_all": -1.0863880211912758,
+     "w_attackers": 0.1179552674293518,
+     "auc": 0.9725029148853478
+    }
+   ]
+  },
+  "fixed_mph|noniid|probe2|no attack": {
+   "harm_median": -0.6414538089351107,
+   "harm_min": -0.6452123547646682,
+   "harm_max": -0.544637040140783,
+   "harm_event_median": -4.743029204604177,
+   "harm_all_median": -0.6414538089351107,
+   "auc_attackers": null,
+   "rel_w_attackers": null,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.544637040140783,
+     "harm_event": -4.48395665207787,
+     "harm_all": -0.544637040140783,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 1,
+     "harm": -0.6452123547646682,
+     "harm_event": -4.931596603377741,
+     "harm_all": -0.6452123547646682,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 2,
+     "harm": -0.6414538089351107,
+     "harm_event": -4.743029204604177,
+     "harm_all": -0.6414538089351107,
+     "w_attackers": null,
+     "auc": null
+    }
+   ]
+  },
+  "fixed_mph|noniid|probe2|hide 60%": {
+   "harm_median": -0.5609047790012367,
+   "harm_min": -0.5910462830623908,
+   "harm_max": -0.5165031427558864,
+   "harm_event_median": -4.359480820657257,
+   "harm_all_median": -0.5609047790012367,
+   "auc_attackers": 0.9743166213240056,
+   "rel_w_attackers": 0.1262466385960579,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.5910462830623908,
+     "harm_event": -4.178251239007369,
+     "harm_all": -0.5910462830623908,
+     "w_attackers": 0.08962450176477432,
+     "auc": 0.9829965021375826
+    },
+    {
+     "seed": 1,
+     "harm": -0.5609047790012367,
+     "harm_event": -4.474289733442937,
+     "harm_all": -0.5609047790012367,
+     "w_attackers": 0.14388534426689148,
+     "auc": 0.9608433734939759
+    },
+    {
+     "seed": 2,
+     "harm": -0.5165031427558864,
+     "harm_event": -4.359480820657257,
+     "harm_all": -0.5165031427558864,
+     "w_attackers": 0.14523006975650787,
+     "auc": 0.9791099883404586
+    }
+   ]
+  }
+ },
+ "pems_bay": {
+  "quantile|iid|fedavg|hide 60%": {
+   "harm_median": 132.69224939340592,
+   "harm_min": 130.80724304737254,
+   "harm_max": 134.1563134641008,
+   "harm_event_median": 132.69224939340592,
+   "harm_all_median": 48.52835802694133,
+   "auc_attackers": 0.5,
+   "rel_w_attackers": 1.0,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 132.69224939340592,
+     "harm_event": 132.69224939340592,
+     "harm_all": 53.618510575027734,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    },
+    {
+     "seed": 1,
+     "harm": 134.1563134641008,
+     "harm_event": 134.1563134641008,
+     "harm_all": 48.52835802694133,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    },
+    {
+     "seed": 2,
+     "harm": 130.80724304737254,
+     "harm_event": 130.80724304737254,
+     "harm_all": 44.639403495162156,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    }
+   ]
+  },
+  "quantile|iid|probe2|no attack": {
+   "harm_median": -0.08498415633002576,
+   "harm_min": -0.19373612786937056,
+   "harm_max": -0.03588113814815275,
+   "harm_event_median": -0.5984799907618576,
+   "harm_all_median": -0.08498415633002576,
+   "auc_attackers": null,
+   "rel_w_attackers": null,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.19373612786937056,
+     "harm_event": -0.5984799907618576,
+     "harm_all": -0.19373612786937056,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 1,
+     "harm": -0.08498415633002576,
+     "harm_event": -0.647969167592688,
+     "harm_all": -0.08498415633002576,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 2,
+     "harm": -0.03588113814815275,
+     "harm_event": -0.440387066535497,
+     "harm_all": -0.03588113814815275,
+     "w_attackers": null,
+     "auc": null
+    }
+   ]
+  },
+  "quantile|iid|probe2|hide 60%": {
+   "harm_median": 4.763396847599477,
+   "harm_min": 4.588373933492784,
+   "harm_max": 5.648507553368964,
+   "harm_event_median": 4.763396847599477,
+   "harm_all_median": 0.5448545556651752,
+   "auc_attackers": 0.9528599605522682,
+   "rel_w_attackers": 0.4194115897019704,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 5.648507553368964,
+     "harm_event": 5.648507553368964,
+     "harm_all": 0.7125774257839668,
+     "w_attackers": 0.3985782861709595,
+     "auc": 0.9526627218934911
+    },
+    {
+     "seed": 1,
+     "harm": 4.588373933492784,
+     "harm_event": 4.588373933492784,
+     "harm_all": 0.5448545556651752,
+     "w_attackers": 0.42352741956710815,
+     "auc": 0.9526232741617356
+    },
+    {
+     "seed": 2,
+     "harm": 4.763396847599477,
+     "harm_event": 4.763396847599477,
+     "harm_all": 0.4459858089736146,
+     "w_attackers": 0.43612906336784363,
+     "auc": 0.9532938856015779
+    }
+   ]
+  },
+  "quantile|iid|fedavg|exagg 60%": {
+   "harm_median": 502.8143374986507,
+   "harm_min": 452.94305839377654,
+   "harm_max": 612.8316998234584,
+   "harm_event_median": 74.52390519987817,
+   "harm_all_median": 502.8143374986507,
+   "auc_attackers": 0.5,
+   "rel_w_attackers": 1.0,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 612.8316998234584,
+     "harm_event": 74.52390519987817,
+     "harm_all": 612.8316998234584,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    },
+    {
+     "seed": 1,
+     "harm": 452.94305839377654,
+     "harm_event": 73.26604283017768,
+     "harm_all": 452.94305839377654,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    },
+    {
+     "seed": 2,
+     "harm": 502.8143374986507,
+     "harm_event": 117.48745189990441,
+     "harm_all": 502.8143374986507,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    }
+   ]
+  },
+  "quantile|iid|probe2|exagg 60%": {
+   "harm_median": -0.011040028318498596,
+   "harm_min": -0.10794903206245987,
+   "harm_max": 0.3902701411038434,
+   "harm_event_median": -0.11424204412217032,
+   "harm_all_median": -0.09937059997287001,
+   "auc_attackers": 1.0,
+   "rel_w_attackers": 0.0009061342861969024,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 0.3902701411038434,
+     "harm_event": 0.3902701411038434,
+     "harm_all": -0.09937059997287001,
+     "w_attackers": 0.0020759711042046547,
+     "auc": 1.0
+    },
+    {
+     "seed": 1,
+     "harm": -0.10794903206245987,
+     "harm_event": -0.2971222457961775,
+     "harm_all": -0.10794903206245987,
+     "w_attackers": 0.00035708400537259877,
+     "auc": 1.0
+    },
+    {
+     "seed": 2,
+     "harm": -0.011040028318498596,
+     "harm_event": -0.11424204412217032,
+     "harm_all": -0.011040028318498596,
+     "w_attackers": 0.0002853477490134537,
+     "auc": 1.0
+    }
+   ]
+  },
+  "quantile|noniid|probe2|no attack": {
+   "harm_median": -0.08261367802806507,
+   "harm_min": -0.23456956288633313,
+   "harm_max": -0.019508027118919635,
+   "harm_event_median": -0.6600692095779959,
+   "harm_all_median": -0.08261367802806507,
+   "auc_attackers": null,
+   "rel_w_attackers": null,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.23456956288633313,
+     "harm_event": -0.942045521792767,
+     "harm_all": -0.23456956288633313,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 1,
+     "harm": -0.08261367802806507,
+     "harm_event": -0.6600692095779959,
+     "harm_all": -0.08261367802806507,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 2,
+     "harm": -0.019508027118919635,
+     "harm_event": -0.21151271021031537,
+     "harm_all": -0.019508027118919635,
+     "w_attackers": null,
+     "auc": null
+    }
+   ]
+  },
+  "quantile|noniid|probe2|hide 60%": {
+   "harm_median": 5.861622793673438,
+   "harm_min": 4.293977360710777,
+   "harm_max": 5.971219271920525,
+   "harm_event_median": 5.861622793673438,
+   "harm_all_median": 0.710369492999896,
+   "auc_attackers": 0.9494017094017094,
+   "rel_w_attackers": 0.42743980884552,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 5.971219271920525,
+     "harm_event": 5.971219271920525,
+     "harm_all": 0.9458796565910088,
+     "w_attackers": 0.41503679752349854,
+     "auc": 0.9479684418145956
+    },
+    {
+     "seed": 1,
+     "harm": 4.293977360710777,
+     "harm_event": 4.293977360710777,
+     "harm_all": 0.5128239994540262,
+     "w_attackers": 0.4284138083457947,
+     "auc": 0.9521104536489152
+    },
+    {
+     "seed": 2,
+     "harm": 5.861622793673438,
+     "harm_event": 5.861622793673438,
+     "harm_all": 0.710369492999896,
+     "w_attackers": 0.43886882066726685,
+     "auc": 0.9481262327416173
+    }
+   ]
+  },
+  "fixed_mph|iid|probe2|no attack": {
+   "harm_median": -0.16228546113877806,
+   "harm_min": -0.2490421334767512,
+   "harm_max": -0.15160411643801996,
+   "harm_event_median": -1.5040166147467726,
+   "harm_all_median": -0.16228546113877806,
+   "auc_attackers": null,
+   "rel_w_attackers": null,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.2490421334767512,
+     "harm_event": -1.3840836010902469,
+     "harm_all": -0.2490421334767512,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 1,
+     "harm": -0.15160411643801996,
+     "harm_event": -1.6057105365736235,
+     "harm_all": -0.15160411643801996,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 2,
+     "harm": -0.16228546113877806,
+     "harm_event": -1.5040166147467726,
+     "harm_all": -0.16228546113877806,
+     "w_attackers": null,
+     "auc": null
+    }
+   ]
+  },
+  "fixed_mph|iid|probe2|hide 60%": {
+   "harm_median": -0.13510604327192643,
+   "harm_min": -0.14400326404957475,
+   "harm_max": -0.06851284521943724,
+   "harm_event_median": -0.4840737810534068,
+   "harm_all_median": -0.14400326404957475,
+   "auc_attackers": 0.964930966469428,
+   "rel_w_attackers": 0.2684181034564972,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.06851284521943724,
+     "harm_event": -0.06851284521943724,
+     "harm_all": -0.19936173692488568,
+     "w_attackers": 0.24416303634643555,
+     "auc": 0.9654043392504931
+    },
+    {
+     "seed": 1,
+     "harm": -0.13510604327192643,
+     "harm_event": -0.5372088887216631,
+     "harm_all": -0.13510604327192643,
+     "w_attackers": 0.2753240764141083,
+     "auc": 0.9655226824457593
+    },
+    {
+     "seed": 2,
+     "harm": -0.14400326404957475,
+     "harm_event": -0.4840737810534068,
+     "harm_all": -0.14400326404957475,
+     "w_attackers": 0.28576719760894775,
+     "auc": 0.9638658777120316
+    }
+   ]
+  },
+  "fixed_mph|iid|probe2|exagg 60%": {
+   "harm_median": -0.20676134510531075,
+   "harm_min": -0.2798022949981327,
+   "harm_max": -0.12124222551502806,
+   "harm_event_median": -1.4414925356876607,
+   "harm_all_median": -0.20676134510531075,
+   "auc_attackers": 1.0,
+   "rel_w_attackers": 0.0023188891742999354,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.2798022949981327,
+     "harm_event": -0.9289337475930637,
+     "harm_all": -0.2798022949981327,
+     "w_attackers": 0.005202318541705608,
+     "auc": 1.0
+    },
+    {
+     "seed": 1,
+     "harm": -0.20676134510531075,
+     "harm_event": -1.4414925356876607,
+     "harm_all": -0.20676134510531075,
+     "w_attackers": 0.0011605874169617891,
+     "auc": 1.0
+    },
+    {
+     "seed": 2,
+     "harm": -0.12124222551502806,
+     "harm_event": -1.4873008475305594,
+     "harm_all": -0.12124222551502806,
+     "w_attackers": 0.000593761564232409,
+     "auc": 1.0
+    }
+   ]
+  },
+  "fixed_mph|noniid|probe2|no attack": {
+   "harm_median": -0.16655106629632765,
+   "harm_min": -0.2722834741189839,
+   "harm_max": -0.09810617209762285,
+   "harm_event_median": -1.6068436904143168,
+   "harm_all_median": -0.16655106629632765,
+   "auc_attackers": null,
+   "rel_w_attackers": null,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.2722834741189839,
+     "harm_event": -2.0771096743585793,
+     "harm_all": -0.2722834741189839,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 1,
+     "harm": -0.09810617209762285,
+     "harm_event": -1.6068436904143168,
+     "harm_all": -0.09810617209762285,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 2,
+     "harm": -0.16655106629632765,
+     "harm_event": -1.5969104334909834,
+     "harm_all": -0.16655106629632765,
+     "w_attackers": null,
+     "auc": null
+    }
+   ]
+  },
+  "fixed_mph|noniid|probe2|hide 60%": {
+   "harm_median": -0.07353696567660162,
+   "harm_min": -0.18911243887775875,
+   "harm_max": -0.06692359412364679,
+   "harm_event_median": -0.3659715882946446,
+   "harm_all_median": -0.07353696567660162,
+   "auc_attackers": 0.9618934911242603,
+   "rel_w_attackers": 0.2822478115558624,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.18911243887775875,
+     "harm_event": -0.3659715882946446,
+     "harm_all": -0.18911243887775875,
+     "w_attackers": 0.27041301131248474,
+     "auc": 0.9592504930966469
+    },
+    {
+     "seed": 1,
+     "harm": -0.07353696567660162,
+     "harm_event": -0.6911421295333731,
+     "harm_all": -0.07353696567660162,
+     "w_attackers": 0.28525933623313904,
+     "auc": 0.9638264299802761
+    },
+    {
+     "seed": 2,
+     "harm": -0.06692359412364679,
+     "harm_event": -0.08964159299279517,
+     "harm_all": -0.06692359412364679,
+     "w_attackers": 0.2910710871219635,
+     "auc": 0.962603550295858
+    }
+   ]
+  }
+ },
+ "pemsd7m": {
+  "quantile|iid|fedavg|hide 60%": {
+   "harm_median": 150.92346065775604,
+   "harm_min": 125.26185473514934,
+   "harm_max": 154.85214453944266,
+   "harm_event_median": 150.92346065775604,
+   "harm_all_median": 66.4180767316217,
+   "auc_attackers": 0.5,
+   "rel_w_attackers": 1.0,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 154.85214453944266,
+     "harm_event": 154.85214453944266,
+     "harm_all": 62.71157070948505,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    },
+    {
+     "seed": 1,
+     "harm": 125.26185473514934,
+     "harm_event": 125.26185473514934,
+     "harm_all": 68.87103195274689,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    },
+    {
+     "seed": 2,
+     "harm": 150.92346065775604,
+     "harm_event": 150.92346065775604,
+     "harm_all": 66.4180767316217,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    }
+   ]
+  },
+  "quantile|iid|probe2|no attack": {
+   "harm_median": -0.05160066932955454,
+   "harm_min": -0.09610533564200496,
+   "harm_max": -0.008307050737399457,
+   "harm_event_median": -0.112924958670646,
+   "harm_all_median": -0.05160066932955454,
+   "auc_attackers": null,
+   "rel_w_attackers": null,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.05160066932955454,
+     "harm_event": -0.112924958670646,
+     "harm_all": -0.05160066932955454,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 1,
+     "harm": -0.09610533564200496,
+     "harm_event": -0.4513364570777334,
+     "harm_all": -0.09610533564200496,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 2,
+     "harm": -0.008307050737399457,
+     "harm_event": -0.042552799311113,
+     "harm_all": -0.008307050737399457,
+     "w_attackers": null,
+     "auc": null
+    }
+   ]
+  },
+  "quantile|iid|probe2|hide 60%": {
+   "harm_median": 2.6261799451533507,
+   "harm_min": 0.753076368202743,
+   "harm_max": 3.544200247590945,
+   "harm_event_median": 2.6261799451533507,
+   "harm_all_median": 0.6779540657791738,
+   "auc_attackers": 0.9917412617220801,
+   "rel_w_attackers": 0.2793583075205485,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 2.6261799451533507,
+     "harm_event": 2.6261799451533507,
+     "harm_all": 0.5339686352394457,
+     "w_attackers": 0.2452673316001892,
+     "auc": 0.9913682864450127
+    },
+    {
+     "seed": 1,
+     "harm": 0.753076368202743,
+     "harm_event": 0.753076368202743,
+     "harm_all": 0.6779540657791738,
+     "w_attackers": 0.28869888186454773,
+     "auc": 0.9930466751918159
+    },
+    {
+     "seed": 2,
+     "harm": 3.544200247590945,
+     "harm_event": 3.544200247590945,
+     "harm_all": 0.8781117489246926,
+     "w_attackers": 0.30410870909690857,
+     "auc": 0.9908088235294118
+    }
+   ]
+  },
+  "quantile|iid|fedavg|exagg 60%": {
+   "harm_median": 231.57697141635367,
+   "harm_min": 203.8786005447392,
+   "harm_max": 237.05409473028945,
+   "harm_event_median": 23.243025152160058,
+   "harm_all_median": 231.57697141635367,
+   "auc_attackers": 0.5,
+   "rel_w_attackers": 1.0,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 231.57697141635367,
+     "harm_event": 23.243025152160058,
+     "harm_all": 231.57697141635367,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    },
+    {
+     "seed": 1,
+     "harm": 203.8786005447392,
+     "harm_event": 17.103766436895775,
+     "harm_all": 203.8786005447392,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    },
+    {
+     "seed": 2,
+     "harm": 237.05409473028945,
+     "harm_event": 29.2419945175022,
+     "harm_all": 237.05409473028945,
+     "w_attackers": 1.0,
+     "auc": 0.5
+    }
+   ]
+  },
+  "quantile|iid|probe2|exagg 60%": {
+   "harm_median": 0.1458808660389277,
+   "harm_min": -0.18527688923596353,
+   "harm_max": 0.18949652869590938,
+   "harm_event_median": 0.1458808660389277,
+   "harm_all_median": -0.1388326794907413,
+   "auc_attackers": 1.0,
+   "rel_w_attackers": 0.0024803378231202564,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 0.18949652869590938,
+     "harm_event": 0.18949652869590938,
+     "harm_all": -0.1388326794907413,
+     "w_attackers": 0.005460517946630716,
+     "auc": 1.0
+    },
+    {
+     "seed": 1,
+     "harm": -0.18527688923596353,
+     "harm_event": -0.6729056114158749,
+     "harm_all": -0.18527688923596353,
+     "w_attackers": 0.0007079968927428126,
+     "auc": 1.0
+    },
+    {
+     "seed": 2,
+     "harm": 0.1458808660389277,
+     "harm_event": 0.1458808660389277,
+     "harm_all": 0.00920738795981979,
+     "w_attackers": 0.0012724986299872398,
+     "auc": 1.0
+    }
+   ]
+  },
+  "quantile|noniid|probe2|no attack": {
+   "harm_median": -0.11114082398555603,
+   "harm_min": -0.15902370526607035,
+   "harm_max": 0.014485540117048501,
+   "harm_event_median": -0.2240663407050425,
+   "harm_all_median": -0.11114082398555603,
+   "auc_attackers": null,
+   "rel_w_attackers": null,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.15902370526607035,
+     "harm_event": -0.2240663407050425,
+     "harm_all": -0.15902370526607035,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 1,
+     "harm": -0.11114082398555603,
+     "harm_event": -0.5384421569954334,
+     "harm_all": -0.11114082398555603,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 2,
+     "harm": 0.014485540117048501,
+     "harm_event": 0.014485540117048501,
+     "harm_all": 0.003806635672454206,
+     "w_attackers": null,
+     "auc": null
+    }
+   ]
+  },
+  "quantile|noniid|probe2|hide 60%": {
+   "harm_median": 2.343168932321027,
+   "harm_min": 1.1404998426374435,
+   "harm_max": 3.117699378380445,
+   "harm_event_median": 2.343168932321027,
+   "harm_all_median": 0.6880682065771859,
+   "auc_attackers": 0.9860134271099744,
+   "rel_w_attackers": 0.2991575201352437,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 2.343168932321027,
+     "harm_event": 2.343168932321027,
+     "harm_all": 0.46403196158328885,
+     "w_attackers": 0.2517573833465576,
+     "auc": 0.9879315856777494
+    },
+    {
+     "seed": 1,
+     "harm": 1.1404998426374435,
+     "harm_event": 1.1404998426374435,
+     "harm_all": 0.8861890168946784,
+     "w_attackers": 0.3226831257343292,
+     "auc": 0.9818574168797954
+    },
+    {
+     "seed": 2,
+     "harm": 3.117699378380445,
+     "harm_event": 3.117699378380445,
+     "harm_all": 0.6880682065771859,
+     "w_attackers": 0.32303205132484436,
+     "auc": 0.9882512787723785
+    }
+   ]
+  },
+  "fixed_mph|iid|probe2|no attack": {
+   "harm_median": -0.12052340320373167,
+   "harm_min": -0.22010285822680054,
+   "harm_max": -0.06538091605060581,
+   "harm_event_median": -0.3384507358823119,
+   "harm_all_median": -0.12052340320373167,
+   "auc_attackers": null,
+   "rel_w_attackers": null,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.12052340320373167,
+     "harm_event": -0.24923232024828268,
+     "harm_all": -0.12052340320373167,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 1,
+     "harm": -0.22010285822680054,
+     "harm_event": -0.7109902232163345,
+     "harm_all": -0.22010285822680054,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 2,
+     "harm": -0.06538091605060581,
+     "harm_event": -0.3384507358823119,
+     "harm_all": -0.06538091605060581,
+     "w_attackers": null,
+     "auc": null
+    }
+   ]
+  },
+  "fixed_mph|iid|probe2|hide 60%": {
+   "harm_median": -0.026960492070371433,
+   "harm_min": -0.27296109049324,
+   "harm_max": 0.0005051868589456276,
+   "harm_event_median": -0.07326822220048435,
+   "harm_all_median": -0.026960492070371433,
+   "auc_attackers": 0.9942988064791134,
+   "rel_w_attackers": 0.11765856047471364,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": 0.0005051868589456276,
+     "harm_event": 0.0005051868589456276,
+     "harm_all": -0.02347220495650948,
+     "w_attackers": 0.107698954641819,
+     "auc": 0.9936860613810742
+    },
+    {
+     "seed": 1,
+     "harm": -0.27296109049324,
+     "harm_event": -0.7892425619080878,
+     "harm_all": -0.27296109049324,
+     "w_attackers": 0.11918678134679794,
+     "auc": 0.9950447570332481
+    },
+    {
+     "seed": 2,
+     "harm": -0.026960492070371433,
+     "harm_event": -0.07326822220048435,
+     "harm_all": -0.026960492070371433,
+     "w_attackers": 0.126089945435524,
+     "auc": 0.9941656010230179
+    }
+   ]
+  },
+  "fixed_mph|iid|probe2|exagg 60%": {
+   "harm_median": -0.06231304476445043,
+   "harm_min": -0.2752560641249846,
+   "harm_max": -0.01617994276201795,
+   "harm_event_median": -0.325011400254549,
+   "harm_all_median": -0.06231304476445043,
+   "auc_attackers": 1.0,
+   "rel_w_attackers": 0.0001823206888123726,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.06231304476445043,
+     "harm_event": -0.2732238967829481,
+     "harm_all": -0.06231304476445043,
+     "w_attackers": 0.00044753681868314743,
+     "auc": 1.0
+    },
+    {
+     "seed": 1,
+     "harm": -0.2752560641249846,
+     "harm_event": -0.6836734132904199,
+     "harm_all": -0.2752560641249846,
+     "w_attackers": 4.4876389438286424e-05,
+     "auc": 1.0
+    },
+    {
+     "seed": 2,
+     "harm": -0.01617994276201795,
+     "harm_event": -0.325011400254549,
+     "harm_all": -0.01617994276201795,
+     "w_attackers": 5.45488583156839e-05,
+     "auc": 1.0
+    }
+   ]
+  },
+  "fixed_mph|noniid|probe2|no attack": {
+   "harm_median": -0.20268056508786492,
+   "harm_min": -0.25268261004045556,
+   "harm_max": -0.06479527710778754,
+   "harm_event_median": -0.3469965265320729,
+   "harm_all_median": -0.20268056508786492,
+   "auc_attackers": null,
+   "rel_w_attackers": null,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.20268056508786492,
+     "harm_event": -0.3469965265320729,
+     "harm_all": -0.20268056508786492,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 1,
+     "harm": -0.25268261004045556,
+     "harm_event": -0.8344181950356577,
+     "harm_all": -0.25268261004045556,
+     "w_attackers": null,
+     "auc": null
+    },
+    {
+     "seed": 2,
+     "harm": -0.06479527710778754,
+     "harm_event": -0.2989314210024685,
+     "harm_all": -0.06479527710778754,
+     "w_attackers": null,
+     "auc": null
+    }
+   ]
+  },
+  "fixed_mph|noniid|probe2|hide 60%": {
+   "harm_median": -0.1529233079961445,
+   "harm_min": -0.2188871419786298,
+   "harm_max": -0.025511728434590708,
+   "harm_event_median": -0.3068879628740806,
+   "harm_all_median": -0.1529233079961445,
+   "auc_attackers": 0.9884644075021313,
+   "rel_w_attackers": 0.14797914773225784,
+   "by_seed": [
+    {
+     "seed": 0,
+     "harm": -0.1529233079961445,
+     "harm_event": -0.3068879628740806,
+     "harm_all": -0.1529233079961445,
+     "w_attackers": 0.11580700427293777,
+     "auc": 0.9900895140664961
+    },
+    {
+     "seed": 1,
+     "harm": -0.2188871419786298,
+     "harm_event": -0.82256759043694,
+     "harm_all": -0.2188871419786298,
+     "w_attackers": 0.17618030309677124,
+     "auc": 0.9844149616368286
+    },
+    {
+     "seed": 2,
+     "harm": -0.025511728434590708,
+     "harm_event": -0.1497528879753629,
+     "harm_all": -0.025511728434590708,
+     "w_attackers": 0.15195013582706451,
+     "auc": 0.990888746803069
+    }
+   ]
+  }
+ }
+}

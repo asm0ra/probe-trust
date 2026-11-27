@@ -1,0 +1,324 @@
+{
+ "source": "data.ca.gov dataset 'ccrs', resource Crashes_2017 (publisher: California Highway Patrol, Public Domain)",
+ "raw_sha256": "009a9e86be7c5de8e233360052e8e3c22e7b3bcff636081a77fca60a588af61f",
+ "n_bbox": 3518,
+ "n_on_corridor_roads": 2306,
+ "radius": {
+  "0.5 km": {
+   "n_crashes_with_sensor": 1884,
+   "definitions": {
+    "0.55/0.65": {
+     "n_crashes": 1883,
+     "p_event_near_crash": 0.1248008497079129,
+     "p_event_matched_control": 0.09572490706319703,
+     "lift": 1.3037447988904298,
+     "lift_ci95": [
+      1.1721114659708554,
+      1.4422017450878173
+     ],
+     "diff_ci95": [
+      0.01674588422729687,
+      0.041564878739599936
+     ],
+     "n_episodes": 16724,
+     "share_episodes_with_crash": 0.017459937813920114,
+     "share_episodes_with_placebo_crash": 0.011779478593637885
+    },
+    "0.55/0.75": {
+     "n_crashes": 1883,
+     "p_event_near_crash": 0.16250663834306958,
+     "p_event_matched_control": 0.12403965303593556,
+     "lift": 1.310118452975596,
+     "lift_ci95": [
+      1.201746849962816,
+      1.4191305206156957
+     ],
+     "diff_ci95": [
+      0.025429058240396533,
+      0.05094729155602762
+     ],
+     "n_episodes": 21422,
+     "share_episodes_with_crash": 0.017412006348613576,
+     "share_episodes_with_placebo_crash": 0.012183736345812716
+    },
+    "0.55/0.85": {
+     "n_crashes": 1883,
+     "p_event_near_crash": 0.20446096654275092,
+     "p_event_matched_control": 0.15331917153478491,
+     "lift": 1.3335642535503982,
+     "lift_ci95": [
+      1.2389878908179532,
+      1.4346881280712216
+     ],
+     "diff_ci95": [
+      0.036970481501150655,
+      0.06531332979288369
+     ],
+     "n_episodes": 25955,
+     "share_episodes_with_crash": 0.018878828742053554,
+     "share_episodes_with_placebo_crash": 0.013022539009824696
+    },
+    "0.65/0.65": {
+     "n_crashes": 1883,
+     "p_event_near_crash": 0.14976101964949548,
+     "p_event_matched_control": 0.10893963533368738,
+     "lift": 1.3747156321091973,
+     "lift_ci95": [
+      1.255537654259827,
+      1.5030767785483048
+     ],
+     "diff_ci95": [
+      0.028011594972561518,
+      0.053514560099132594
+     ],
+     "n_episodes": 20338,
+     "share_episodes_with_crash": 0.016815812764283608,
+     "share_episodes_with_placebo_crash": 0.012636444094797914
+    },
+    "0.65/0.75": {
+     "n_crashes": 1883,
+     "p_event_near_crash": 0.19596388741370155,
+     "p_event_matched_control": 0.1482828819260046,
+     "lift": 1.3215543484749,
+     "lift_ci95": [
+      1.2272236953198061,
+      1.4203320764771499
+     ],
+     "diff_ci95": [
+      0.03433970614268012,
+      0.06137413701540096
+     ],
+     "n_episodes": 26983,
+     "share_episodes_with_crash": 0.016380684134455026,
+     "share_episodes_with_placebo_crash": 0.013415854426861357
+    },
+    "0.65/0.85": {
+     "n_crashes": 1883,
+     "p_event_near_crash": 0.25544344131704727,
+     "p_event_matched_control": 0.1931315277040184,
+     "lift": 1.3226397800183318,
+     "lift_ci95": [
+      1.2417889611362676,
+      1.4088375721085709
+     ],
+     "diff_ci95": [
+      0.04700787750044256,
+      0.07776730394760135
+     ],
+     "n_episodes": 33894,
+     "share_episodes_with_crash": 0.018026789402254086,
+     "share_episodes_with_placebo_crash": 0.013837257331681124
+    },
+    "0.75/0.65": {
+     "n_crashes": 1883,
+     "p_event_near_crash": 0.16728624535315986,
+     "p_event_matched_control": 0.12310143388210304,
+     "lift": 1.35893011216566,
+     "lift_ci95": [
+      1.2549600040649058,
+      1.4765309190268385
+     ],
+     "diff_ci95": [
+      0.03181890600106214,
+      0.05687820853248363
+     ],
+     "n_episodes": 22813,
+     "share_episodes_with_crash": 0.01621882260114847,
+     "share_episodes_with_placebo_crash": 0.013018892736597554
+    },
+    "0.75/0.75": {
+     "n_crashes": 1883,
+     "p_event_near_crash": 0.2177376526818906,
+     "p_event_matched_control": 0.17021596742786332,
+     "lift": 1.2791846497842028,
+     "lift_ci95": [
+      1.1965454598942047,
+      1.36730847456168
+     ],
+     "diff_ci95": [
+      0.0339701717118074,
+      0.06141861391396708
+     ],
+     "n_episodes": 31281,
+     "share_episodes_with_crash": 0.015344777980243599,
+     "share_episodes_with_placebo_crash": 0.013266839295418945
+    },
+    "0.75/0.85": {
+     "n_crashes": 1883,
+     "p_event_near_crash": 0.29580456718003184,
+     "p_event_matched_control": 0.22904053814834482,
+     "lift": 1.291494377246203,
+     "lift_ci95": [
+      1.2247144175704925,
+      1.3670402939107063
+     ],
+     "diff_ci95": [
+      0.05199128164276863,
+      0.08262059656576386
+     ],
+     "n_episodes": 41393,
+     "share_episodes_with_crash": 0.016983547942888894,
+     "share_episodes_with_placebo_crash": 0.01338390549126664
+    }
+   }
+  },
+  "1.0 km": {
+   "n_crashes_with_sensor": 2136,
+   "definitions": {
+    "0.55/0.65": {
+     "n_crashes": 2135,
+     "p_event_near_crash": 0.16159250585480095,
+     "p_event_matched_control": 0.1204839968774395,
+     "lift": 1.341194764804976,
+     "lift_ci95": [
+      1.2376529877541034,
+      1.4539709492464135
+     ],
+     "diff_ci95": [
+      0.02906303669008587,
+      0.05367154566744732
+     ],
+     "n_episodes": 16724,
+     "share_episodes_with_crash": 0.03324563501554652,
+     "share_episodes_with_placebo_crash": 0.024695049031332218
+    },
+    "0.55/0.75": {
+     "n_crashes": 2135,
+     "p_event_near_crash": 0.2117096018735363,
+     "p_event_matched_control": 0.1592661982825917,
+     "lift": 1.3292814429957849,
+     "lift_ci95": [
+      1.239253839999532,
+      1.4206385383826745
+     ],
+     "diff_ci95": [
+      0.03864929742388759,
+      0.06574551131928182
+     ],
+     "n_episodes": 21422,
+     "share_episodes_with_crash": 0.03370366912519839,
+     "share_episodes_with_placebo_crash": 0.024880963495471944
+    },
+    "0.55/0.85": {
+     "n_crashes": 2135,
+     "p_event_near_crash": 0.2711943793911007,
+     "p_event_matched_control": 0.20241217798594846,
+     "lift": 1.3398125650815689,
+     "lift_ci95": [
+      1.2640173954197496,
+      1.422857835413889
+     ],
+     "diff_ci95": [
+      0.05419984387197502,
+      0.08416939890710383
+     ],
+     "n_episodes": 25955,
+     "share_episodes_with_crash": 0.03698709304565594,
+     "share_episodes_with_placebo_crash": 0.02639183201695242
+    },
+    "0.65/0.65": {
+     "n_crashes": 2135,
+     "p_event_near_crash": 0.1864168618266979,
+     "p_event_matched_control": 0.1350663544106167,
+     "lift": 1.3801872615882558,
+     "lift_ci95": [
+      1.2820509527967539,
+      1.4867591036557224
+     ],
+     "diff_ci95": [
+      0.038290398126463704,
+      0.06441881342701015
+     ],
+     "n_episodes": 20338,
+     "share_episodes_with_crash": 0.033287442226374274,
+     "share_episodes_with_placebo_crash": 0.02551873340544793
+    },
+    "0.65/0.75": {
+     "n_crashes": 2135,
+     "p_event_near_crash": 0.24402810304449649,
+     "p_event_matched_control": 0.18733801717408277,
+     "lift": 1.302608550712559,
+     "lift_ci95": [
+      1.224286142821558,
+      1.3840259081618589
+     ],
+     "diff_ci95": [
+      0.04254469164715067,
+      0.07089793130366902
+     ],
+     "n_episodes": 26983,
+     "share_episodes_with_crash": 0.03335433421042879,
+     "share_episodes_with_placebo_crash": 0.026164622169514137
+    },
+    "0.65/0.85": {
+     "n_crashes": 2135,
+     "p_event_near_crash": 0.3189695550351288,
+     "p_event_matched_control": 0.24485558157689305,
+     "lift": 1.3026844353758846,
+     "lift_ci95": [
+      1.2377496316925416,
+      1.3699097479888398
+     ],
+     "diff_ci95": [
+      0.05913329430132709,
+      0.08934660421545668
+     ],
+     "n_episodes": 33894,
+     "share_episodes_with_crash": 0.036407623768218565,
+     "share_episodes_with_placebo_crash": 0.027467988434531184
+    },
+    "0.75/0.65": {
+     "n_crashes": 2135,
+     "p_event_near_crash": 0.20421545667447308,
+     "p_event_matched_control": 0.15579234972677597,
+     "lift": 1.3108182592574034,
+     "lift_ci95": [
+      1.2231852617935466,
+      1.402555331247697
+     ],
+     "diff_ci95": [
+      0.03531596409055426,
+      0.06184621389539425
+     ],
+     "n_episodes": 22813,
+     "share_episodes_with_crash": 0.03195546398983036,
+     "share_episodes_with_placebo_crash": 0.026300793407267785
+    },
+    "0.75/0.75": {
+     "n_crashes": 2135,
+     "p_event_near_crash": 0.26229508196721313,
+     "p_event_matched_control": 0.20854020296643247,
+     "lift": 1.2577674627536124,
+     "lift_ci95": [
+      1.190596094374471,
+      1.3292112001304088
+     ],
+     "diff_ci95": [
+      0.039936963309914135,
+      0.06757357533177205
+     ],
+     "n_episodes": 31281,
+     "share_episodes_with_crash": 0.03206419232121735,
+     "share_episodes_with_placebo_crash": 0.026405805441002527
+    },
+    "0.75/0.85": {
+     "n_crashes": 2135,
+     "p_event_near_crash": 0.34988290398126465,
+     "p_event_matched_control": 0.27989851678376265,
+     "lift": 1.250034862641194,
+     "lift_ci95": [
+      1.193957337596869,
+      1.3089471073972199
+     ],
+     "diff_ci95": [
+      0.05505835284933645,
+      0.08514461358313818
+     ],
+     "n_episodes": 41393,
+     "share_episodes_with_crash": 0.034643538762592706,
+     "share_episodes_with_placebo_crash": 0.026671176285845432
+    }
+   }
+  }
+ }
+}
