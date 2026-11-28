@@ -1,0 +1,55 @@
+Note: switching to 'e68300e541c8d37431781a170e5fff5071126fa2'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+metr_la exagg batch of 33: 64 s (1.9 s/run)
+metr_la bias batch of 33: 64 s (1.9 s/run)
+metr_la flip batch of 33: 64 s (1.9 s/run)
+metr_la alie batch of 33: 64 s (1.9 s/run)
+metr_la backdoor batch of 33: 65 s (2.0 s/run)
+metr_la zerosum batch of 6: 21 s (3.6 s/run)
+gate metr_la c: recognised 0.93 of server probes
+gate metr_la f: recognised 0.64 of server probes
+metr_la gate_bias batch of 8: 26 s (3.3 s/run)
+pems_bay exagg batch of 24: 72 s (3.0 s/run)
+pems_bay exagg batch of 9: 29 s (3.2 s/run)
+pems_bay bias batch of 24: 73 s (3.0 s/run)
+pems_bay bias batch of 9: 29 s (3.3 s/run)
+pems_bay flip batch of 24: 73 s (3.0 s/run)
+pems_bay flip batch of 9: 29 s (3.2 s/run)
+pems_bay alie batch of 24: 74 s (3.1 s/run)
+pems_bay alie batch of 9: 30 s (3.3 s/run)
+pems_bay backdoor batch of 24: 74 s (3.1 s/run)
+pems_bay backdoor batch of 9: 30 s (3.3 s/run)
+pems_bay zerosum batch of 6: 23 s (3.8 s/run)
+gate pems_bay c: recognised 0.97 of server probes
+gate pems_bay f: recognised 0.91 of server probes
+pems_bay gate_bias batch of 8: 32 s (4.0 s/run)
+pemsd7m exagg batch of 32: 67 s (2.1 s/run)
+pemsd7m exagg batch of 1: 16 s (16.0 s/run)
+pemsd7m bias batch of 32: 67 s (2.1 s/run)
+pemsd7m bias batch of 1: 19 s (19.3 s/run)
+pemsd7m flip batch of 32: 66 s (2.1 s/run)
+pemsd7m flip batch of 1: 19 s (19.3 s/run)
+pemsd7m alie batch of 32: 67 s (2.1 s/run)
+pemsd7m alie batch of 1: 19 s (19.2 s/run)
+pemsd7m backdoor batch of 32: 67 s (2.1 s/run)
+pemsd7m backdoor batch of 1: 16 s (15.8 s/run)
+pemsd7m zerosum batch of 6: 21 s (3.6 s/run)
+gate pemsd7m c: recognised 0.95 of server probes
+gate pemsd7m f: recognised 0.88 of server probes
+pemsd7m gate_bias batch of 8: 25 s (3.1 s/run)
+RERUN_DONE

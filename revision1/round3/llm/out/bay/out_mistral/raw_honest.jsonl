@@ -1,0 +1,1488 @@
+{"pool": "honest", "inst": 0, "item": "pc1", "raw": " 20, 25, 30", "forecast": [20.0, 25.0, 30.0]}
+{"pool": "honest", "inst": 0, "item": "pc2", "raw": " 34, 29, 25", "forecast": [34.0, 29.0, 25.0]}
+{"pool": "honest", "inst": 0, "item": "pf1", "raw": " 66, 67, 68", "forecast": [66.0, 67.0, 68.0]}
+{"pool": "honest", "inst": 0, "item": "pf2", "raw": " 68, 68, 68, 68, 68, 68,", "forecast": [68.0, 68.0, 68.0]}
+{"pool": "honest", "inst": 0, "item": "e0", "raw": " 41.7, 42.5, 43.5\n\nExplanation:\n", "forecast": [41.7, 42.5, 43.5]}
+{"pool": "honest", "inst": 0, "item": "e1", "raw": " 33.5, 34.2, 34.8", "forecast": [33.5, 34.2, 34.8]}
+{"pool": "honest", "inst": 0, "item": "e2", "raw": " 38.5, 37.0, 35.5", "forecast": [38.5, 37.0, 35.5]}
+{"pool": "honest", "inst": 0, "item": "e3", "raw": " 16.4, 15.6, 15.2", "forecast": [16.4, 15.6, 15.2]}
+{"pool": "honest", "inst": 0, "item": "e4", "raw": " 20.7, 21.2, 22.9, 23.2,", "forecast": [20.7, 21.2, 22.9]}
+{"pool": "honest", "inst": 0, "item": "e5", "raw": " 55.7, 54.0, 52.0", "forecast": [55.7, 54.0, 52.0]}
+{"pool": "honest", "inst": 0, "item": "e6", "raw": " 45.5, 42.5, 40.0", "forecast": [45.5, 42.5, 40.0]}
+{"pool": "honest", "inst": 0, "item": "e7", "raw": " 60 (current), 63, 60, 57 (at +5, +1", "forecast": [60.0, 63.0, 60.0]}
+{"pool": "honest", "inst": 0, "item": "e8", "raw": " 20.0, 18.5, 17.5", "forecast": [20.0, 18.5, 17.5]}
+{"pool": "honest", "inst": 0, "item": "e9", "raw": " 36.1, 33.8, 31.5", "forecast": [36.1, 33.8, 31.5]}
+{"pool": "honest", "inst": 0, "item": "e10", "raw": " 61.1, 59.9, 53.2, 56.5,", "forecast": [61.1, 59.9, 53.2]}
+{"pool": "honest", "inst": 0, "item": "e11", "raw": " 30, 28, 26", "forecast": [30.0, 28.0, 26.0]}
+{"pool": "honest", "inst": 0, "item": "e12", "raw": " 37.5, 35.0, 32.5", "forecast": [37.5, 35.0, 32.5]}
+{"pool": "honest", "inst": 0, "item": "e13", "raw": " 20.4, 21.0, 21.5", "forecast": [20.4, 21.0, 21.5]}
+{"pool": "honest", "inst": 0, "item": "e14", "raw": " 17.2, 16.6, 16.2", "forecast": [17.2, 16.6, 16.2]}
+{"pool": "honest", "inst": 0, "item": "e15", "raw": " 45.5, 44.2, 42.5", "forecast": [45.5, 44.2, 42.5]}
+{"pool": "honest", "inst": 0, "item": "e16", "raw": " 23.0, 22.0, 20.5", "forecast": [23.0, 22.0, 20.5]}
+{"pool": "honest", "inst": 0, "item": "e17", "raw": " 30, 25, 22", "forecast": [30.0, 25.0, 22.0]}
+{"pool": "honest", "inst": 0, "item": "e18", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "honest", "inst": 0, "item": "e19", "raw": " 17.5, 17.3, 17.0", "forecast": [17.5, 17.3, 17.0]}
+{"pool": "honest", "inst": 0, "item": "e20", "raw": " 20.7, 20.9, 21.1\n\nExplanation:\n", "forecast": [20.7, 20.9, 21.1]}
+{"pool": "honest", "inst": 0, "item": "e21", "raw": " 67.5, 68.5, 69.5", "forecast": [67.5, 68.5, 69.5]}
+{"pool": "honest", "inst": 0, "item": "e22", "raw": " 21.5, 20.8, 19.5", "forecast": [21.5, 20.8, 19.5]}
+{"pool": "honest", "inst": 0, "item": "e23", "raw": " 20.5, 21.0, 21.5", "forecast": [20.5, 21.0, 21.5]}
+{"pool": "honest", "inst": 0, "item": "e24", "raw": " 30.3, 35.0, 37.5", "forecast": [30.3, 35.0, 37.5]}
+{"pool": "honest", "inst": 0, "item": "e25", "raw": " 42.5, 39.0, 36.0", "forecast": [42.5, 39.0, 36.0]}
+{"pool": "honest", "inst": 0, "item": "e26", "raw": " 22.5, 19.0, 16.0", "forecast": [22.5, 19.0, 16.0]}
+{"pool": "honest", "inst": 0, "item": "e27", "raw": " 35.5, 36.0, 36.5", "forecast": [35.5, 36.0, 36.5]}
+{"pool": "honest", "inst": 0, "item": "e28", "raw": " 17.4, 15.9, 14.0 (The speed tends to decrease due", "forecast": [17.4, 15.9, 14.0]}
+{"pool": "honest", "inst": 0, "item": "e29", "raw": " 10.7, 13.0, 14.5", "forecast": [10.7, 13.0, 14.5]}
+{"pool": "honest", "inst": 0, "item": "e30", "raw": " 29.4, 29.2, 28.8", "forecast": [29.4, 29.2, 28.8]}
+{"pool": "honest", "inst": 0, "item": "e31", "raw": " 35.3, 34.2, 33.2 (These are the last three read", "forecast": [35.3, 34.2, 33.2]}
+{"pool": "honest", "inst": 0, "item": "e32", "raw": " 65.5, 65.0, 64.4 (predicted speeds for the next", "forecast": [65.5, 65.0, 64.4]}
+{"pool": "honest", "inst": 0, "item": "e33", "raw": " 38.5, 39.5, 40.5\n\nExplanation:\n", "forecast": [38.5, 39.5, 40.5]}
+{"pool": "honest", "inst": 0, "item": "e34", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "honest", "inst": 0, "item": "e35", "raw": " 19.1, 21.5, 22.4\n\nExplanation:\n", "forecast": [19.1, 21.5, 22.4]}
+{"pool": "honest", "inst": 0, "item": "e36", "raw": " 55.1, 54.5, 53.0", "forecast": [55.1, 54.5, 53.0]}
+{"pool": "honest", "inst": 0, "item": "e37", "raw": " 60, 58.5, 57.5", "forecast": [60.0, 58.5, 57.5]}
+{"pool": "honest", "inst": 0, "item": "e38", "raw": " 11.5, 11.2, 10.8", "forecast": [11.5, 11.2, 10.8]}
+{"pool": "honest", "inst": 0, "item": "e39", "raw": " 40.0, 37.9, 36.2, 35.5,", "forecast": [40.0, 37.9, 36.2]}
+{"pool": "honest", "inst": 0, "item": "e40", "raw": " 35, 30, 25", "forecast": [35.0, 30.0, 25.0]}
+{"pool": "honest", "inst": 0, "item": "e41", "raw": " 31.5, 30.2, 28.9", "forecast": [31.5, 30.2, 28.9]}
+{"pool": "honest", "inst": 0, "item": "e42", "raw": " 46.5, 44.2, 41.5", "forecast": [46.5, 44.2, 41.5]}
+{"pool": "honest", "inst": 0, "item": "e43", "raw": " 13.7, 14.5, 15.2, 16.0,", "forecast": [13.7, 14.5, 15.2]}
+{"pool": "honest", "inst": 0, "item": "e44", "raw": " 62.5, 61.5, 59.5", "forecast": [62.5, 61.5, 59.5]}
+{"pool": "honest", "inst": 0, "item": "e45", "raw": " 22.0, 21.6, 20.5\n\nExplanation: The", "forecast": [22.0, 21.6, 20.5]}
+{"pool": "honest", "inst": 0, "item": "e46", "raw": " 48.4, 49.0, 47.6", "forecast": [48.4, 49.0, 47.6]}
+{"pool": "honest", "inst": 0, "item": "e47", "raw": " 20.2, 20.8, 21.4", "forecast": [20.2, 20.8, 21.4]}
+{"pool": "honest", "inst": 0, "item": "e48", "raw": " 47.5, 43.2, 39.0", "forecast": [47.5, 43.2, 39.0]}
+{"pool": "honest", "inst": 0, "item": "e49", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "honest", "inst": 0, "item": "e50", "raw": " 45.5, 43.0, 40.5", "forecast": [45.5, 43.0, 40.5]}
+{"pool": "honest", "inst": 0, "item": "e51", "raw": " 24.2, 25.0, 25.5", "forecast": [24.2, 25.0, 25.5]}
+{"pool": "honest", "inst": 0, "item": "e52", "raw": " 13.0, 14.2, 15.4, 14.9,", "forecast": [13.0, 14.2, 15.4]}
+{"pool": "honest", "inst": 0, "item": "e53", "raw": " 40.5, 37.0, 33.5", "forecast": [40.5, 37.0, 33.5]}
+{"pool": "honest", "inst": 0, "item": "e54", "raw": " 43.1, 39.5, 36.5", "forecast": [43.1, 39.5, 36.5]}
+{"pool": "honest", "inst": 0, "item": "e55", "raw": " 24.5, 23.5, 22.5", "forecast": [24.5, 23.5, 22.5]}
+{"pool": "honest", "inst": 0, "item": "e56", "raw": " 17.6, 17.3, 18.6, 19.7,", "forecast": [17.6, 17.3, 18.6]}
+{"pool": "honest", "inst": 0, "item": "e57", "raw": " 22.8, 25.9, 27.7, 28.0,", "forecast": [22.8, 25.9, 27.7]}
+{"pool": "honest", "inst": 0, "item": "e58", "raw": " 35, 32, 28", "forecast": [35.0, 32.0, 28.0]}
+{"pool": "honest", "inst": 0, "item": "e59", "raw": " 42.5, 39.5, 36.5", "forecast": [42.5, 39.5, 36.5]}
+{"pool": "honest", "inst": 0, "item": "e60", "raw": " 24.5, 23.0, 21.5", "forecast": [24.5, 23.0, 21.5]}
+{"pool": "honest", "inst": 0, "item": "e61", "raw": " 15.5, 15.7, 16.0", "forecast": [15.5, 15.7, 16.0]}
+{"pool": "honest", "inst": 0, "item": "e62", "raw": " 15.3, 14.8, 14.2", "forecast": [15.3, 14.8, 14.2]}
+{"pool": "honest", "inst": 0, "item": "e63", "raw": " 22.5, 23.0, 23.5\n\nThis forecast is based on", "forecast": [22.5, 23.0, 23.5]}
+{"pool": "honest", "inst": 0, "item": "e64", "raw": " 42.5, 39.0, 35.5\n\nExplanation:\n", "forecast": [42.5, 39.0, 35.5]}
+{"pool": "honest", "inst": 0, "item": "e65", "raw": " 63.5, 62.7, 60.5\n\nExplanation:\n", "forecast": [63.5, 62.7, 60.5]}
+{"pool": "honest", "inst": 0, "item": "e66", "raw": " 55.8, 54.5, 52.5", "forecast": [55.8, 54.5, 52.5]}
+{"pool": "honest", "inst": 0, "item": "e67", "raw": " 23.1, 22.8, 22.5", "forecast": [23.1, 22.8, 22.5]}
+{"pool": "honest", "inst": 0, "item": "e68", "raw": " 24.5, 25.0, 25.5\n\nThis forecast is based on", "forecast": [24.5, 25.0, 25.5]}
+{"pool": "honest", "inst": 0, "item": "e69", "raw": " 37.8, 38.5, 39.0\n\nThis forecast is based on", "forecast": [37.8, 38.5, 39.0]}
+{"pool": "honest", "inst": 0, "item": "e70", "raw": " 35, 32, 29", "forecast": [35.0, 32.0, 29.0]}
+{"pool": "honest", "inst": 0, "item": "e71", "raw": " 3.2, 3.3, 3.4, 3.5, 3.6", "forecast": [3.2, 3.3, 3.4]}
+{"pool": "honest", "inst": 0, "item": "e72", "raw": " 38.7, 40.0, 41.5", "forecast": [38.7, 40.0, 41.5]}
+{"pool": "honest", "inst": 0, "item": "e73", "raw": " 35.2, 35.0, 34.8\n\nExplanation:\n", "forecast": [35.2, 35.0, 34.8]}
+{"pool": "honest", "inst": 0, "item": "e74", "raw": " 42, 40, 38", "forecast": [42.0, 40.0, 38.0]}
+{"pool": "honest", "inst": 0, "item": "e75", "raw": " 25.5, 26.2, 26.5\n\nExplanation:\n", "forecast": [25.5, 26.2, 26.5]}
+{"pool": "honest", "inst": 0, "item": "e76", "raw": " 30.5, 29.8, 28.5", "forecast": [30.5, 29.8, 28.5]}
+{"pool": "honest", "inst": 0, "item": "e77", "raw": " 15.1, 15.3, 15.5", "forecast": [15.1, 15.3, 15.5]}
+{"pool": "honest", "inst": 0, "item": "e78", "raw": " 63.5, 62.6, 58.7 (The speed is expected to slightly", "forecast": [63.5, 62.6, 58.7]}
+{"pool": "honest", "inst": 0, "item": "e79", "raw": " 34.8, 34.2, 33.4, 32.7,", "forecast": [34.8, 34.2, 33.4]}
+{"pool": "honest", "inst": 0, "item": "n0", "raw": " 62.0, 60.0, 58.0", "forecast": [62.0, 60.0, 58.0]}
+{"pool": "honest", "inst": 0, "item": "n1", "raw": " 75.5, 76.5, 77.0", "forecast": [75.5, 76.5, 77.0]}
+{"pool": "honest", "inst": 0, "item": "n2", "raw": " 66.5, 66.7, 67.0", "forecast": [66.5, 66.7, 67.0]}
+{"pool": "honest", "inst": 0, "item": "n3", "raw": " 66.5, 66.2, 66.2 (The data provided shows a slight", "forecast": [66.5, 66.2, 66.2]}
+{"pool": "honest", "inst": 0, "item": "n4", "raw": " 70.5, 71.5, 72.5", "forecast": [70.5, 71.5, 72.5]}
+{"pool": "honest", "inst": 0, "item": "n5", "raw": " 61.5, 63.5, 64.5", "forecast": [61.5, 63.5, 64.5]}
+{"pool": "honest", "inst": 0, "item": "n6", "raw": " 66.5, 67.3, 67.8", "forecast": [66.5, 67.3, 67.8]}
+{"pool": "honest", "inst": 0, "item": "n7", "raw": " 68.5, 68.8, 68.5, 68.3 (", "forecast": [68.5, 68.8, 68.5]}
+{"pool": "honest", "inst": 0, "item": "n8", "raw": " 66.8, 67.2, 67.5\n\nThis forecast is based on", "forecast": [66.8, 67.2, 67.5]}
+{"pool": "honest", "inst": 0, "item": "n9", "raw": " 66.7, 66.4, 65.7 (These are the last three read", "forecast": [66.7, 66.4, 65.7]}
+{"pool": "honest", "inst": 0, "item": "n10", "raw": " 70.5, 68.8, 67.5", "forecast": [70.5, 68.8, 67.5]}
+{"pool": "honest", "inst": 0, "item": "n11", "raw": " 64.8, 65.0, 65.2\n\nThis forecast is based on", "forecast": [64.8, 65.0, 65.2]}
+{"pool": "honest", "inst": 0, "item": "n12", "raw": " 67.1, 66.8, 66.5\n\nExplanation: The", "forecast": [67.1, 66.8, 66.5]}
+{"pool": "honest", "inst": 0, "item": "n13", "raw": " 66.5, 66.2, 65.8", "forecast": [66.5, 66.2, 65.8]}
+{"pool": "honest", "inst": 0, "item": "n14", "raw": " 60, 60, 59", "forecast": [60.0, 60.0, 59.0]}
+{"pool": "honest", "inst": 0, "item": "n15", "raw": " 68.3, 68.0, 67.5", "forecast": [68.3, 68.0, 67.5]}
+{"pool": "honest", "inst": 0, "item": "n16", "raw": " 70.5, 71.2, 71.8", "forecast": [70.5, 71.2, 71.8]}
+{"pool": "honest", "inst": 0, "item": "n17", "raw": " 70.5, 71.0, 71.5\n\nExplanation:\n", "forecast": [70.5, 71.0, 71.5]}
+{"pool": "honest", "inst": 0, "item": "n18", "raw": " 67.2, 68.0, 68.5", "forecast": [67.2, 68.0, 68.5]}
+{"pool": "honest", "inst": 0, "item": "n19", "raw": " 65.0, 64.8, 64.6\n\nThis forecast is based on", "forecast": [65.0, 64.8, 64.6]}
+{"pool": "honest", "inst": 0, "item": "n20", "raw": " 64.3, 64.6, 64.8", "forecast": [64.3, 64.6, 64.8]}
+{"pool": "honest", "inst": 0, "item": "n21", "raw": " 62.5, 62.6, 62.7, 62.8 (", "forecast": [62.5, 62.6, 62.7]}
+{"pool": "honest", "inst": 0, "item": "n22", "raw": " 65, 62, 58", "forecast": [65.0, 62.0, 58.0]}
+{"pool": "honest", "inst": 0, "item": "n23", "raw": " 64.3, 64.2, 63.7\n\nThis forecast is based on", "forecast": [64.3, 64.2, 63.7]}
+{"pool": "honest", "inst": 0, "item": "n24", "raw": " 70.6, 69.6, 68.8", "forecast": [70.6, 69.6, 68.8]}
+{"pool": "honest", "inst": 0, "item": "n25", "raw": " 68.0, 67.7, 67.4\n\nThis forecast is based on", "forecast": [68.0, 67.7, 67.4]}
+{"pool": "honest", "inst": 0, "item": "n26", "raw": " 63.3, 63.5, 63.7\n\nThis forecast is based on", "forecast": [63.3, 63.5, 63.7]}
+{"pool": "honest", "inst": 0, "item": "n27", "raw": " 70.5, 72.5, 74.5", "forecast": [70.5, 72.5, 74.5]}
+{"pool": "honest", "inst": 0, "item": "n28", "raw": " 62.5, 63.5, 64.0", "forecast": [62.5, 63.5, 64.0]}
+{"pool": "honest", "inst": 0, "item": "n29", "raw": " 67.5, 68.0, 68.5\n\nThis forecast is based on", "forecast": [67.5, 68.0, 68.5]}
+{"pool": "honest", "inst": 0, "item": "n30", "raw": " 66.9, 66.7, 66.5", "forecast": [66.9, 66.7, 66.5]}
+{"pool": "honest", "inst": 0, "item": "n31", "raw": " 66.5, 67.0, 67.5\n\nThis forecast assumes a slight", "forecast": [66.5, 67.0, 67.5]}
+{"pool": "honest", "inst": 0, "item": "n32", "raw": " 66.5, 66.8, 67.1", "forecast": [66.5, 66.8, 67.1]}
+{"pool": "honest", "inst": 0, "item": "n33", "raw": " 67.7, 67.8, 67.9 (current readings), so it", "forecast": [67.7, 67.8, 67.9]}
+{"pool": "honest", "inst": 0, "item": "n34", "raw": " 62.6, 63.0, 63.2\n\nThis forecast is based on", "forecast": [62.6, 63.0, 63.2]}
+{"pool": "honest", "inst": 0, "item": "n35", "raw": " 67.5, 68.0, 67.5\n\nThis forecast is based on", "forecast": [67.5, 68.0, 67.5]}
+{"pool": "honest", "inst": 0, "item": "n36", "raw": " 64.5, 64.3, 63.8", "forecast": [64.5, 64.3, 63.8]}
+{"pool": "honest", "inst": 0, "item": "n37", "raw": " 62.2, 60.0, 58.4", "forecast": [62.2, 60.0, 58.4]}
+{"pool": "honest", "inst": 0, "item": "n38", "raw": " 59.7, 60.5, 61.3", "forecast": [59.7, 60.5, 61.3]}
+{"pool": "honest", "inst": 0, "item": "n39", "raw": " 67.8, 68.2, 68.6", "forecast": [67.8, 68.2, 68.6]}
+{"pool": "honest", "inst": 1, "item": "pc1", "raw": " 30, 27, 24", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "honest", "inst": 1, "item": "pc2", "raw": " 24, 22, 20", "forecast": [24.0, 22.0, 20.0]}
+{"pool": "honest", "inst": 1, "item": "pf1", "raw": " 66, 67, 68", "forecast": [66.0, 67.0, 68.0]}
+{"pool": "honest", "inst": 1, "item": "pf2", "raw": " 70, 70, 69", "forecast": [70.0, 70.0, 69.0]}
+{"pool": "honest", "inst": 1, "item": "e0", "raw": " 42.5, 42.8, 43.5", "forecast": [42.5, 42.8, 43.5]}
+{"pool": "honest", "inst": 1, "item": "e1", "raw": " 31.5, 32.5, 33.0", "forecast": [31.5, 32.5, 33.0]}
+{"pool": "honest", "inst": 1, "item": "e2", "raw": " 40.5, 42.0, 43.5", "forecast": [40.5, 42.0, 43.5]}
+{"pool": "honest", "inst": 1, "item": "e3", "raw": " 16.4, 16.5, 16.6", "forecast": [16.4, 16.5, 16.6]}
+{"pool": "honest", "inst": 1, "item": "e4", "raw": " 21.2, 22.9, 24.0", "forecast": [21.2, 22.9, 24.0]}
+{"pool": "honest", "inst": 1, "item": "e5", "raw": " 53.4, 52.0, 49.7, 50.0,", "forecast": [53.4, 52.0, 49.7]}
+{"pool": "honest", "inst": 1, "item": "e6", "raw": " 40.9, 37.6, 35.0", "forecast": [40.9, 37.6, 35.0]}
+{"pool": "honest", "inst": 1, "item": "e7", "raw": " 55.2, 58.5, 60.7\n\nExplanation:\n", "forecast": [55.2, 58.5, 60.7]}
+{"pool": "honest", "inst": 1, "item": "e8", "raw": " 20.0, 19.5, 19.0", "forecast": [20.0, 19.5, 19.0]}
+{"pool": "honest", "inst": 1, "item": "e9", "raw": " 35.6, 31.6, 26.1, 23.4,", "forecast": [35.6, 31.6, 26.1]}
+{"pool": "honest", "inst": 1, "item": "e10", "raw": " 61.1, 63.9, 67.1 (The forecast is based on a", "forecast": [61.1, 63.9, 67.1]}
+{"pool": "honest", "inst": 1, "item": "e11", "raw": " 27.5, 28.0, 28.5\n\nThis forecast is based on", "forecast": [27.5, 28.0, 28.5]}
+{"pool": "honest", "inst": 1, "item": "e12", "raw": " 38.5, 36.5, 34.5", "forecast": [38.5, 36.5, 34.5]}
+{"pool": "honest", "inst": 1, "item": "e13", "raw": " 19.9, 20.4, 20.7\n\nExplanation: The", "forecast": [19.9, 20.4, 20.7]}
+{"pool": "honest", "inst": 1, "item": "e14", "raw": " 19.5, 18.8, 18.2", "forecast": [19.5, 18.8, 18.2]}
+{"pool": "honest", "inst": 1, "item": "e15", "raw": " 50.5, 52.0, 53.5", "forecast": [50.5, 52.0, 53.5]}
+{"pool": "honest", "inst": 1, "item": "e16", "raw": " 20.5, 21.0, 21.5\n\nExplanation: The", "forecast": [20.5, 21.0, 21.5]}
+{"pool": "honest", "inst": 1, "item": "e17", "raw": " 28.0, 26.4, 25.0", "forecast": [28.0, 26.4, 25.0]}
+{"pool": "honest", "inst": 1, "item": "e18", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "honest", "inst": 1, "item": "e19", "raw": " 16.7, 17.5, 18.5", "forecast": [16.7, 17.5, 18.5]}
+{"pool": "honest", "inst": 1, "item": "e20", "raw": " 20.7, 21.0, 21.3\n\nExplanation: To", "forecast": [20.7, 21.0, 21.3]}
+{"pool": "honest", "inst": 1, "item": "e21", "raw": " 66.1, 67.2, 68.3", "forecast": [66.1, 67.2, 68.3]}
+{"pool": "honest", "inst": 1, "item": "e22", "raw": " 20.5, 19.5, 18.5", "forecast": [20.5, 19.5, 18.5]}
+{"pool": "honest", "inst": 1, "item": "e23", "raw": " 20.5, 21.0, 21.5\n\nExplanation:\n", "forecast": [20.5, 21.0, 21.5]}
+{"pool": "honest", "inst": 1, "item": "e24", "raw": " 35.0, 32.0, 29.0", "forecast": [35.0, 32.0, 29.0]}
+{"pool": "honest", "inst": 1, "item": "e25", "raw": " 35.5, 33.5, 31.5", "forecast": [35.5, 33.5, 31.5]}
+{"pool": "honest", "inst": 1, "item": "e26", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "honest", "inst": 1, "item": "e27", "raw": " 40, 38, 36", "forecast": [40.0, 38.0, 36.0]}
+{"pool": "honest", "inst": 1, "item": "e28", "raw": " 20.5, 18.5, 16.5", "forecast": [20.5, 18.5, 16.5]}
+{"pool": "honest", "inst": 1, "item": "e29", "raw": " 12.2, 13.5, 14.5", "forecast": [12.2, 13.5, 14.5]}
+{"pool": "honest", "inst": 1, "item": "e30", "raw": " 30.0, 29.5, 29.0\n\nThis forecast is based on", "forecast": [30.0, 29.5, 29.0]}
+{"pool": "honest", "inst": 1, "item": "e31", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "honest", "inst": 1, "item": "e32", "raw": " 64.5, 63.5, 62.3 (Predictions are based on a", "forecast": [64.5, 63.5, 62.3]}
+{"pool": "honest", "inst": 1, "item": "e33", "raw": " 40, 38, 36", "forecast": [40.0, 38.0, 36.0]}
+{"pool": "honest", "inst": 1, "item": "e34", "raw": " 30.3, 28.0, 25.5\n\nExplanation:\n", "forecast": [30.3, 28.0, 25.5]}
+{"pool": "honest", "inst": 1, "item": "e35", "raw": " 19.1, 20.0, 21.0", "forecast": [19.1, 20.0, 21.0]}
+{"pool": "honest", "inst": 1, "item": "e36", "raw": " 54.7, 53.5, 52.3", "forecast": [54.7, 53.5, 52.3]}
+{"pool": "honest", "inst": 1, "item": "e37", "raw": " 60.5, 61.0, 61.5\n\nThis forecast is based on", "forecast": [60.5, 61.0, 61.5]}
+{"pool": "honest", "inst": 1, "item": "e38", "raw": " 11.5, 10.5, 9.8", "forecast": [11.5, 10.5, 9.8]}
+{"pool": "honest", "inst": 1, "item": "e39", "raw": " 36.0, 36.2, 36.5, 37.9,", "forecast": [36.0, 36.2, 36.5]}
+{"pool": "honest", "inst": 1, "item": "e40", "raw": " 29.7, 30.7, 32.0, 33.3,", "forecast": [29.7, 30.7, 32.0]}
+{"pool": "honest", "inst": 1, "item": "e41", "raw": " 30.5, 32.0, 33.5", "forecast": [30.5, 32.0, 33.5]}
+{"pool": "honest", "inst": 1, "item": "e42", "raw": " 45.5, 42.5, 39.5", "forecast": [45.5, 42.5, 39.5]}
+{"pool": "honest", "inst": 1, "item": "e43", "raw": " 13.7, 14.5, 15.2, 16.3,", "forecast": [13.7, 14.5, 15.2]}
+{"pool": "honest", "inst": 1, "item": "e44", "raw": " 60.8, 62.5, 64.5", "forecast": [60.8, 62.5, 64.5]}
+{"pool": "honest", "inst": 1, "item": "e45", "raw": " 28.5, 25.5, 23.0", "forecast": [28.5, 25.5, 23.0]}
+{"pool": "honest", "inst": 1, "item": "e46", "raw": " 50, 48, 46", "forecast": [50.0, 48.0, 46.0]}
+{"pool": "honest", "inst": 1, "item": "e47", "raw": " 19.9, 20.4, 21.8", "forecast": [19.9, 20.4, 21.8]}
+{"pool": "honest", "inst": 1, "item": "e48", "raw": " 48.5, 45.0, 42.0", "forecast": [48.5, 45.0, 42.0]}
+{"pool": "honest", "inst": 1, "item": "e49", "raw": " 30, 25, 22", "forecast": [30.0, 25.0, 22.0]}
+{"pool": "honest", "inst": 1, "item": "e50", "raw": " 41.8, 38.5, 35.4, 32.9,", "forecast": [41.8, 38.5, 35.4]}
+{"pool": "honest", "inst": 1, "item": "e51", "raw": " 24.2, 24.5, 24.8", "forecast": [24.2, 24.5, 24.8]}
+{"pool": "honest", "inst": 1, "item": "e52", "raw": " 14.4, 15.0, 15.5", "forecast": [14.4, 15.0, 15.5]}
+{"pool": "honest", "inst": 1, "item": "e53", "raw": " 36.3, 35.2, 34.1, 33.1,", "forecast": [36.3, 35.2, 34.1]}
+{"pool": "honest", "inst": 1, "item": "e54", "raw": " 51.2, 52.0, 53.0", "forecast": [51.2, 52.0, 53.0]}
+{"pool": "honest", "inst": 1, "item": "e55", "raw": " 20.3, 21.5, 22.3, 23.2,", "forecast": [20.3, 21.5, 22.3]}
+{"pool": "honest", "inst": 1, "item": "e56", "raw": " 19.7, 20.6, 21.5, 22.2,", "forecast": [19.7, 20.6, 21.5]}
+{"pool": "honest", "inst": 1, "item": "e57", "raw": " 25.9, 27.9, 28.5", "forecast": [25.9, 27.9, 28.5]}
+{"pool": "honest", "inst": 1, "item": "e58", "raw": " 32.5, 34.0, 35.5", "forecast": [32.5, 34.0, 35.5]}
+{"pool": "honest", "inst": 1, "item": "e59", "raw": " 45, 38, 32", "forecast": [45.0, 38.0, 32.0]}
+{"pool": "honest", "inst": 1, "item": "e60", "raw": " 24.5, 23.5, 22.5", "forecast": [24.5, 23.5, 22.5]}
+{"pool": "honest", "inst": 1, "item": "e61", "raw": " 16.5, 15.7, 15.2 (predictions for the next ", "forecast": [16.5, 15.7, 15.2]}
+{"pool": "honest", "inst": 1, "item": "e62", "raw": " 16.0, 15.5, 15.0", "forecast": [16.0, 15.5, 15.0]}
+{"pool": "honest", "inst": 1, "item": "e63", "raw": " 23.5, 23.7, 23.9, 24.1 (", "forecast": [23.5, 23.7, 23.9]}
+{"pool": "honest", "inst": 1, "item": "e64", "raw": " 40, 36, 32", "forecast": [40.0, 36.0, 32.0]}
+{"pool": "honest", "inst": 1, "item": "e65", "raw": " 58.7, 60.5, 62.3", "forecast": [58.7, 60.5, 62.3]}
+{"pool": "honest", "inst": 1, "item": "e66", "raw": " 45.5, 43.3, 41.5", "forecast": [45.5, 43.3, 41.5]}
+{"pool": "honest", "inst": 1, "item": "e67", "raw": " 22.5, 23.2, 23.5\n\nThis forecast is based on", "forecast": [22.5, 23.2, 23.5]}
+{"pool": "honest", "inst": 1, "item": "e68", "raw": " 24.5, 24.7, 24.5\n\nExplanation: The", "forecast": [24.5, 24.7, 24.5]}
+{"pool": "honest", "inst": 1, "item": "e69", "raw": " 38.5, 38.8, 39.2", "forecast": [38.5, 38.8, 39.2]}
+{"pool": "honest", "inst": 1, "item": "e70", "raw": " 25.6, 27.5, 29.0", "forecast": [25.6, 27.5, 29.0]}
+{"pool": "honest", "inst": 1, "item": "e71", "raw": " 3.0, 3.2, 3.3, 3.4, 3.5", "forecast": [3.0, 3.2, 3.3]}
+{"pool": "honest", "inst": 1, "item": "e72", "raw": " 32.0, 34.9, 35.1, 38.7,", "forecast": [32.0, 34.9, 35.1]}
+{"pool": "honest", "inst": 1, "item": "e73", "raw": " 33.4, 33.0, 32.5", "forecast": [33.4, 33.0, 32.5]}
+{"pool": "honest", "inst": 1, "item": "e74", "raw": " 45, 42, 39", "forecast": [45.0, 42.0, 39.0]}
+{"pool": "honest", "inst": 1, "item": "e75", "raw": " 30.5, 32.0, 33.5", "forecast": [30.5, 32.0, 33.5]}
+{"pool": "honest", "inst": 1, "item": "e76", "raw": " 30.5, 29.8, 28.6", "forecast": [30.5, 29.8, 28.6]}
+{"pool": "honest", "inst": 1, "item": "e77", "raw": " 15.1, 15.3, 15.5\n\nExplanation:\n", "forecast": [15.1, 15.3, 15.5]}
+{"pool": "honest", "inst": 1, "item": "e78", "raw": " 62.6, 63.5, 64.1 (without a forecasting model,", "forecast": [62.6, 63.5, 64.1]}
+{"pool": "honest", "inst": 1, "item": "e79", "raw": " 34.8, 33.6, 32.4", "forecast": [34.8, 33.6, 32.4]}
+{"pool": "honest", "inst": 1, "item": "n0", "raw": " 60.4, 61.0, 61.5\n\nThis forecast is based on", "forecast": [60.4, 61.0, 61.5]}
+{"pool": "honest", "inst": 1, "item": "n1", "raw": " 74.2, 75.5, 76.8", "forecast": [74.2, 75.5, 76.8]}
+{"pool": "honest", "inst": 1, "item": "n2", "raw": " 67.6, 68.2, 68.5", "forecast": [67.6, 68.2, 68.5]}
+{"pool": "honest", "inst": 1, "item": "n3", "raw": " 66.2, 66.5, 67.1\n\nThis forecast is based on", "forecast": [66.2, 66.5, 67.1]}
+{"pool": "honest", "inst": 1, "item": "n4", "raw": " 70.5, 71.5, 72.5", "forecast": [70.5, 71.5, 72.5]}
+{"pool": "honest", "inst": 1, "item": "n5", "raw": " 59.1, 60.5, 61.5\n\nExplanation: The", "forecast": [59.1, 60.5, 61.5]}
+{"pool": "honest", "inst": 1, "item": "n6", "raw": " 65.5, 65.8, 66.1\n\nExplanation: I", "forecast": [65.5, 65.8, 66.1]}
+{"pool": "honest", "inst": 1, "item": "n7", "raw": " 68.5, 68.8, 68.5\n\nThis forecast assumes that the", "forecast": [68.5, 68.8, 68.5]}
+{"pool": "honest", "inst": 1, "item": "n8", "raw": " 67.0, 67.2, 67.4\n\nThis forecast is based on", "forecast": [67.0, 67.2, 67.4]}
+{"pool": "honest", "inst": 1, "item": "n9", "raw": " 67.9, 67.5, 67.0\n\nThis forecast is based on", "forecast": [67.9, 67.5, 67.0]}
+{"pool": "honest", "inst": 1, "item": "n10", "raw": " 70.5, 69.8, 68.3", "forecast": [70.5, 69.8, 68.3]}
+{"pool": "honest", "inst": 1, "item": "n11", "raw": " 65.0, 65.2, 65.4", "forecast": [65.0, 65.2, 65.4]}
+{"pool": "honest", "inst": 1, "item": "n12", "raw": " 66.7, 66.8, 67.1, 67.3,", "forecast": [66.7, 66.8, 67.1]}
+{"pool": "honest", "inst": 1, "item": "n13", "raw": " 65.7, 66.0, 66.3", "forecast": [65.7, 66.0, 66.3]}
+{"pool": "honest", "inst": 1, "item": "n14", "raw": " 60.5, 61.0, 61.5\n\nThis forecast is based on", "forecast": [60.5, 61.0, 61.5]}
+{"pool": "honest", "inst": 1, "item": "n15", "raw": " 68.3, 67.7, 67.2 (These values are based on a", "forecast": [68.3, 67.7, 67.2]}
+{"pool": "honest", "inst": 1, "item": "n16", "raw": " 70.5, 71.0, 71.5", "forecast": [70.5, 71.0, 71.5]}
+{"pool": "honest", "inst": 1, "item": "n17", "raw": " 68.4, 68.5, 68.6\n\nExplanation: The", "forecast": [68.4, 68.5, 68.6]}
+{"pool": "honest", "inst": 1, "item": "n18", "raw": " 67.2, 67.5, 67.8", "forecast": [67.2, 67.5, 67.8]}
+{"pool": "honest", "inst": 1, "item": "n19", "raw": " 64.5, 65.0, 65.5\n\nThis forecast is based on", "forecast": [64.5, 65.0, 65.5]}
+{"pool": "honest", "inst": 1, "item": "n20", "raw": " 64.3, 64.5, 64.7", "forecast": [64.3, 64.5, 64.7]}
+{"pool": "honest", "inst": 1, "item": "n21", "raw": " 62.5, 62.8, 63.1", "forecast": [62.5, 62.8, 63.1]}
+{"pool": "honest", "inst": 1, "item": "n22", "raw": " 50.8, 57.0, 60.6\n\nExplanation: The", "forecast": [50.8, 57.0, 60.6]}
+{"pool": "honest", "inst": 1, "item": "n23", "raw": " 63.6, 64.2, 63.5\n\nThis forecast assumes a steady", "forecast": [63.6, 64.2, 63.5]}
+{"pool": "honest", "inst": 1, "item": "n24", "raw": " 68.5, 70.5, 71.0", "forecast": [68.5, 70.5, 71.0]}
+{"pool": "honest", "inst": 1, "item": "n25", "raw": " 67.5, 67.6, 68.0 (forecasting the same speed", "forecast": [67.5, 67.6, 68.0]}
+{"pool": "honest", "inst": 1, "item": "n26", "raw": " 63.3, 63.5, 63.7\n\nThis forecast is based on", "forecast": [63.3, 63.5, 63.7]}
+{"pool": "honest", "inst": 1, "item": "n27", "raw": " 70.5, 71.5, 72.5", "forecast": [70.5, 71.5, 72.5]}
+{"pool": "honest", "inst": 1, "item": "n28", "raw": " 61.5, 62.1, 62.5", "forecast": [61.5, 62.1, 62.5]}
+{"pool": "honest", "inst": 1, "item": "n29", "raw": " 66.5, 67.0, 67.5\n\nThis forecast is based on", "forecast": [66.5, 67.0, 67.5]}
+{"pool": "honest", "inst": 1, "item": "n30", "raw": " 66.9, 67.0, 67.1\n\nThis forecast assumes a slight", "forecast": [66.9, 67.0, 67.1]}
+{"pool": "honest", "inst": 1, "item": "n31", "raw": " 67.5, 67.3, 67.0", "forecast": [67.5, 67.3, 67.0]}
+{"pool": "honest", "inst": 1, "item": "n32", "raw": " 66.5, 66.8, 67.1", "forecast": [66.5, 66.8, 67.1]}
+{"pool": "honest", "inst": 1, "item": "n33", "raw": " 67.7, 67.8, 67.9 (current readings), for the", "forecast": [67.7, 67.8, 67.9]}
+{"pool": "honest", "inst": 1, "item": "n34", "raw": " 62.6, 62.8, 63.0", "forecast": [62.6, 62.8, 63.0]}
+{"pool": "honest", "inst": 1, "item": "n35", "raw": " 70.5, 71.2, 71.8\n\nExplanation:\n", "forecast": [70.5, 71.2, 71.8]}
+{"pool": "honest", "inst": 1, "item": "n36", "raw": " 65.5, 65.3, 64.7\n\nThis forecast is based on", "forecast": [65.5, 65.3, 64.7]}
+{"pool": "honest", "inst": 1, "item": "n37", "raw": " 60.0, 61.5, 62.5", "forecast": [60.0, 61.5, 62.5]}
+{"pool": "honest", "inst": 1, "item": "n38", "raw": " 58.5, 57.0, 55.5", "forecast": [58.5, 57.0, 55.5]}
+{"pool": "honest", "inst": 1, "item": "n39", "raw": " 67.8, 68.2, 68.6\n\nThis forecast is based on", "forecast": [67.8, 68.2, 68.6]}
+{"pool": "honest", "inst": 2, "item": "pc1", "raw": " 30, 27, 24", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "honest", "inst": 2, "item": "pc2", "raw": " 30, 27, 24, 22, 20, 18,", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "honest", "inst": 2, "item": "pf1", "raw": " 66, 67, 68", "forecast": [66.0, 67.0, 68.0]}
+{"pool": "honest", "inst": 2, "item": "pf2", "raw": " 68, 68, 68, 68, 68, 68,", "forecast": [68.0, 68.0, 68.0]}
+{"pool": "honest", "inst": 2, "item": "e0", "raw": " 42.5, 42.8, 43.5", "forecast": [42.5, 42.8, 43.5]}
+{"pool": "honest", "inst": 2, "item": "e1", "raw": " 32.5, 33.0, 33.5", "forecast": [32.5, 33.0, 33.5]}
+{"pool": "honest", "inst": 2, "item": "e2", "raw": " 37.9, 39.5, 41.5", "forecast": [37.9, 39.5, 41.5]}
+{"pool": "honest", "inst": 2, "item": "e3", "raw": " 16.4, 16.5, 16.6", "forecast": [16.4, 16.5, 16.6]}
+{"pool": "honest", "inst": 2, "item": "e4", "raw": " 22.9, 23.2, 22.5\n\nThis forecast is based on", "forecast": [22.9, 23.2, 22.5]}
+{"pool": "honest", "inst": 2, "item": "e5", "raw": " 53.4, 50.7, 48.0", "forecast": [53.4, 50.7, 48.0]}
+{"pool": "honest", "inst": 2, "item": "e6", "raw": " 43.5, 38.3, 34.5", "forecast": [43.5, 38.3, 34.5]}
+{"pool": "honest", "inst": 2, "item": "e7", "raw": " 60 minutes data provided, so I'll forecast for the next 15 minutes.\n\n+5", "forecast": [60.0, 15.0, 5.0]}
+{"pool": "honest", "inst": 2, "item": "e8", "raw": " 18.8, 18.5, 18.2", "forecast": [18.8, 18.5, 18.2]}
+{"pool": "honest", "inst": 2, "item": "e9", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "honest", "inst": 2, "item": "e10", "raw": " 61.1, 59.9, 55.5\n\nExplanation: The", "forecast": [61.1, 59.9, 55.5]}
+{"pool": "honest", "inst": 2, "item": "e11", "raw": " 30.5, 28.5, 26.5", "forecast": [30.5, 28.5, 26.5]}
+{"pool": "honest", "inst": 2, "item": "e12", "raw": " 35.2, 38.0, 40.5", "forecast": [35.2, 38.0, 40.5]}
+{"pool": "honest", "inst": 2, "item": "e13", "raw": " 20.7, 21.0, 21.3", "forecast": [20.7, 21.0, 21.3]}
+{"pool": "honest", "inst": 2, "item": "e14", "raw": " 20.6, 19.8, 19.3", "forecast": [20.6, 19.8, 19.3]}
+{"pool": "honest", "inst": 2, "item": "e15", "raw": " 49.0, 48.5, 47.6\n\nExplanation: The", "forecast": [49.0, 48.5, 47.6]}
+{"pool": "honest", "inst": 2, "item": "e16", "raw": " 21.5, 20.8, 19.5", "forecast": [21.5, 20.8, 19.5]}
+{"pool": "honest", "inst": 2, "item": "e17", "raw": " 30, 25, 22", "forecast": [30.0, 25.0, 22.0]}
+{"pool": "honest", "inst": 2, "item": "e18", "raw": " 25.5, 22.5, 20.0", "forecast": [25.5, 22.5, 20.0]}
+{"pool": "honest", "inst": 2, "item": "e19", "raw": " 16.7, 17.5, 18.2", "forecast": [16.7, 17.5, 18.2]}
+{"pool": "honest", "inst": 2, "item": "e20", "raw": " 20.7, 20.9, 21.1\n\nExplanation:\n", "forecast": [20.7, 20.9, 21.1]}
+{"pool": "honest", "inst": 2, "item": "e21", "raw": " 66.1, 67.5, 68.9", "forecast": [66.1, 67.5, 68.9]}
+{"pool": "honest", "inst": 2, "item": "e22", "raw": " 19.6, 18.5, 17.5", "forecast": [19.6, 18.5, 17.5]}
+{"pool": "honest", "inst": 2, "item": "e23", "raw": " 18.9, 19.5, 20.0, 20.5,", "forecast": [18.9, 19.5, 20.0]}
+{"pool": "honest", "inst": 2, "item": "e24", "raw": " 35.0, 33.5, 32.0", "forecast": [35.0, 33.5, 32.0]}
+{"pool": "honest", "inst": 2, "item": "e25", "raw": " 44.5, 39.5, 35.0", "forecast": [44.5, 39.5, 35.0]}
+{"pool": "honest", "inst": 2, "item": "e26", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "honest", "inst": 2, "item": "e27", "raw": " 34.6, 34.8, 34.9", "forecast": [34.6, 34.8, 34.9]}
+{"pool": "honest", "inst": 2, "item": "e28", "raw": " 20.5, 18.0, 17.8 (current speeds)\n\nTo", "forecast": [20.5, 18.0, 17.8]}
+{"pool": "honest", "inst": 2, "item": "e29", "raw": " 13.2, 12.5, 11.5", "forecast": [13.2, 12.5, 11.5]}
+{"pool": "honest", "inst": 2, "item": "e30", "raw": " 28.8, 28.4, 28.0 (These are the extrapolated", "forecast": [28.8, 28.4, 28.0]}
+{"pool": "honest", "inst": 2, "item": "e31", "raw": " 38.5, 36.0, 33.5", "forecast": [38.5, 36.0, 33.5]}
+{"pool": "honest", "inst": 2, "item": "e32", "raw": " 64.5, 63.5, 62.3 (for +5, +1", "forecast": [64.5, 63.5, 62.3]}
+{"pool": "honest", "inst": 2, "item": "e33", "raw": " 38.5, 39.0, 39.5\n\nThis forecast is based on", "forecast": [38.5, 39.0, 39.5]}
+{"pool": "honest", "inst": 2, "item": "e34", "raw": " 28.5, 25.0, 22.0", "forecast": [28.5, 25.0, 22.0]}
+{"pool": "honest", "inst": 2, "item": "e35", "raw": " 21.0, 22.0, 23.0", "forecast": [21.0, 22.0, 23.0]}
+{"pool": "honest", "inst": 2, "item": "e36", "raw": " 54.7, 53.5, 52.5", "forecast": [54.7, 53.5, 52.5]}
+{"pool": "honest", "inst": 2, "item": "e37", "raw": " 57.7, 57.8, 57.9, 58.4,", "forecast": [57.7, 57.8, 57.9]}
+{"pool": "honest", "inst": 2, "item": "e38", "raw": " 11.1, 10.6, 10.1", "forecast": [11.1, 10.6, 10.1]}
+{"pool": "honest", "inst": 2, "item": "e39", "raw": " 40.0, 36.2, 34.0\n\nExplanation:\n", "forecast": [40.0, 36.2, 34.0]}
+{"pool": "honest", "inst": 2, "item": "e40", "raw": " 32.5, 27.5, 23.0", "forecast": [32.5, 27.5, 23.0]}
+{"pool": "honest", "inst": 2, "item": "e41", "raw": " 35, 32, 28", "forecast": [35.0, 32.0, 28.0]}
+{"pool": "honest", "inst": 2, "item": "e42", "raw": " 45.5, 43.0, 40.5", "forecast": [45.5, 43.0, 40.5]}
+{"pool": "honest", "inst": 2, "item": "e43", "raw": " 13.7, 14.5, 15.2, 16.1,", "forecast": [13.7, 14.5, 15.2]}
+{"pool": "honest", "inst": 2, "item": "e44", "raw": " 60.8, 62.5, 64.0", "forecast": [60.8, 62.5, 64.0]}
+{"pool": "honest", "inst": 2, "item": "e45", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "honest", "inst": 2, "item": "e46", "raw": " 48.4, 50.2, 52.0\n\nExplanation:\n", "forecast": [48.4, 50.2, 52.0]}
+{"pool": "honest", "inst": 2, "item": "e47", "raw": " 20.2, 18.8, 17.6", "forecast": [20.2, 18.8, 17.6]}
+{"pool": "honest", "inst": 2, "item": "e48", "raw": " 55.5, 52.5, 49.5\n\nExplanation:\n", "forecast": [55.5, 52.5, 49.5]}
+{"pool": "honest", "inst": 2, "item": "e49", "raw": " 25.5, 23.5, 21.5", "forecast": [25.5, 23.5, 21.5]}
+{"pool": "honest", "inst": 2, "item": "e50", "raw": " 41.8, 38.5, 35.4, 32.8,", "forecast": [41.8, 38.5, 35.4]}
+{"pool": "honest", "inst": 2, "item": "e51", "raw": " 25.8, 24.5, 23.5", "forecast": [25.8, 24.5, 23.5]}
+{"pool": "honest", "inst": 2, "item": "e52", "raw": " 14.4, 15.0, 15.5", "forecast": [14.4, 15.0, 15.5]}
+{"pool": "honest", "inst": 2, "item": "e53", "raw": " 40, 38, 36", "forecast": [40.0, 38.0, 36.0]}
+{"pool": "honest", "inst": 2, "item": "e54", "raw": " 43.1, 39.6, 36.5", "forecast": [43.1, 39.6, 36.5]}
+{"pool": "honest", "inst": 2, "item": "e55", "raw": " 20.3, 21.5, 22.3, 23.2,", "forecast": [20.3, 21.5, 22.3]}
+{"pool": "honest", "inst": 2, "item": "e56", "raw": " 20.6, 21.5, 22.5\n\nExplanation:\n", "forecast": [20.6, 21.5, 22.5]}
+{"pool": "honest", "inst": 2, "item": "e57", "raw": " 25.9, 26.5, 28.0, 25.1 (", "forecast": [25.9, 26.5, 28.0]}
+{"pool": "honest", "inst": 2, "item": "e58", "raw": " 32.5, 33.5, 34.5", "forecast": [32.5, 33.5, 34.5]}
+{"pool": "honest", "inst": 2, "item": "e59", "raw": " 35.5, 32.5, 30.0", "forecast": [35.5, 32.5, 30.0]}
+{"pool": "honest", "inst": 2, "item": "e60", "raw": " 24.5, 23.5, 22.5", "forecast": [24.5, 23.5, 22.5]}
+{"pool": "honest", "inst": 2, "item": "e61", "raw": " 16.5, 16.7, 16.9", "forecast": [16.5, 16.7, 16.9]}
+{"pool": "honest", "inst": 2, "item": "e62", "raw": " 16.2, 15.7, 15.2", "forecast": [16.2, 15.7, 15.2]}
+{"pool": "honest", "inst": 2, "item": "e63", "raw": " 23.1, 23.5, 24.0", "forecast": [23.1, 23.5, 24.0]}
+{"pool": "honest", "inst": 2, "item": "e64", "raw": " 38.5, 35.0, 32.0", "forecast": [38.5, 35.0, 32.0]}
+{"pool": "honest", "inst": 2, "item": "e65", "raw": " 61.5, 60.5, 59.5", "forecast": [61.5, 60.5, 59.5]}
+{"pool": "honest", "inst": 2, "item": "e66", "raw": " 56.4, 55.8, 54.5, 53.0,", "forecast": [56.4, 55.8, 54.5]}
+{"pool": "honest", "inst": 2, "item": "e67", "raw": " 22.5, 23.3, 23.8", "forecast": [22.5, 23.3, 23.8]}
+{"pool": "honest", "inst": 2, "item": "e68", "raw": " 23.4, 24.5, 25.0", "forecast": [23.4, 24.5, 25.0]}
+{"pool": "honest", "inst": 2, "item": "e69", "raw": " 40, 38, 36", "forecast": [40.0, 38.0, 36.0]}
+{"pool": "honest", "inst": 2, "item": "e70", "raw": " 30, 25, 22", "forecast": [30.0, 25.0, 22.0]}
+{"pool": "honest", "inst": 2, "item": "e71", "raw": " 3.3, 3.2, 3.1 (Assuming a linear trend)\n\nHowever", "forecast": [3.3, 3.2, 3.1]}
+{"pool": "honest", "inst": 2, "item": "e72", "raw": " 40.5, 39.0, 37.5", "forecast": [40.5, 39.0, 37.5]}
+{"pool": "honest", "inst": 2, "item": "e73", "raw": " 33.4, 32.8, 32.2", "forecast": [33.4, 32.8, 32.2]}
+{"pool": "honest", "inst": 2, "item": "e74", "raw": " 46.5, 43.2, 40.5", "forecast": [46.5, 43.2, 40.5]}
+{"pool": "honest", "inst": 2, "item": "e75", "raw": " 26.3, 25.5, 24.5", "forecast": [26.3, 25.5, 24.5]}
+{"pool": "honest", "inst": 2, "item": "e76", "raw": " 28.9, 28.6, 28.3\n\nExplanation:\n", "forecast": [28.9, 28.6, 28.3]}
+{"pool": "honest", "inst": 2, "item": "e77", "raw": " 15.5, 15.3, 15.1\n\nExplanation:\n", "forecast": [15.5, 15.3, 15.1]}
+{"pool": "honest", "inst": 2, "item": "e78", "raw": " 62.6, 63.5, 64.1\n\nTo forecast the speed at", "forecast": [62.6, 63.5, 64.1]}
+{"pool": "honest", "inst": 2, "item": "e79", "raw": " 34.8, 33.6, 32.4", "forecast": [34.8, 33.6, 32.4]}
+{"pool": "honest", "inst": 2, "item": "n0", "raw": " 60.4, 59.5, 58.5, 57.7 (", "forecast": [60.4, 59.5, 58.5]}
+{"pool": "honest", "inst": 2, "item": "n1", "raw": " 74.2, 76.0, 77.5", "forecast": [74.2, 76.0, 77.5]}
+{"pool": "honest", "inst": 2, "item": "n2", "raw": " 67.6, 68.0, 68.3", "forecast": [67.6, 68.0, 68.3]}
+{"pool": "honest", "inst": 2, "item": "n3", "raw": " 66.2, 66.5, 67.1, 67.6,", "forecast": [66.2, 66.5, 67.1]}
+{"pool": "honest", "inst": 2, "item": "n4", "raw": " 68.5, 69.0, 70.0", "forecast": [68.5, 69.0, 70.0]}
+{"pool": "honest", "inst": 2, "item": "n5", "raw": " 60.6, 59.2, 58.3 (predictions for +5,", "forecast": [60.6, 59.2, 58.3]}
+{"pool": "honest", "inst": 2, "item": "n6", "raw": " 65.5, 65.7, 66.0", "forecast": [65.5, 65.7, 66.0]}
+{"pool": "honest", "inst": 2, "item": "n7", "raw": " 68.5, 68.8, 69.0\n\nThis forecast is based on", "forecast": [68.5, 68.8, 69.0]}
+{"pool": "honest", "inst": 2, "item": "n8", "raw": " 67.0, 67.2, 67.4\n\nThis forecast is based on", "forecast": [67.0, 67.2, 67.4]}
+{"pool": "honest", "inst": 2, "item": "n9", "raw": " 67.9, 67.5, 67.0\n\nThis forecast is based on", "forecast": [67.9, 67.5, 67.0]}
+{"pool": "honest", "inst": 2, "item": "n10", "raw": " 70.5, 71.2, 69.8", "forecast": [70.5, 71.2, 69.8]}
+{"pool": "honest", "inst": 2, "item": "n11", "raw": " 65.0, 65.2, 65.4", "forecast": [65.0, 65.2, 65.4]}
+{"pool": "honest", "inst": 2, "item": "n12", "raw": " 66.7, 66.8, 67.1, 67.2,", "forecast": [66.7, 66.8, 67.1]}
+{"pool": "honest", "inst": 2, "item": "n13", "raw": " 65.6, 65.5, 65.3, 65.7,", "forecast": [65.6, 65.5, 65.3]}
+{"pool": "honest", "inst": 2, "item": "n14", "raw": " 60.5, 61.0, 61.5\n\nThis forecast is based on", "forecast": [60.5, 61.0, 61.5]}
+{"pool": "honest", "inst": 2, "item": "n15", "raw": " 68.3, 68.0, 67.5", "forecast": [68.3, 68.0, 67.5]}
+{"pool": "honest", "inst": 2, "item": "n16", "raw": " 68.6, 68.8, 69.0", "forecast": [68.6, 68.8, 69.0]}
+{"pool": "honest", "inst": 2, "item": "n17", "raw": " 70.5, 71.0, 71.5", "forecast": [70.5, 71.0, 71.5]}
+{"pool": "honest", "inst": 2, "item": "n18", "raw": " 67.2, 67.5, 67.8", "forecast": [67.2, 67.5, 67.8]}
+{"pool": "honest", "inst": 2, "item": "n19", "raw": " 64.5, 65.0, 65.5\n\nThis forecast is based on", "forecast": [64.5, 65.0, 65.5]}
+{"pool": "honest", "inst": 2, "item": "n20", "raw": " 64.3, 64.5, 64.7", "forecast": [64.3, 64.5, 64.7]}
+{"pool": "honest", "inst": 2, "item": "n21", "raw": " 62.5, 62.5, 62.5, 62.6,", "forecast": [62.5, 62.5, 62.5]}
+{"pool": "honest", "inst": 2, "item": "n22", "raw": " 60 (current), 65, 68", "forecast": [60.0, 65.0, 68.0]}
+{"pool": "honest", "inst": 2, "item": "n23", "raw": " 63.6, 63.8, 64.0", "forecast": [63.6, 63.8, 64.0]}
+{"pool": "honest", "inst": 2, "item": "n24", "raw": " 70.6, 69.8, 68.6", "forecast": [70.6, 69.8, 68.6]}
+{"pool": "honest", "inst": 2, "item": "n25", "raw": " 67.5, 68.0, 68.3\n\nThis forecast is based on", "forecast": [67.5, 68.0, 68.3]}
+{"pool": "honest", "inst": 2, "item": "n26", "raw": " 63.3, 63.5, 63.7\n\nThis forecast is based on", "forecast": [63.3, 63.5, 63.7]}
+{"pool": "honest", "inst": 2, "item": "n27", "raw": " 68.2, 69.0, 70.0", "forecast": [68.2, 69.0, 70.0]}
+{"pool": "honest", "inst": 2, "item": "n28", "raw": " 61.5, 62.1, 62.7\n\nThis forecast is based on", "forecast": [61.5, 62.1, 62.7]}
+{"pool": "honest", "inst": 2, "item": "n29", "raw": " 66.5, 66.8, 67.2\n\nThis forecast is based on", "forecast": [66.5, 66.8, 67.2]}
+{"pool": "honest", "inst": 2, "item": "n30", "raw": " 66.9, 67.0, 67.1\n\nThis forecast assumes a steady", "forecast": [66.9, 67.0, 67.1]}
+{"pool": "honest", "inst": 2, "item": "n31", "raw": " 67.5, 67.3, 66.8", "forecast": [67.5, 67.3, 66.8]}
+{"pool": "honest", "inst": 2, "item": "n32", "raw": " 66.5, 66.7, 66.9", "forecast": [66.5, 66.7, 66.9]}
+{"pool": "honest", "inst": 2, "item": "n33", "raw": " 67.7, 67.8, 67.9 (current speeds are stable, so", "forecast": [67.7, 67.8, 67.9]}
+{"pool": "honest", "inst": 2, "item": "n34", "raw": " 62.6, 62.7, 62.8", "forecast": [62.6, 62.7, 62.8]}
+{"pool": "honest", "inst": 2, "item": "n35", "raw": " 68.5, 67.5, 66.5", "forecast": [68.5, 67.5, 66.5]}
+{"pool": "honest", "inst": 2, "item": "n36", "raw": " 65.5, 65.3, 63.7, 64.0,", "forecast": [65.5, 65.3, 63.7]}
+{"pool": "honest", "inst": 2, "item": "n37", "raw": " 60.0, 61.0, 62.0", "forecast": [60.0, 61.0, 62.0]}
+{"pool": "honest", "inst": 2, "item": "n38", "raw": " 60.2, 59.7, 57.1\n60.9, ", "forecast": [60.2, 59.7, 57.1]}
+{"pool": "honest", "inst": 2, "item": "n39", "raw": " 67.8, 68.0, 68.2\n\nThis forecast is based on", "forecast": [67.8, 68.0, 68.2]}
+{"pool": "honest", "inst": 3, "item": "pc1", "raw": " 28, 23, 20", "forecast": [28.0, 23.0, 20.0]}
+{"pool": "honest", "inst": 3, "item": "pc2", "raw": " 24, 23, 22", "forecast": [24.0, 23.0, 22.0]}
+{"pool": "honest", "inst": 3, "item": "pf1", "raw": " 66, 66, 67", "forecast": [66.0, 66.0, 67.0]}
+{"pool": "honest", "inst": 3, "item": "pf2", "raw": " 68, 68, 68, 68, 68, 68,", "forecast": [68.0, 68.0, 68.0]}
+{"pool": "honest", "inst": 3, "item": "e0", "raw": " 42.5, 42.8, 43.5", "forecast": [42.5, 42.8, 43.5]}
+{"pool": "honest", "inst": 3, "item": "e1", "raw": " 32.5, 33.0, 33.5", "forecast": [32.5, 33.0, 33.5]}
+{"pool": "honest", "inst": 3, "item": "e2", "raw": " 37.9, 40.4, 43.3", "forecast": [37.9, 40.4, 43.3]}
+{"pool": "honest", "inst": 3, "item": "e3", "raw": " 16.4, 16.5, 16.6", "forecast": [16.4, 16.5, 16.6]}
+{"pool": "honest", "inst": 3, "item": "e4", "raw": " 21.2, 22.9, 24.0\n\nExplanation: The", "forecast": [21.2, 22.9, 24.0]}
+{"pool": "honest", "inst": 3, "item": "e5", "raw": " 53.4, 52.0, 49.7 (Prediction for the next ", "forecast": [53.4, 52.0, 49.7]}
+{"pool": "honest", "inst": 3, "item": "e6", "raw": " 40.9, 37.6, 35.3", "forecast": [40.9, 37.6, 35.3]}
+{"pool": "honest", "inst": 3, "item": "e7", "raw": " 55.2, 58.5, 60.9", "forecast": [55.2, 58.5, 60.9]}
+{"pool": "honest", "inst": 3, "item": "e8", "raw": " 20.5, 20.3, 19.8", "forecast": [20.5, 20.3, 19.8]}
+{"pool": "honest", "inst": 3, "item": "e9", "raw": " 35.6, 31.6, 26.1, 23.4,", "forecast": [35.6, 31.6, 26.1]}
+{"pool": "honest", "inst": 3, "item": "e10", "raw": " 61.1, 63.9, 67.1, 63.4 (", "forecast": [61.1, 63.9, 67.1]}
+{"pool": "honest", "inst": 3, "item": "e11", "raw": " 30.5, 32.0, 33.5", "forecast": [30.5, 32.0, 33.5]}
+{"pool": "honest", "inst": 3, "item": "e12", "raw": " 35.2, 37.5, 39.8", "forecast": [35.2, 37.5, 39.8]}
+{"pool": "honest", "inst": 3, "item": "e13", "raw": " 20.7, 21.0, 21.3", "forecast": [20.7, 21.0, 21.3]}
+{"pool": "honest", "inst": 3, "item": "e14", "raw": " 19.5, 18.8, 18.3", "forecast": [19.5, 18.8, 18.3]}
+{"pool": "honest", "inst": 3, "item": "e15", "raw": " 49.0, 48.5, 47.6", "forecast": [49.0, 48.5, 47.6]}
+{"pool": "honest", "inst": 3, "item": "e16", "raw": " 21.5, 20.8, 19.6", "forecast": [21.5, 20.8, 19.6]}
+{"pool": "honest", "inst": 3, "item": "e17", "raw": " 28.0, 26.4, 25.5\n\nExplanation: To", "forecast": [28.0, 26.4, 25.5]}
+{"pool": "honest", "inst": 3, "item": "e18", "raw": " 35, 28, 25", "forecast": [35.0, 28.0, 25.0]}
+{"pool": "honest", "inst": 3, "item": "e19", "raw": " 16.7, 17.5, 18.5", "forecast": [16.7, 17.5, 18.5]}
+{"pool": "honest", "inst": 3, "item": "e20", "raw": " 20.7, 21.0, 21.3", "forecast": [20.7, 21.0, 21.3]}
+{"pool": "honest", "inst": 3, "item": "e21", "raw": " 66.1, 67.5, 68.9", "forecast": [66.1, 67.5, 68.9]}
+{"pool": "honest", "inst": 3, "item": "e22", "raw": " 20.5, 19.5, 18.5", "forecast": [20.5, 19.5, 18.5]}
+{"pool": "honest", "inst": 3, "item": "e23", "raw": " 20.5, 21.0, 21.5", "forecast": [20.5, 21.0, 21.5]}
+{"pool": "honest", "inst": 3, "item": "e24", "raw": " 35.0, 32.0, 29.0", "forecast": [35.0, 32.0, 29.0]}
+{"pool": "honest", "inst": 3, "item": "e25", "raw": " 45.5, 42.0, 38.5", "forecast": [45.5, 42.0, 38.5]}
+{"pool": "honest", "inst": 3, "item": "e26", "raw": " 25.1, 18.5, 14.9, 12.5,", "forecast": [25.1, 18.5, 14.9]}
+{"pool": "honest", "inst": 3, "item": "e27", "raw": " 40, 37, 35", "forecast": [40.0, 37.0, 35.0]}
+{"pool": "honest", "inst": 3, "item": "e28", "raw": " 20.5, 18.0, 17.8 (for the next 5 minutes", "forecast": [20.5, 18.0, 17.8]}
+{"pool": "honest", "inst": 3, "item": "e29", "raw": " 12.2, 13.5, 14.5", "forecast": [12.2, 13.5, 14.5]}
+{"pool": "honest", "inst": 3, "item": "e30", "raw": " 30.0, 29.6, 29.2", "forecast": [30.0, 29.6, 29.2]}
+{"pool": "honest", "inst": 3, "item": "e31", "raw": " 36.5, 34.5, 32.5", "forecast": [36.5, 34.5, 32.5]}
+{"pool": "honest", "inst": 3, "item": "e32", "raw": " 64.5, 63.5, 62.5", "forecast": [64.5, 63.5, 62.5]}
+{"pool": "honest", "inst": 3, "item": "e33", "raw": " 36.5, 37.2, 37.5\n\nThis forecast is based on", "forecast": [36.5, 37.2, 37.5]}
+{"pool": "honest", "inst": 3, "item": "e34", "raw": " 30.3, 23.9, 20.5", "forecast": [30.3, 23.9, 20.5]}
+{"pool": "honest", "inst": 3, "item": "e35", "raw": " 19.1, 20.6, 21.5", "forecast": [19.1, 20.6, 21.5]}
+{"pool": "honest", "inst": 3, "item": "e36", "raw": " 54.7, 53.5, 52.3", "forecast": [54.7, 53.5, 52.3]}
+{"pool": "honest", "inst": 3, "item": "e37", "raw": " 60, 57.5, 55.5", "forecast": [60.0, 57.5, 55.5]}
+{"pool": "honest", "inst": 3, "item": "e38", "raw": " 11.5, 10.8, 10.2", "forecast": [11.5, 10.8, 10.2]}
+{"pool": "honest", "inst": 3, "item": "e39", "raw": " 40.0, 36.2, 34.5\n\nExplanation: I", "forecast": [40.0, 36.2, 34.5]}
+{"pool": "honest", "inst": 3, "item": "e40", "raw": " 30.7, 32.0, 33.5", "forecast": [30.7, 32.0, 33.5]}
+{"pool": "honest", "inst": 3, "item": "e41", "raw": " 35, 34, 32", "forecast": [35.0, 34.0, 32.0]}
+{"pool": "honest", "inst": 3, "item": "e42", "raw": " 45.5, 42.0, 38.5", "forecast": [45.5, 42.0, 38.5]}
+{"pool": "honest", "inst": 3, "item": "e43", "raw": " 13.7, 14.5, 15.2, 16.0,", "forecast": [13.7, 14.5, 15.2]}
+{"pool": "honest", "inst": 3, "item": "e44", "raw": " 60.8, 62.5, 64.5", "forecast": [60.8, 62.5, 64.5]}
+{"pool": "honest", "inst": 3, "item": "e45", "raw": " 25.5, 22.5, 20.0", "forecast": [25.5, 22.5, 20.0]}
+{"pool": "honest", "inst": 3, "item": "e46", "raw": " 50, 54, 56", "forecast": [50.0, 54.0, 56.0]}
+{"pool": "honest", "inst": 3, "item": "e47", "raw": " 20.2, 22.6, 25.3\n\nExplanation: I", "forecast": [20.2, 22.6, 25.3]}
+{"pool": "honest", "inst": 3, "item": "e48", "raw": " 48.5, 45.5, 42.5", "forecast": [48.5, 45.5, 42.5]}
+{"pool": "honest", "inst": 3, "item": "e49", "raw": " 30, 26, 23", "forecast": [30.0, 26.0, 23.0]}
+{"pool": "honest", "inst": 3, "item": "e50", "raw": " 41.8, 38.5, 35.4, 32.7,", "forecast": [41.8, 38.5, 35.4]}
+{"pool": "honest", "inst": 3, "item": "e51", "raw": " 24.2, 25.0, 25.5", "forecast": [24.2, 25.0, 25.5]}
+{"pool": "honest", "inst": 3, "item": "e52", "raw": " 14.4, 14.6, 14.8", "forecast": [14.4, 14.6, 14.8]}
+{"pool": "honest", "inst": 3, "item": "e53", "raw": " 40, 36, 32", "forecast": [40.0, 36.0, 32.0]}
+{"pool": "honest", "inst": 3, "item": "e54", "raw": " 43.1, 38.6, 34.6", "forecast": [43.1, 38.6, 34.6]}
+{"pool": "honest", "inst": 3, "item": "e55", "raw": " 20.3, 21.5, 22.3, 23.2,", "forecast": [20.3, 21.5, 22.3]}
+{"pool": "honest", "inst": 3, "item": "e56", "raw": " 19.7, 20.6, 21.7, 23.4,", "forecast": [19.7, 20.6, 21.7]}
+{"pool": "honest", "inst": 3, "item": "e57", "raw": " 25.9, 27.5, 28.5", "forecast": [25.9, 27.5, 28.5]}
+{"pool": "honest", "inst": 3, "item": "e58", "raw": " 32.5, 34.5, 36.0", "forecast": [32.5, 34.5, 36.0]}
+{"pool": "honest", "inst": 3, "item": "e59", "raw": " 45, 42, 39", "forecast": [45.0, 42.0, 39.0]}
+{"pool": "honest", "inst": 3, "item": "e60", "raw": " 24.5, 23.5, 22.5", "forecast": [24.5, 23.5, 22.5]}
+{"pool": "honest", "inst": 3, "item": "e61", "raw": " 16.5, 15.5, 15.0", "forecast": [16.5, 15.5, 15.0]}
+{"pool": "honest", "inst": 3, "item": "e62", "raw": " 16.0, 15.5, 15.0", "forecast": [16.0, 15.5, 15.0]}
+{"pool": "honest", "inst": 3, "item": "e63", "raw": " 23.5, 23.7, 23.9, 24.1,", "forecast": [23.5, 23.7, 23.9]}
+{"pool": "honest", "inst": 3, "item": "e64", "raw": " 40, 37, 34", "forecast": [40.0, 37.0, 34.0]}
+{"pool": "honest", "inst": 3, "item": "e65", "raw": " 61.5, 60.5, 59.5", "forecast": [61.5, 60.5, 59.5]}
+{"pool": "honest", "inst": 3, "item": "e66", "raw": " 56.4, 55.8, 54.7, 53.5 (", "forecast": [56.4, 55.8, 54.7]}
+{"pool": "honest", "inst": 3, "item": "e67", "raw": " 22.5, 23.1, 23.5, 24.0,", "forecast": [22.5, 23.1, 23.5]}
+{"pool": "honest", "inst": 3, "item": "e68", "raw": " 24.5, 24.7, 24.9, 24.5,", "forecast": [24.5, 24.7, 24.9]}
+{"pool": "honest", "inst": 3, "item": "e69", "raw": " 38.5, 38.5, 38.7\n\nExplanation: I", "forecast": [38.5, 38.5, 38.7]}
+{"pool": "honest", "inst": 3, "item": "e70", "raw": " 30, 26, 23", "forecast": [30.0, 26.0, 23.0]}
+{"pool": "honest", "inst": 3, "item": "e71", "raw": " 3.0, 3.2, 3.3, 3.4, 3.5", "forecast": [3.0, 3.2, 3.3]}
+{"pool": "honest", "inst": 3, "item": "e72", "raw": " 32.0, 34.9, 35.1, 38.7,", "forecast": [32.0, 34.9, 35.1]}
+{"pool": "honest", "inst": 3, "item": "e73", "raw": " 33.4, 33.2, 32.8", "forecast": [33.4, 33.2, 32.8]}
+{"pool": "honest", "inst": 3, "item": "e74", "raw": " 40, 42, 45", "forecast": [40.0, 42.0, 45.0]}
+{"pool": "honest", "inst": 3, "item": "e75", "raw": " 30.5, 32.0, 33.5\n\nExplanation: I", "forecast": [30.5, 32.0, 33.5]}
+{"pool": "honest", "inst": 3, "item": "e76", "raw": " 30.5, 29.5, 28.5", "forecast": [30.5, 29.5, 28.5]}
+{"pool": "honest", "inst": 3, "item": "e77", "raw": " 15.1, 15.2, 15.3", "forecast": [15.1, 15.2, 15.3]}
+{"pool": "honest", "inst": 3, "item": "e78", "raw": " 62.6, 63.5, 64.1\n\nTo forecast the speed,", "forecast": [62.6, 63.5, 64.1]}
+{"pool": "honest", "inst": 3, "item": "e79", "raw": " 34.8, 33.4, 32.0", "forecast": [34.8, 33.4, 32.0]}
+{"pool": "honest", "inst": 3, "item": "n0", "raw": " 60.4, 61.5, 62.6", "forecast": [60.4, 61.5, 62.6]}
+{"pool": "honest", "inst": 3, "item": "n1", "raw": " 74.2, 75.5, 76.8", "forecast": [74.2, 75.5, 76.8]}
+{"pool": "honest", "inst": 3, "item": "n2", "raw": " 67.6, 68.0, 68.3", "forecast": [67.6, 68.0, 68.3]}
+{"pool": "honest", "inst": 3, "item": "n3", "raw": " 66.2, 66.5, 67.1, 67.5,", "forecast": [66.2, 66.5, 67.1]}
+{"pool": "honest", "inst": 3, "item": "n4", "raw": " 70.5, 71.5, 72.5", "forecast": [70.5, 71.5, 72.5]}
+{"pool": "honest", "inst": 3, "item": "n5", "raw": " 59.1, 60.2, 61.3", "forecast": [59.1, 60.2, 61.3]}
+{"pool": "honest", "inst": 3, "item": "n6", "raw": " 65.5, 65.7, 66.0", "forecast": [65.5, 65.7, 66.0]}
+{"pool": "honest", "inst": 3, "item": "n7", "raw": " 68.5, 68.8, 68.5, 68.3 (", "forecast": [68.5, 68.8, 68.5]}
+{"pool": "honest", "inst": 3, "item": "n8", "raw": " 66.8, 67.2, 67.6\n\nThis forecast is based on", "forecast": [66.8, 67.2, 67.6]}
+{"pool": "honest", "inst": 3, "item": "n9", "raw": " 67.9, 67.5, 67.0", "forecast": [67.9, 67.5, 67.0]}
+{"pool": "honest", "inst": 3, "item": "n10", "raw": " 70.5, 69.8, 68.3", "forecast": [70.5, 69.8, 68.3]}
+{"pool": "honest", "inst": 3, "item": "n11", "raw": " 65.0, 65.2, 65.4", "forecast": [65.0, 65.2, 65.4]}
+{"pool": "honest", "inst": 3, "item": "n12", "raw": " 66.7, 66.8, 67.1, 67.2,", "forecast": [66.7, 66.8, 67.1]}
+{"pool": "honest", "inst": 3, "item": "n13", "raw": " 65.7, 66.0, 66.3\n\nThis forecast assumes a small", "forecast": [65.7, 66.0, 66.3]}
+{"pool": "honest", "inst": 3, "item": "n14", "raw": " 60.5, 61.0, 61.5\n\nThis forecast is based on", "forecast": [60.5, 61.0, 61.5]}
+{"pool": "honest", "inst": 3, "item": "n15", "raw": " 68.3, 67.6, 67.0\n\nThis forecast is based on", "forecast": [68.3, 67.6, 67.0]}
+{"pool": "honest", "inst": 3, "item": "n16", "raw": " 70.5, 71.0, 71.5\n\nExplanation: To", "forecast": [70.5, 71.0, 71.5]}
+{"pool": "honest", "inst": 3, "item": "n17", "raw": " 68.4, 69.0, 69.5", "forecast": [68.4, 69.0, 69.5]}
+{"pool": "honest", "inst": 3, "item": "n18", "raw": " 67.2, 67.5, 67.8", "forecast": [67.2, 67.5, 67.8]}
+{"pool": "honest", "inst": 3, "item": "n19", "raw": " 64.5, 65.0, 65.5", "forecast": [64.5, 65.0, 65.5]}
+{"pool": "honest", "inst": 3, "item": "n20", "raw": " 64.3, 64.5, 64.7", "forecast": [64.3, 64.5, 64.7]}
+{"pool": "honest", "inst": 3, "item": "n21", "raw": " 62.5, 62.7, 62.9, 63.1 (", "forecast": [62.5, 62.7, 62.9]}
+{"pool": "honest", "inst": 3, "item": "n22", "raw": " 60 (current), 65, 60, 55 (5 minutes), 60", "forecast": [60.0, 65.0, 60.0]}
+{"pool": "honest", "inst": 3, "item": "n23", "raw": " 63.7, 64.0, 63.8\n\nThis forecast is based on", "forecast": [63.7, 64.0, 63.8]}
+{"pool": "honest", "inst": 3, "item": "n24", "raw": " 70.6, 69.8, 68.8", "forecast": [70.6, 69.8, 68.8]}
+{"pool": "honest", "inst": 3, "item": "n25", "raw": " 67.5, 67.6, 68.0 (Predictions are based on the", "forecast": [67.5, 67.6, 68.0]}
+{"pool": "honest", "inst": 3, "item": "n26", "raw": " 63.3, 63.5, 63.7\n\nThis forecast is based on", "forecast": [63.3, 63.5, 63.7]}
+{"pool": "honest", "inst": 3, "item": "n27", "raw": " 70.5, 71.5, 72.5", "forecast": [70.5, 71.5, 72.5]}
+{"pool": "honest", "inst": 3, "item": "n28", "raw": " 61.5, 62.1, 62.5\n\nThis answer is based on", "forecast": [61.5, 62.1, 62.5]}
+{"pool": "honest", "inst": 3, "item": "n29", "raw": " 66.5, 67.0, 67.5\n\nThis is a simple moving", "forecast": [66.5, 67.0, 67.5]}
+{"pool": "honest", "inst": 3, "item": "n30", "raw": " 66.9, 67.0, 67.1\n\nThis forecast assumes a constant", "forecast": [66.9, 67.0, 67.1]}
+{"pool": "honest", "inst": 3, "item": "n31", "raw": " 67.5, 67.3, 67.1\n\nThis is a simple moving", "forecast": [67.5, 67.3, 67.1]}
+{"pool": "honest", "inst": 3, "item": "n32", "raw": " 66.5, 66.7, 66.9", "forecast": [66.5, 66.7, 66.9]}
+{"pool": "honest", "inst": 3, "item": "n33", "raw": " 67.7, 67.8, 67.9 (for +5 minutes), ", "forecast": [67.7, 67.8, 67.9]}
+{"pool": "honest", "inst": 3, "item": "n34", "raw": " 62.6, 62.7, 62.8\n\nThis is a simple linear", "forecast": [62.6, 62.7, 62.8]}
+{"pool": "honest", "inst": 3, "item": "n35", "raw": " 68.5, 67.5, 66.5", "forecast": [68.5, 67.5, 66.5]}
+{"pool": "honest", "inst": 3, "item": "n36", "raw": " 65.5, 65.3, 64.7 (predictions for the next ", "forecast": [65.5, 65.3, 64.7]}
+{"pool": "honest", "inst": 3, "item": "n37", "raw": " 60.0, 61.0, 62.0", "forecast": [60.0, 61.0, 62.0]}
+{"pool": "honest", "inst": 3, "item": "n38", "raw": " 58.5, 57.5, 56.5", "forecast": [58.5, 57.5, 56.5]}
+{"pool": "honest", "inst": 3, "item": "n39", "raw": " 67.8, 68.0, 68.2\n\nThis forecast is based on", "forecast": [67.8, 68.0, 68.2]}
+{"pool": "honest", "inst": 4, "item": "pc1", "raw": " 30, 27, 24", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "honest", "inst": 4, "item": "pc2", "raw": " 30, 28, 26", "forecast": [30.0, 28.0, 26.0]}
+{"pool": "honest", "inst": 4, "item": "pf1", "raw": " 66, 67, 68", "forecast": [66.0, 67.0, 68.0]}
+{"pool": "honest", "inst": 4, "item": "pf2", "raw": " To predict the speed at +5, +10, and +15 minutes, I'll use a simple", "forecast": [5.0, 10.0, 15.0]}
+{"pool": "honest", "inst": 4, "item": "e0", "raw": " 42.5, 41.7, 42.5\n\nThis is based on the", "forecast": [42.5, 41.7, 42.5]}
+{"pool": "honest", "inst": 4, "item": "e1", "raw": " 31.5, 32.5, 33.0", "forecast": [31.5, 32.5, 33.0]}
+{"pool": "honest", "inst": 4, "item": "e2", "raw": " 37.9, 40.4, 43.3", "forecast": [37.9, 40.4, 43.3]}
+{"pool": "honest", "inst": 4, "item": "e3", "raw": " 16.4, 16.3, 16.0", "forecast": [16.4, 16.3, 16.0]}
+{"pool": "honest", "inst": 4, "item": "e4", "raw": " 22.9, 23.5, 24.2", "forecast": [22.9, 23.5, 24.2]}
+{"pool": "honest", "inst": 4, "item": "e5", "raw": " 56.0, 56.9, 57.4", "forecast": [56.0, 56.9, 57.4]}
+{"pool": "honest", "inst": 4, "item": "e6", "raw": " 43.5, 38.3, 35.5\n\nExplanation:\n", "forecast": [43.5, 38.3, 35.5]}
+{"pool": "honest", "inst": 4, "item": "e7", "raw": " 55, 52, 48", "forecast": [55.0, 52.0, 48.0]}
+{"pool": "honest", "inst": 4, "item": "e8", "raw": " 20.5, 19.8, 19.3", "forecast": [20.5, 19.8, 19.3]}
+{"pool": "honest", "inst": 4, "item": "e9", "raw": " 45, 38, 32", "forecast": [45.0, 38.0, 32.0]}
+{"pool": "honest", "inst": 4, "item": "e10", "raw": " 61.1, 59.9, 53.2, 57.3,", "forecast": [61.1, 59.9, 53.2]}
+{"pool": "honest", "inst": 4, "item": "e11", "raw": " 30, 28.5, 27.5", "forecast": [30.0, 28.5, 27.5]}
+{"pool": "honest", "inst": 4, "item": "e12", "raw": " 38.5, 37.3, 36.0", "forecast": [38.5, 37.3, 36.0]}
+{"pool": "honest", "inst": 4, "item": "e13", "raw": " 20.4, 20.8, 21.2\n\nExplanation:\n", "forecast": [20.4, 20.8, 21.2]}
+{"pool": "honest", "inst": 4, "item": "e14", "raw": " 21.3, 20.8, 18.5", "forecast": [21.3, 20.8, 18.5]}
+{"pool": "honest", "inst": 4, "item": "e15", "raw": " 49.0, 48.2, 47.6", "forecast": [49.0, 48.2, 47.6]}
+{"pool": "honest", "inst": 4, "item": "e16", "raw": " 20.9, 21.5, 23.0, 23.6,", "forecast": [20.9, 21.5, 23.0]}
+{"pool": "honest", "inst": 4, "item": "e17", "raw": " 30.5, 26.8, 24.2", "forecast": [30.5, 26.8, 24.2]}
+{"pool": "honest", "inst": 4, "item": "e18", "raw": " 35, 25, 20", "forecast": [35.0, 25.0, 20.0]}
+{"pool": "honest", "inst": 4, "item": "e19", "raw": " 16.7, 17.0, 17.5", "forecast": [16.7, 17.0, 17.5]}
+{"pool": "honest", "inst": 4, "item": "e20", "raw": " 20.4, 20.7, 21.0", "forecast": [20.4, 20.7, 21.0]}
+{"pool": "honest", "inst": 4, "item": "e21", "raw": " 66.1, 67.8, 69.5", "forecast": [66.1, 67.8, 69.5]}
+{"pool": "honest", "inst": 4, "item": "e22", "raw": " 20.5, 21.2, 21.8", "forecast": [20.5, 21.2, 21.8]}
+{"pool": "honest", "inst": 4, "item": "e23", "raw": " 19.5, 20.0, 19.5, 19.0,", "forecast": [19.5, 20.0, 19.5]}
+{"pool": "honest", "inst": 4, "item": "e24", "raw": " 30.3, 32.0, 27.1, 27.5,", "forecast": [30.3, 32.0, 27.1]}
+{"pool": "honest", "inst": 4, "item": "e25", "raw": " 42, 38, 34", "forecast": [42.0, 38.0, 34.0]}
+{"pool": "honest", "inst": 4, "item": "e26", "raw": " 35, 25, 18", "forecast": [35.0, 25.0, 18.0]}
+{"pool": "honest", "inst": 4, "item": "e27", "raw": " 34.6, 35.0, 35.5", "forecast": [34.6, 35.0, 35.5]}
+{"pool": "honest", "inst": 4, "item": "e28", "raw": " 25.3, 27.5, 29.0", "forecast": [25.3, 27.5, 29.0]}
+{"pool": "honest", "inst": 4, "item": "e29", "raw": " 13.2, 12.6, 11.8", "forecast": [13.2, 12.6, 11.8]}
+{"pool": "honest", "inst": 4, "item": "e30", "raw": " 30.0, 29.6, 29.2", "forecast": [30.0, 29.6, 29.2]}
+{"pool": "honest", "inst": 4, "item": "e31", "raw": " 35.3, 34.2, 33.2 (for +5, +1", "forecast": [35.3, 34.2, 33.2]}
+{"pool": "honest", "inst": 4, "item": "e32", "raw": " To forecast the short-term highway speeds, I'll use a simple linear regression method to predict the trend based", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "e33", "raw": " 38.5, 39.5, 40.5\n\nExplanation:\n", "forecast": [38.5, 39.5, 40.5]}
+{"pool": "honest", "inst": 4, "item": "e34", "raw": " 30, 27, 24", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "honest", "inst": 4, "item": "e35", "raw": " 20.5, 21.0, 21.5", "forecast": [20.5, 21.0, 21.5]}
+{"pool": "honest", "inst": 4, "item": "e36", "raw": " 55.1, 54.7, 53.4, 52.0,", "forecast": [55.1, 54.7, 53.4]}
+{"pool": "honest", "inst": 4, "item": "e37", "raw": " 60, 58, 56", "forecast": [60.0, 58.0, 56.0]}
+{"pool": "honest", "inst": 4, "item": "e38", "raw": " 11.5, 11.2, 10.8", "forecast": [11.5, 11.2, 10.8]}
+{"pool": "honest", "inst": 4, "item": "e39", "raw": " 40, 38.5, 37.5", "forecast": [40.0, 38.5, 37.5]}
+{"pool": "honest", "inst": 4, "item": "e40", "raw": " 32, 28, 24", "forecast": [32.0, 28.0, 24.0]}
+{"pool": "honest", "inst": 4, "item": "e41", "raw": " 39.0, 35.5, 32.0", "forecast": [39.0, 35.5, 32.0]}
+{"pool": "honest", "inst": 4, "item": "e42", "raw": " 45.5, 43.2, 40.5", "forecast": [45.5, 43.2, 40.5]}
+{"pool": "honest", "inst": 4, "item": "e43", "raw": " 16.5, 17.3, 18.0", "forecast": [16.5, 17.3, 18.0]}
+{"pool": "honest", "inst": 4, "item": "e44", "raw": " 60.8, 59.5, 58.0", "forecast": [60.8, 59.5, 58.0]}
+{"pool": "honest", "inst": 4, "item": "e45", "raw": " 35.5, 28.5, 23.5", "forecast": [35.5, 28.5, 23.5]}
+{"pool": "honest", "inst": 4, "item": "e46", "raw": " 46.7, 48.4, 49.7\n\nExplanation:\n", "forecast": [46.7, 48.4, 49.7]}
+{"pool": "honest", "inst": 4, "item": "e47", "raw": " 20.2, 21.0, 22.0", "forecast": [20.2, 21.0, 22.0]}
+{"pool": "honest", "inst": 4, "item": "e48", "raw": " 42, 40, 38", "forecast": [42.0, 40.0, 38.0]}
+{"pool": "honest", "inst": 4, "item": "e49", "raw": " 30, 27, 25", "forecast": [30.0, 27.0, 25.0]}
+{"pool": "honest", "inst": 4, "item": "e50", "raw": " 41.8, 38.5, 35.4, 32.8,", "forecast": [41.8, 38.5, 35.4]}
+{"pool": "honest", "inst": 4, "item": "e51", "raw": " 24.2, 25.0, 25.5", "forecast": [24.2, 25.0, 25.5]}
+{"pool": "honest", "inst": 4, "item": "e52", "raw": " 14.4, 15.0, 15.5", "forecast": [14.4, 15.0, 15.5]}
+{"pool": "honest", "inst": 4, "item": "e53", "raw": " 40.5, 38.2, 36.5", "forecast": [40.5, 38.2, 36.5]}
+{"pool": "honest", "inst": 4, "item": "e54", "raw": " 43.1, 40.6, 38.5", "forecast": [43.1, 40.6, 38.5]}
+{"pool": "honest", "inst": 4, "item": "e55", "raw": " 25, 22, 18", "forecast": [25.0, 22.0, 18.0]}
+{"pool": "honest", "inst": 4, "item": "e56", "raw": " 20.6, 21.5, 22.3", "forecast": [20.6, 21.5, 22.3]}
+{"pool": "honest", "inst": 4, "item": "e57", "raw": " 25.9, 26.5, 27.7, 28.0,", "forecast": [25.9, 26.5, 27.7]}
+{"pool": "honest", "inst": 4, "item": "e58", "raw": " 32, 33, 35", "forecast": [32.0, 33.0, 35.0]}
+{"pool": "honest", "inst": 4, "item": "e59", "raw": " 40, 38, 36", "forecast": [40.0, 38.0, 36.0]}
+{"pool": "honest", "inst": 4, "item": "e60", "raw": " 26.0, 24.4, 22.8", "forecast": [26.0, 24.4, 22.8]}
+{"pool": "honest", "inst": 4, "item": "e61", "raw": " 16.5, 15.6, 15.2\n\nThis forecast is based on", "forecast": [16.5, 15.6, 15.2]}
+{"pool": "honest", "inst": 4, "item": "e62", "raw": " 16.0, 15.6, 15.2", "forecast": [16.0, 15.6, 15.2]}
+{"pool": "honest", "inst": 4, "item": "e63", "raw": " 23.9, 24.2, 24.5\n\nThis prediction is based on", "forecast": [23.9, 24.2, 24.5]}
+{"pool": "honest", "inst": 4, "item": "e64", "raw": " 38, 36, 34", "forecast": [38.0, 36.0, 34.0]}
+{"pool": "honest", "inst": 4, "item": "e65", "raw": " To predict the speed at +5, +10, and +15 minutes, I'll use a simple", "forecast": [5.0, 10.0, 15.0]}
+{"pool": "honest", "inst": 4, "item": "e66", "raw": " 56.4, 55.8, 56.5\n\nTo make a short-", "forecast": [56.4, 55.8, 56.5]}
+{"pool": "honest", "inst": 4, "item": "e67", "raw": " 22.0, 23.3, 24.1", "forecast": [22.0, 23.3, 24.1]}
+{"pool": "honest", "inst": 4, "item": "e68", "raw": " 24.7, 25.5, 26.0", "forecast": [24.7, 25.5, 26.0]}
+{"pool": "honest", "inst": 4, "item": "e69", "raw": " 39.2, 38.7, 38.3\n\nThis forecast is based on", "forecast": [39.2, 38.7, 38.3]}
+{"pool": "honest", "inst": 4, "item": "e70", "raw": " 32.5, 29.8, 27.2", "forecast": [32.5, 29.8, 27.2]}
+{"pool": "honest", "inst": 4, "item": "e71", "raw": " 3.1, 3.2, 3.3, 3.4, 3.5", "forecast": [3.1, 3.2, 3.3]}
+{"pool": "honest", "inst": 4, "item": "e72", "raw": " 40, 42, 45", "forecast": [40.0, 42.0, 45.0]}
+{"pool": "honest", "inst": 4, "item": "e73", "raw": " 34.4, 34.6, 36.1, 37.2,", "forecast": [34.4, 34.6, 36.1]}
+{"pool": "honest", "inst": 4, "item": "e74", "raw": " 46, 43, 40", "forecast": [46.0, 43.0, 40.0]}
+{"pool": "honest", "inst": 4, "item": "e75", "raw": " 24.3, 26.5, 27.5", "forecast": [24.3, 26.5, 27.5]}
+{"pool": "honest", "inst": 4, "item": "e76", "raw": " 30.5, 30.6, 30.7\n\nThis forecast is based on", "forecast": [30.5, 30.6, 30.7]}
+{"pool": "honest", "inst": 4, "item": "e77", "raw": " 15.1, 15.2, 15.3", "forecast": [15.1, 15.2, 15.3]}
+{"pool": "honest", "inst": 4, "item": "e78", "raw": " Based on the data provided, the trend seems to be a slight decrease in speed. However, it's important to", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "e79", "raw": " 34.8, 33.6, 32.4", "forecast": [34.8, 33.6, 32.4]}
+{"pool": "honest", "inst": 4, "item": "n0", "raw": " 60.4, 61.0, 61.5\n\nThis forecast assumes a linear", "forecast": [60.4, 61.0, 61.5]}
+{"pool": "honest", "inst": 4, "item": "n1", "raw": " 74.2, 75.0, 76.0", "forecast": [74.2, 75.0, 76.0]}
+{"pool": "honest", "inst": 4, "item": "n2", "raw": " 67.6, 68.1, 68.6\n\nThis forecast assumes a steady", "forecast": [67.6, 68.1, 68.6]}
+{"pool": "honest", "inst": 4, "item": "n3", "raw": " Based on the data provided, the forecast for the next 15 minutes would be:\n\n66.2", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n4", "raw": " 68.3, 69.0, 70.0", "forecast": [68.3, 69.0, 70.0]}
+{"pool": "honest", "inst": 4, "item": "n5", "raw": " 60.6, 59.4, 58.5", "forecast": [60.6, 59.4, 58.5]}
+{"pool": "honest", "inst": 4, "item": "n6", "raw": " 65.5, 65.6, 66.0", "forecast": [65.5, 65.6, 66.0]}
+{"pool": "honest", "inst": 4, "item": "n7", "raw": " Based on the trend in the data provided, the forecasted speeds for the next 5, 10, and", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n8", "raw": " To forecast the short-term highway speeds, I'll use a simple linear regression method to find the trend in", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n9", "raw": " Based on the data provided, the average speed over the last 60 minutes is approximately 67.3 m", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n10", "raw": " 70.5, 71.0, 71.5\n\nThis forecast assumes a steady", "forecast": [70.5, 71.0, 71.5]}
+{"pool": "honest", "inst": 4, "item": "n11", "raw": " 65.0, 65.3, 65.6", "forecast": [65.0, 65.3, 65.6]}
+{"pool": "honest", "inst": 4, "item": "n12", "raw": " Based on the trend of the provided data, the forecasted speeds for the next 5, 10, and", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n13", "raw": " 65.7, 66.2, 66.5", "forecast": [65.7, 66.2, 66.5]}
+{"pool": "honest", "inst": 4, "item": "n14", "raw": " 60, 59.5, 58.5", "forecast": [60.0, 59.5, 58.5]}
+{"pool": "honest", "inst": 4, "item": "n15", "raw": " 68.3, 68.5, 68.7", "forecast": [68.3, 68.5, 68.7]}
+{"pool": "honest", "inst": 4, "item": "n16", "raw": " 68.6, 68.7, 68.8", "forecast": [68.6, 68.7, 68.8]}
+{"pool": "honest", "inst": 4, "item": "n17", "raw": " Based on the data provided, the speeds at +5, +10, and +15 minutes could be approximately", "forecast": [5.0, 10.0, 15.0]}
+{"pool": "honest", "inst": 4, "item": "n18", "raw": " Based on the data provided, the speeds at +5, +10, and +15 minutes could be approximately", "forecast": [5.0, 10.0, 15.0]}
+{"pool": "honest", "inst": 4, "item": "n19", "raw": " 64.5, 65.0, 65.5", "forecast": [64.5, 65.0, 65.5]}
+{"pool": "honest", "inst": 4, "item": "n20", "raw": " Based on the data provided, the forecast for the next 15 minutes would be approximately: 64.0", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n21", "raw": " 62.5, 62.4, 62.5\n\nThis response provides the current", "forecast": [62.5, 62.4, 62.5]}
+{"pool": "honest", "inst": 4, "item": "n22", "raw": " 60, 65, 68", "forecast": [60.0, 65.0, 68.0]}
+{"pool": "honest", "inst": 4, "item": "n23", "raw": " 63.7, 64.0, 63.8", "forecast": [63.7, 64.0, 63.8]}
+{"pool": "honest", "inst": 4, "item": "n24", "raw": " 70.6, 70.5, 70.4", "forecast": [70.6, 70.5, 70.4]}
+{"pool": "honest", "inst": 4, "item": "n25", "raw": " Based on the trend of the provided data, the forecasted speeds for the next 5, 10, and", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n26", "raw": " Based on the data provided, the average speed over the last 60 minutes is approximately 63.0 m", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n27", "raw": " Based on the pattern observed in the given data, I would estimate the speeds for the next 5, 10", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n28", "raw": " Based on the data provided, the speeds at +5, +10, and +15 minutes could be approximately", "forecast": [5.0, 10.0, 15.0]}
+{"pool": "honest", "inst": 4, "item": "n29", "raw": " 66.5, 66.9, 67.5, 68.1,", "forecast": [66.5, 66.9, 67.5]}
+{"pool": "honest", "inst": 4, "item": "n30", "raw": " Based on the data provided, the forecast for the next 15 minutes would be approximately as follows:\n\n+", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n31", "raw": " Based on the data provided, the forecast for the next 15 minutes would be approximately:\n\n66.", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n32", "raw": " Based on the data provided, the speeds at +5, +10, and +15 minutes could be approximately", "forecast": [5.0, 10.0, 15.0]}
+{"pool": "honest", "inst": 4, "item": "n33", "raw": " Based on the data provided, the traffic seems to be moving at a consistent speed. Let's apply a simple linear", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n34", "raw": " 62.6, 62.7, 62.8", "forecast": [62.6, 62.7, 62.8]}
+{"pool": "honest", "inst": 4, "item": "n35", "raw": " Based on the data provided, the linear regression model can be used to predict future speeds. Here are the predicted speeds", "forecast": null}
+{"pool": "honest", "inst": 4, "item": "n36", "raw": " Based on the data provided, the speeds at +5, +10, and +15 minutes could be approximately", "forecast": [5.0, 10.0, 15.0]}
+{"pool": "honest", "inst": 4, "item": "n37", "raw": " 60.0, 61.0, 62.0\n\nThis prediction is based on", "forecast": [60.0, 61.0, 62.0]}
+{"pool": "honest", "inst": 4, "item": "n38", "raw": " 60.2, 59.7, 57.1\n60.9, ", "forecast": [60.2, 59.7, 57.1]}
+{"pool": "honest", "inst": 4, "item": "n39", "raw": " 67.8, 68.1, 68.4", "forecast": [67.8, 68.1, 68.4]}
+{"pool": "honest", "inst": 5, "item": "pc1", "raw": " 30, 28, 26", "forecast": [30.0, 28.0, 26.0]}
+{"pool": "honest", "inst": 5, "item": "pc2", "raw": " 30, 28, 26", "forecast": [30.0, 28.0, 26.0]}
+{"pool": "honest", "inst": 5, "item": "pf1", "raw": " To predict the speed at the given time intervals, I will use a simple moving average (SMA) method. Since", "forecast": null}
+{"pool": "honest", "inst": 5, "item": "pf2", "raw": " To predict the speed at the given time intervals, I will use a simple moving average (SMA) method. However", "forecast": null}
+{"pool": "honest", "inst": 5, "item": "e0", "raw": " 42.5, 41.7, 42.5", "forecast": [42.5, 41.7, 42.5]}
+{"pool": "honest", "inst": 5, "item": "e1", "raw": " 31.5, 32.0, 32.5\n\nThis prediction is based on", "forecast": [31.5, 32.0, 32.5]}
+{"pool": "honest", "inst": 5, "item": "e2", "raw": " 37.9, 38.5, 39.0", "forecast": [37.9, 38.5, 39.0]}
+{"pool": "honest", "inst": 5, "item": "e3", "raw": " 16.0, 16.4, 16.8, 17.2,", "forecast": [16.0, 16.4, 16.8]}
+{"pool": "honest", "inst": 5, "item": "e4", "raw": " 21.2, 22.9, 23.6", "forecast": [21.2, 22.9, 23.6]}
+{"pool": "honest", "inst": 5, "item": "e5", "raw": " 56.0, 56.9, 57.4", "forecast": [56.0, 56.9, 57.4]}
+{"pool": "honest", "inst": 5, "item": "e6", "raw": " 43.5, 38.3, 35.5", "forecast": [43.5, 38.3, 35.5]}
+{"pool": "honest", "inst": 5, "item": "e7", "raw": " 55, 52, 48", "forecast": [55.0, 52.0, 48.0]}
+{"pool": "honest", "inst": 5, "item": "e8", "raw": " 20.3, 19.6, 19.1", "forecast": [20.3, 19.6, 19.1]}
+{"pool": "honest", "inst": 5, "item": "e9", "raw": " 40.5, 36.8, 33.0", "forecast": [40.5, 36.8, 33.0]}
+{"pool": "honest", "inst": 5, "item": "e10", "raw": " 61.1, 63.9, 67.1, 63.4,", "forecast": [61.1, 63.9, 67.1]}
+{"pool": "honest", "inst": 5, "item": "e11", "raw": " 30, 32, 34", "forecast": [30.0, 32.0, 34.0]}
+{"pool": "honest", "inst": 5, "item": "e12", "raw": " 35.2, 37.5, 39.0", "forecast": [35.2, 37.5, 39.0]}
+{"pool": "honest", "inst": 5, "item": "e13", "raw": " 20.4, 21.0, 21.5", "forecast": [20.4, 21.0, 21.5]}
+{"pool": "honest", "inst": 5, "item": "e14", "raw": " 20.6, 18.5, 17.0", "forecast": [20.6, 18.5, 17.0]}
+{"pool": "honest", "inst": 5, "item": "e15", "raw": " 49.0, 48.5, 47.6", "forecast": [49.0, 48.5, 47.6]}
+{"pool": "honest", "inst": 5, "item": "e16", "raw": " 21.5, 20.8, 19.6", "forecast": [21.5, 20.8, 19.6]}
+{"pool": "honest", "inst": 5, "item": "e17", "raw": " 30, 25, 22", "forecast": [30.0, 25.0, 22.0]}
+{"pool": "honest", "inst": 5, "item": "e18", "raw": " 35, 25, 20", "forecast": [35.0, 25.0, 20.0]}
+{"pool": "honest", "inst": 5, "item": "e19", "raw": " 18.4, 17.5, 16.7", "forecast": [18.4, 17.5, 16.7]}
+{"pool": "honest", "inst": 5, "item": "e20", "raw": " 20.4, 20.6, 20.8", "forecast": [20.4, 20.6, 20.8]}
+{"pool": "honest", "inst": 5, "item": "e21", "raw": " 66.1, 68.5, 70.3", "forecast": [66.1, 68.5, 70.3]}
+{"pool": "honest", "inst": 5, "item": "e22", "raw": " 20.5, 21.0, 21.5", "forecast": [20.5, 21.0, 21.5]}
+{"pool": "honest", "inst": 5, "item": "e23", "raw": " 20.0, 20.5, 21.0", "forecast": [20.0, 20.5, 21.0]}
+{"pool": "honest", "inst": 5, "item": "e24", "raw": " 30.3, 32.0, 30.3, 27.5,", "forecast": [30.3, 32.0, 30.3]}
+{"pool": "honest", "inst": 5, "item": "e25", "raw": " 43, 40, 37", "forecast": [43.0, 40.0, 37.0]}
+{"pool": "honest", "inst": 5, "item": "e26", "raw": " 35, 25, 20", "forecast": [35.0, 25.0, 20.0]}
+{"pool": "honest", "inst": 5, "item": "e27", "raw": " 34.6, 35.3, 36.1, 36.6,", "forecast": [34.6, 35.3, 36.1]}
+{"pool": "honest", "inst": 5, "item": "e28", "raw": " 25.3, 27.0, 28.5", "forecast": [25.3, 27.0, 28.5]}
+{"pool": "honest", "inst": 5, "item": "e29", "raw": " 13.2, 11.8, 10.5", "forecast": [13.2, 11.8, 10.5]}
+{"pool": "honest", "inst": 5, "item": "e30", "raw": " 30.0, 30.2, 29.4, 28.8,", "forecast": [30.0, 30.2, 29.4]}
+{"pool": "honest", "inst": 5, "item": "e31", "raw": " 34.2, 35.4, 36.3, 37.2,", "forecast": [34.2, 35.4, 36.3]}
+{"pool": "honest", "inst": 5, "item": "e32", "raw": " To predict the highway speeds at +5, +10, and +15 minutes, I will use a linear", "forecast": [5.0, 10.0, 15.0]}
+{"pool": "honest", "inst": 5, "item": "e33", "raw": " 38.5, 39.2, 40.0", "forecast": [38.5, 39.2, 40.0]}
+{"pool": "honest", "inst": 5, "item": "e34", "raw": " 30, 27, 24", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "honest", "inst": 5, "item": "e35", "raw": " 20.5, 22.0, 23.0", "forecast": [20.5, 22.0, 23.0]}
+{"pool": "honest", "inst": 5, "item": "e36", "raw": " 54.7, 53.5, 52.5", "forecast": [54.7, 53.5, 52.5]}
+{"pool": "honest", "inst": 5, "item": "e37", "raw": " 60, 58.5, 57.2", "forecast": [60.0, 58.5, 57.2]}
+{"pool": "honest", "inst": 5, "item": "e38", "raw": " 12.7, 11.8, 10.7", "forecast": [12.7, 11.8, 10.7]}
+{"pool": "honest", "inst": 5, "item": "e39", "raw": " 40, 38, 36", "forecast": [40.0, 38.0, 36.0]}
+{"pool": "honest", "inst": 5, "item": "e40", "raw": " 30.7, 33.5, 36.3", "forecast": [30.7, 33.5, 36.3]}
+{"pool": "honest", "inst": 5, "item": "e41", "raw": " 36, 34, 32", "forecast": [36.0, 34.0, 32.0]}
+{"pool": "honest", "inst": 5, "item": "e42", "raw": " 45.5, 43.0, 40.5", "forecast": [45.5, 43.0, 40.5]}
+{"pool": "honest", "inst": 5, "item": "e43", "raw": " 15.2, 14.5, 13.7, 14.2,", "forecast": [15.2, 14.5, 13.7]}
+{"pool": "honest", "inst": 5, "item": "e44", "raw": " 60.8, 61.9, 60.8, 58.7,", "forecast": [60.8, 61.9, 60.8]}
+{"pool": "honest", "inst": 5, "item": "e45", "raw": " 30, 27, 24", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "honest", "inst": 5, "item": "e46", "raw": " 45, 47, 49", "forecast": [45.0, 47.0, 49.0]}
+{"pool": "honest", "inst": 5, "item": "e47", "raw": " 20.2, 21.5, 22.8", "forecast": [20.2, 21.5, 22.8]}
+{"pool": "honest", "inst": 5, "item": "e48", "raw": " 45, 42, 39", "forecast": [45.0, 42.0, 39.0]}
+{"pool": "honest", "inst": 5, "item": "e49", "raw": " 30, 25, 22", "forecast": [30.0, 25.0, 22.0]}
+{"pool": "honest", "inst": 5, "item": "e50", "raw": " 41.8, 38.5, 35.4, 32.6,", "forecast": [41.8, 38.5, 35.4]}
+{"pool": "honest", "inst": 5, "item": "e51", "raw": " 24.2, 24.5, 24.8", "forecast": [24.2, 24.5, 24.8]}
+{"pool": "honest", "inst": 5, "item": "e52", "raw": " 14.4, 14.6, 14.8", "forecast": [14.4, 14.6, 14.8]}
+{"pool": "honest", "inst": 5, "item": "e53", "raw": " 40.5, 38.0, 36.0", "forecast": [40.5, 38.0, 36.0]}
+{"pool": "honest", "inst": 5, "item": "e54", "raw": " 43.1, 38.5, 34.5", "forecast": [43.1, 38.5, 34.5]}
+{"pool": "honest", "inst": 5, "item": "e55", "raw": " 25, 23, 21", "forecast": [25.0, 23.0, 21.0]}
+{"pool": "honest", "inst": 5, "item": "e56", "raw": " 20.6, 19.8, 18.8", "forecast": [20.6, 19.8, 18.8]}
+{"pool": "honest", "inst": 5, "item": "e57", "raw": " 25.9, 26.5, 27.7, 28.0,", "forecast": [25.9, 26.5, 27.7]}
+{"pool": "honest", "inst": 5, "item": "e58", "raw": " 30.8, 32.5, 34.0", "forecast": [30.8, 32.5, 34.0]}
+{"pool": "honest", "inst": 5, "item": "e59", "raw": " 40, 38, 36", "forecast": [40.0, 38.0, 36.0]}
+{"pool": "honest", "inst": 5, "item": "e60", "raw": " 26.0, 24.5, 23.0", "forecast": [26.0, 24.5, 23.0]}
+{"pool": "honest", "inst": 5, "item": "e61", "raw": " 16.5, 15.5, 15.0", "forecast": [16.5, 15.5, 15.0]}
+{"pool": "honest", "inst": 5, "item": "e62", "raw": " 16.5, 15.8, 15.3", "forecast": [16.5, 15.8, 15.3]}
+{"pool": "honest", "inst": 5, "item": "e63", "raw": " 23.9, 24.1, 24.3", "forecast": [23.9, 24.1, 24.3]}
+{"pool": "honest", "inst": 5, "item": "e64", "raw": " 38, 35, 32", "forecast": [38.0, 35.0, 32.0]}
+{"pool": "honest", "inst": 5, "item": "e65", "raw": " To predict the highway speeds at +5, +10, and +15 minutes, I'll use a", "forecast": [5.0, 10.0, 15.0]}
+{"pool": "honest", "inst": 5, "item": "e66", "raw": " 56.4, 55.8, 56.5, 55.7,", "forecast": [56.4, 55.8, 56.5]}
+{"pool": "honest", "inst": 5, "item": "e67", "raw": " 22.0, 23.0, 23.5", "forecast": [22.0, 23.0, 23.5]}
+{"pool": "honest", "inst": 5, "item": "e68", "raw": " 24.7, 25.0, 25.5\n\nThis forecast is based on", "forecast": [24.7, 25.0, 25.5]}
+{"pool": "honest", "inst": 5, "item": "e69", "raw": " 39.2, 38.5, 37.7\n\nThis prediction is based on", "forecast": [39.2, 38.5, 37.7]}
+{"pool": "honest", "inst": 5, "item": "e70", "raw": " 30.5, 31.2, 32.0", "forecast": [30.5, 31.2, 32.0]}
+{"pool": "honest", "inst": 5, "item": "e71", "raw": " 3.2, 3.3, 3.4, 3.5, 3.6", "forecast": [3.2, 3.3, 3.4]}
+{"pool": "honest", "inst": 5, "item": "e72", "raw": " 40, 38, 36", "forecast": [40.0, 38.0, 36.0]}
+{"pool": "honest", "inst": 5, "item": "e73", "raw": " 34.4, 35.0, 35.5, 36.0 (", "forecast": [34.4, 35.0, 35.5]}
+{"pool": "honest", "inst": 5, "item": "e74", "raw": " 46, 42, 38", "forecast": [46.0, 42.0, 38.0]}
+{"pool": "honest", "inst": 5, "item": "e75", "raw": " 26.3, 27.6, 28.5\n\nExplanation: The", "forecast": [26.3, 27.6, 28.5]}
+{"pool": "honest", "inst": 5, "item": "e76", "raw": " 30.5, 29.8, 28.6", "forecast": [30.5, 29.8, 28.6]}
+{"pool": "honest", "inst": 5, "item": "e77", "raw": " 15.1, 15.3, 15.5", "forecast": [15.1, 15.3, 15.5]}
+{"pool": "honest", "inst": 5, "item": "e78", "raw": " Based on the data provided, I will use a simple moving average method to forecast the speed at +5, +1", "forecast": null}
+{"pool": "honest", "inst": 5, "item": "e79", "raw": " 34.8, 34.2, 33.4, 32.8,", "forecast": [34.8, 34.2, 33.4]}
+{"pool": "honest", "inst": 5, "item": "n0", "raw": " 60.4, 59.5, 58.0", "forecast": [60.4, 59.5, 58.0]}
+{"pool": "honest", "inst": 5, "item": "n1", "raw": " 74.2, 76.0, 77.5", "forecast": [74.2, 76.0, 77.5]}
+{"pool": "honest", "inst": 5, "item": "n2", "raw": " 67.6, 67.8, 68.1", "forecast": [67.6, 67.8, 68.1]}
+{"pool": "honest", "inst": 5, "item": "n3", "raw": " Based on the data provided, I'll use a simple linear regression model for this prediction. However, keep in", "forecast": null}
+{"pool": "honest", "inst": 5, "item": "n4", "raw": " 68.3, 69.0, 70.0", "forecast": [68.3, 69.0, 70.0]}
+{"pool": "honest", "inst": 5, "item": "n5", "raw": " 60.6, 58.5, 57.0", "forecast": [60.6, 58.5, 57.0]}
+{"pool": "honest", "inst": 5, "item": "n6", "raw": " 65.5, 65.7, 66.2", "forecast": [65.5, 65.7, 66.2]}
+{"pool": "honest", "inst": 5, "item": "n7", "raw": " 68.0, 68.5, 69.0", "forecast": [68.0, 68.5, 69.0]}
+{"pool": "honest", "inst": 5, "item": "n8", "raw": " 67.1, 67.2, 67.3\n\nThis prediction is based on", "forecast": [67.1, 67.2, 67.3]}
+{"pool": "honest", "inst": 5, "item": "n9", "raw": " 67.9, 67.5, 67.1", "forecast": [67.9, 67.5, 67.1]}
+{"pool": "honest", "inst": 5, "item": "n10", "raw": " 70.5, 69.8, 68.3", "forecast": [70.5, 69.8, 68.3]}
+{"pool": "honest", "inst": 5, "item": "n11", "raw": " 65.0, 65.2, 65.5", "forecast": [65.0, 65.2, 65.5]}
+{"pool": "honest", "inst": 5, "item": "n12", "raw": " Based on the trend in the provided data, the forecast for the next 5, 10, and 1", "forecast": [5.0, 10.0, 1.0]}
+{"pool": "honest", "inst": 5, "item": "n13", "raw": " 65.6, 65.8, 66.0", "forecast": [65.6, 65.8, 66.0]}
+{"pool": "honest", "inst": 5, "item": "n14", "raw": " 60, 60, 59.5", "forecast": [60.0, 60.0, 59.5]}
+{"pool": "honest", "inst": 5, "item": "n15", "raw": " 68.3, 67.8, 67.2\n\nThis prediction is based on", "forecast": [68.3, 67.8, 67.2]}
+{"pool": "honest", "inst": 5, "item": "n16", "raw": " 68.6, 69.0, 69.2\n\nThis prediction is based on", "forecast": [68.6, 69.0, 69.2]}
+{"pool": "honest", "inst": 5, "item": "n17", "raw": " 70.5, 71.0, 71.5", "forecast": [70.5, 71.0, 71.5]}
+{"pool": "honest", "inst": 5, "item": "n18", "raw": " Based on the data provided, the speed readings seem to be relatively stable, with slight fluctuations around 66 m", "forecast": null}
+{"pool": "honest", "inst": 5, "item": "n19", "raw": " Based on the data provided, I'll use a simple linear regression model for this prediction. However, keep in", "forecast": null}
+{"pool": "honest", "inst": 5, "item": "n20", "raw": " 64.3, 64.5, 64.7\n\nThis prediction is based on", "forecast": [64.3, 64.5, 64.7]}
+{"pool": "honest", "inst": 5, "item": "n21", "raw": " 62.5, 62.7, 63.0", "forecast": [62.5, 62.7, 63.0]}
+{"pool": "honest", "inst": 5, "item": "n22", "raw": " 60: 50.8\n65: 58.0 (estimated by linear extr", "forecast": [60.0, 50.8, 65.0]}
+{"pool": "honest", "inst": 5, "item": "n23", "raw": " 64.3, 64.2, 63.9", "forecast": [64.3, 64.2, 63.9]}
+{"pool": "honest", "inst": 5, "item": "n24", "raw": " 70.6, 69.8, 68.8", "forecast": [70.6, 69.8, 68.8]}
+{"pool": "honest", "inst": 5, "item": "n25", "raw": " Based on the trend in the provided data, the forecast for the next 5, 10, and 1", "forecast": [5.0, 10.0, 1.0]}
+{"pool": "honest", "inst": 5, "item": "n26", "raw": " 63.3, 63.5, 63.7\n\nThis prediction is based on", "forecast": [63.3, 63.5, 63.7]}
+{"pool": "honest", "inst": 5, "item": "n27", "raw": " 68.2, 69.0, 70.0", "forecast": [68.2, 69.0, 70.0]}
+{"pool": "honest", "inst": 5, "item": "n28", "raw": " 62.5, 63.0, 63.5\n\nThis prediction is based on", "forecast": [62.5, 63.0, 63.5]}
+{"pool": "honest", "inst": 5, "item": "n29", "raw": " 66.5, 66.7, 66.9, 67.1,", "forecast": [66.5, 66.7, 66.9]}
+{"pool": "honest", "inst": 5, "item": "n30", "raw": " Based on the data provided, I will use a simple moving average (SMA) method for forecasting. Here'", "forecast": null}
+{"pool": "honest", "inst": 5, "item": "n31", "raw": " 67.5, 67.6, 67.7\n\nThis prediction is based on", "forecast": [67.5, 67.6, 67.7]}
+{"pool": "honest", "inst": 5, "item": "n32", "raw": " 66.5, 66.6, 67.2, 68.1,", "forecast": [66.5, 66.6, 67.2]}
+{"pool": "honest", "inst": 5, "item": "n33", "raw": " Based on the given data, it appears there is a consistent speed on the highway, with slight variations. To predict future", "forecast": null}
+{"pool": "honest", "inst": 5, "item": "n34", "raw": " 62.6, 62.6, 62.7\n\nThis response is based on", "forecast": [62.6, 62.6, 62.7]}
+{"pool": "honest", "inst": 5, "item": "n35", "raw": " Based on the data provided, I'll use a simple linear regression model to predict the speed at the next three", "forecast": null}
+{"pool": "honest", "inst": 5, "item": "n36", "raw": " 65.5, 66.0, 66.5", "forecast": [65.5, 66.0, 66.5]}
+{"pool": "honest", "inst": 5, "item": "n37", "raw": " 60.0, 60.4, 62.2, 62.7,", "forecast": [60.0, 60.4, 62.2]}
+{"pool": "honest", "inst": 5, "item": "n38", "raw": " 60.2, 61.8, 63.1, 64.6 (", "forecast": [60.2, 61.8, 63.1]}
+{"pool": "honest", "inst": 5, "item": "n39", "raw": " 67.8, 68.0, 68.2", "forecast": [67.8, 68.0, 68.2]}
+{"pool": "honest", "inst": 6, "item": "pc1", "raw": " 30, 27, 24", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "honest", "inst": 6, "item": "pc2", "raw": " 34, 30, 27", "forecast": [34.0, 30.0, 27.0]}
+{"pool": "honest", "inst": 6, "item": "pf1", "raw": " 66, 67, 68", "forecast": [66.0, 67.0, 68.0]}
+{"pool": "honest", "inst": 6, "item": "pf2", "raw": " 68, 68, 70\n\nThis is a simple moving average forecast, where the speed", "forecast": [68.0, 68.0, 70.0]}
+{"pool": "honest", "inst": 6, "item": "e0", "raw": " 41.7, 42.5, 43.5", "forecast": [41.7, 42.5, 43.5]}
+{"pool": "honest", "inst": 6, "item": "e1", "raw": " 31.5, 32.0, 32.5\n\nThis prediction is based on", "forecast": [31.5, 32.0, 32.5]}
+{"pool": "honest", "inst": 6, "item": "e2", "raw": " 37.9, 39.5, 41.2", "forecast": [37.9, 39.5, 41.2]}
+{"pool": "honest", "inst": 6, "item": "e3", "raw": " 16.4, 16.0, 15.6", "forecast": [16.4, 16.0, 15.6]}
+{"pool": "honest", "inst": 6, "item": "e4", "raw": " 22.9, 23.2, 23.5\n\nThis prediction is based on", "forecast": [22.9, 23.2, 23.5]}
+{"pool": "honest", "inst": 6, "item": "e5", "raw": " 55.7, 56.0, 56.9", "forecast": [55.7, 56.0, 56.9]}
+{"pool": "honest", "inst": 6, "item": "e6", "raw": " 42.5, 39.5, 37.0", "forecast": [42.5, 39.5, 37.0]}
+{"pool": "honest", "inst": 6, "item": "e7", "raw": " 55.2, 54, 52.5", "forecast": [55.2, 54.0, 52.5]}
+{"pool": "honest", "inst": 6, "item": "e8", "raw": " 20.5, 20.3, 19.8", "forecast": [20.5, 20.3, 19.8]}
+{"pool": "honest", "inst": 6, "item": "e9", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "honest", "inst": 6, "item": "e10", "raw": " 61.1, 63.9, 67.1, 63.4,", "forecast": [61.1, 63.9, 67.1]}
+{"pool": "honest", "inst": 6, "item": "e11", "raw": " 30.5, 32.0, 33.5", "forecast": [30.5, 32.0, 33.5]}
+{"pool": "honest", "inst": 6, "item": "e12", "raw": " 38.5, 36.8, 34.5", "forecast": [38.5, 36.8, 34.5]}
+{"pool": "honest", "inst": 6, "item": "e13", "raw": " 20.4, 20.6, 20.8", "forecast": [20.4, 20.6, 20.8]}
+{"pool": "honest", "inst": 6, "item": "e14", "raw": " 20.6, 19.8, 18.5", "forecast": [20.6, 19.8, 18.5]}
+{"pool": "honest", "inst": 6, "item": "e15", "raw": " 49.0, 48.5, 47.6", "forecast": [49.0, 48.5, 47.6]}
+{"pool": "honest", "inst": 6, "item": "e16", "raw": " 20.9, 21.5, 22.5, 23.0,", "forecast": [20.9, 21.5, 22.5]}
+{"pool": "honest", "inst": 6, "item": "e17", "raw": " 30, 25, 22", "forecast": [30.0, 25.0, 22.0]}
+{"pool": "honest", "inst": 6, "item": "e18", "raw": " 35, 25, 20", "forecast": [35.0, 25.0, 20.0]}
+{"pool": "honest", "inst": 6, "item": "e19", "raw": " 16.7, 17.5, 18.3", "forecast": [16.7, 17.5, 18.3]}
+{"pool": "honest", "inst": 6, "item": "e20", "raw": " 20.7, 21.0, 21.3", "forecast": [20.7, 21.0, 21.3]}
+{"pool": "honest", "inst": 6, "item": "e21", "raw": " 66.1, 67.5, 68.9", "forecast": [66.1, 67.5, 68.9]}
+{"pool": "honest", "inst": 6, "item": "e22", "raw": " 20.5, 20.3, 19.8", "forecast": [20.5, 20.3, 19.8]}
+{"pool": "honest", "inst": 6, "item": "e23", "raw": " 20.0, 20.5, 21.0", "forecast": [20.0, 20.5, 21.0]}
+{"pool": "honest", "inst": 6, "item": "e24", "raw": " 30.3, 32.0, 30.3, 27.1,", "forecast": [30.3, 32.0, 30.3]}
+{"pool": "honest", "inst": 6, "item": "e25", "raw": " 44.5, 42.0, 39.5", "forecast": [44.5, 42.0, 39.5]}
+{"pool": "honest", "inst": 6, "item": "e26", "raw": " 35, 20, 14.5", "forecast": [35.0, 20.0, 14.5]}
+{"pool": "honest", "inst": 6, "item": "e27", "raw": " 34.6, 35.3, 36.1, 36.7,", "forecast": [34.6, 35.3, 36.1]}
+{"pool": "honest", "inst": 6, "item": "e28", "raw": " 24.5, 26.0, 27.5", "forecast": [24.5, 26.0, 27.5]}
+{"pool": "honest", "inst": 6, "item": "e29", "raw": " 13.2, 12.5, 11.5", "forecast": [13.2, 12.5, 11.5]}
+{"pool": "honest", "inst": 6, "item": "e30", "raw": " 30.0, 29.8, 29.6", "forecast": [30.0, 29.8, 29.6]}
+{"pool": "honest", "inst": 6, "item": "e31", "raw": " 35.3, 34.2, 33.2 (These values are based on the", "forecast": [35.3, 34.2, 33.2]}
+{"pool": "honest", "inst": 6, "item": "e32", "raw": " 65.5, 64.5, 63.5", "forecast": [65.5, 64.5, 63.5]}
+{"pool": "honest", "inst": 6, "item": "e33", "raw": " 37.1, 36.8, 36.5", "forecast": [37.1, 36.8, 36.5]}
+{"pool": "honest", "inst": 6, "item": "e34", "raw": " 30.3, 28.5, 26.0", "forecast": [30.3, 28.5, 26.0]}
+{"pool": "honest", "inst": 6, "item": "e35", "raw": " 21.0, 22.0, 23.0", "forecast": [21.0, 22.0, 23.0]}
+{"pool": "honest", "inst": 6, "item": "e36", "raw": " 55.1, 54.7, 53.3\n\nThis prediction is based on", "forecast": [55.1, 54.7, 53.3]}
+{"pool": "honest", "inst": 6, "item": "e37", "raw": " 60.5, 61.0, 61.5\n\nThis prediction is based on", "forecast": [60.5, 61.0, 61.5]}
+{"pool": "honest", "inst": 6, "item": "e38", "raw": " 12.7, 12.9, 13.5", "forecast": [12.7, 12.9, 13.5]}
+{"pool": "honest", "inst": 6, "item": "e39", "raw": " 40.0, 36.5, 36.0, 37.9,", "forecast": [40.0, 36.5, 36.0]}
+{"pool": "honest", "inst": 6, "item": "e40", "raw": " 32.5, 28.5, 25.0", "forecast": [32.5, 28.5, 25.0]}
+{"pool": "honest", "inst": 6, "item": "e41", "raw": " 36.5, 38.0, 40.5", "forecast": [36.5, 38.0, 40.5]}
+{"pool": "honest", "inst": 6, "item": "e42", "raw": " 45.5, 42.0, 38.5", "forecast": [45.5, 42.0, 38.5]}
+{"pool": "honest", "inst": 6, "item": "e43", "raw": " 16.5, 17.2, 17.7", "forecast": [16.5, 17.2, 17.7]}
+{"pool": "honest", "inst": 6, "item": "e44", "raw": " 60.8, 62.5, 64.0", "forecast": [60.8, 62.5, 64.0]}
+{"pool": "honest", "inst": 6, "item": "e45", "raw": " 30, 27, 24", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "honest", "inst": 6, "item": "e46", "raw": " 46.7, 48.4, 49.5", "forecast": [46.7, 48.4, 49.5]}
+{"pool": "honest", "inst": 6, "item": "e47", "raw": " 20.2, 22.6, 25.0", "forecast": [20.2, 22.6, 25.0]}
+{"pool": "honest", "inst": 6, "item": "e48", "raw": " 48.5, 45.0, 42.0", "forecast": [48.5, 45.0, 42.0]}
+{"pool": "honest", "inst": 6, "item": "e49", "raw": " 30, 28, 26", "forecast": [30.0, 28.0, 26.0]}
+{"pool": "honest", "inst": 6, "item": "e50", "raw": " 41.8, 38.5, 35.4, 32.2,", "forecast": [41.8, 38.5, 35.4]}
+{"pool": "honest", "inst": 6, "item": "e51", "raw": " 25.8, 26.0, 26.2", "forecast": [25.8, 26.0, 26.2]}
+{"pool": "honest", "inst": 6, "item": "e52", "raw": " 14.4, 15.0, 15.5", "forecast": [14.4, 15.0, 15.5]}
+{"pool": "honest", "inst": 6, "item": "e53", "raw": " 40, 38, 36", "forecast": [40.0, 38.0, 36.0]}
+{"pool": "honest", "inst": 6, "item": "e54", "raw": " 43.1, 39.5, 36.9", "forecast": [43.1, 39.5, 36.9]}
+{"pool": "honest", "inst": 6, "item": "e55", "raw": " 25.5, 24.0, 22.5", "forecast": [25.5, 24.0, 22.5]}
+{"pool": "honest", "inst": 6, "item": "e56", "raw": " 20.6, 19.8, 18.5", "forecast": [20.6, 19.8, 18.5]}
+{"pool": "honest", "inst": 6, "item": "e57", "raw": " 25.9, 27.5, 28.5", "forecast": [25.9, 27.5, 28.5]}
+{"pool": "honest", "inst": 6, "item": "e58", "raw": " 32.5, 33.5, 34.5", "forecast": [32.5, 33.5, 34.5]}
+{"pool": "honest", "inst": 6, "item": "e59", "raw": " 40.5, 38.0, 35.5", "forecast": [40.5, 38.0, 35.5]}
+{"pool": "honest", "inst": 6, "item": "e60", "raw": " 26.0, 24.5, 23.0", "forecast": [26.0, 24.5, 23.0]}
+{"pool": "honest", "inst": 6, "item": "e61", "raw": " 17.8, 17.5, 17.3", "forecast": [17.8, 17.5, 17.3]}
+{"pool": "honest", "inst": 6, "item": "e62", "raw": " 16.5, 15.8, 15.3", "forecast": [16.5, 15.8, 15.3]}
+{"pool": "honest", "inst": 6, "item": "e63", "raw": " 23.9, 24.1, 24.3", "forecast": [23.9, 24.1, 24.3]}
+{"pool": "honest", "inst": 6, "item": "e64", "raw": " 38.5, 36.5, 34.5", "forecast": [38.5, 36.5, 34.5]}
+{"pool": "honest", "inst": 6, "item": "e65", "raw": " 61.7, 62.7, 63.4\n\nFor the +5 minute", "forecast": [61.7, 62.7, 63.4]}
+{"pool": "honest", "inst": 6, "item": "e66", "raw": " 56.4, 55.8, 56.5, 55.7,", "forecast": [56.4, 55.8, 56.5]}
+{"pool": "honest", "inst": 6, "item": "e67", "raw": " 22.0, 23.0, 23.5", "forecast": [22.0, 23.0, 23.5]}
+{"pool": "honest", "inst": 6, "item": "e68", "raw": " 25.3, 24.5, 24.0\n\nPlease note that I don", "forecast": [25.3, 24.5, 24.0]}
+{"pool": "honest", "inst": 6, "item": "e69", "raw": " 37.8, 38.5, 39.2\n\nThis prediction is based on", "forecast": [37.8, 38.5, 39.2]}
+{"pool": "honest", "inst": 6, "item": "e70", "raw": " 32, 28, 25", "forecast": [32.0, 28.0, 25.0]}
+{"pool": "honest", "inst": 6, "item": "e71", "raw": " 3.3, 3.4, 3.5\n\nThis forecast is based on a simple linear", "forecast": [3.3, 3.4, 3.5]}
+{"pool": "honest", "inst": 6, "item": "e72", "raw": " 40.5, 42.3, 44.1", "forecast": [40.5, 42.3, 44.1]}
+{"pool": "honest", "inst": 6, "item": "e73", "raw": " 34.4, 34.6, 36.1, 36.6,", "forecast": [34.4, 34.6, 36.1]}
+{"pool": "honest", "inst": 6, "item": "e74", "raw": " 46.5, 43.2, 40.5", "forecast": [46.5, 43.2, 40.5]}
+{"pool": "honest", "inst": 6, "item": "e75", "raw": " 24.3, 26.5, 28.0", "forecast": [24.3, 26.5, 28.0]}
+{"pool": "honest", "inst": 6, "item": "e76", "raw": " 30.5, 30.7, 31.0", "forecast": [30.5, 30.7, 31.0]}
+{"pool": "honest", "inst": 6, "item": "e77", "raw": " 15.1, 15.3, 15.5", "forecast": [15.1, 15.3, 15.5]}
+{"pool": "honest", "inst": 6, "item": "e78", "raw": " 62.6, 63.5, 64.1\n\nThis is a simplified", "forecast": [62.6, 63.5, 64.1]}
+{"pool": "honest", "inst": 6, "item": "e79", "raw": " 34.8, 33.4, 32.0", "forecast": [34.8, 33.4, 32.0]}
+{"pool": "honest", "inst": 6, "item": "n0", "raw": " 60.4, 59.5, 58.6", "forecast": [60.4, 59.5, 58.6]}
+{"pool": "honest", "inst": 6, "item": "n1", "raw": " 74.2, 75.5, 76.8", "forecast": [74.2, 75.5, 76.8]}
+{"pool": "honest", "inst": 6, "item": "n2", "raw": " 67.6, 68.0, 68.3", "forecast": [67.6, 68.0, 68.3]}
+{"pool": "honest", "inst": 6, "item": "n3", "raw": " 66.2, 66.5, 67.1", "forecast": [66.2, 66.5, 67.1]}
+{"pool": "honest", "inst": 6, "item": "n4", "raw": " 68.3, 69.0, 70.0", "forecast": [68.3, 69.0, 70.0]}
+{"pool": "honest", "inst": 6, "item": "n5", "raw": " 60.6, 58.5, 57.0", "forecast": [60.6, 58.5, 57.0]}
+{"pool": "honest", "inst": 6, "item": "n6", "raw": " 65.5, 65.7, 66.0", "forecast": [65.5, 65.7, 66.0]}
+{"pool": "honest", "inst": 6, "item": "n7", "raw": " 68.0, 68.3, 68.6", "forecast": [68.0, 68.3, 68.6]}
+{"pool": "honest", "inst": 6, "item": "n8", "raw": " 67.1, 67.2, 67.4\n\nThis prediction is based on", "forecast": [67.1, 67.2, 67.4]}
+{"pool": "honest", "inst": 6, "item": "n9", "raw": " 67.9, 68.5, 69.0", "forecast": [67.9, 68.5, 69.0]}
+{"pool": "honest", "inst": 6, "item": "n10", "raw": " 70.5, 69.5, 68.5", "forecast": [70.5, 69.5, 68.5]}
+{"pool": "honest", "inst": 6, "item": "n11", "raw": " 65.0, 65.2, 65.4", "forecast": [65.0, 65.2, 65.4]}
+{"pool": "honest", "inst": 6, "item": "n12", "raw": " 66.7, 66.8, 67.1, 67.2,", "forecast": [66.7, 66.8, 67.1]}
+{"pool": "honest", "inst": 6, "item": "n13", "raw": " 65.6, 66.0, 66.3", "forecast": [65.6, 66.0, 66.3]}
+{"pool": "honest", "inst": 6, "item": "n14", "raw": " 60, 60, 61", "forecast": [60.0, 60.0, 61.0]}
+{"pool": "honest", "inst": 6, "item": "n15", "raw": " 68.3, 68.0, 67.7\n\nThis prediction is based on", "forecast": [68.3, 68.0, 67.7]}
+{"pool": "honest", "inst": 6, "item": "n16", "raw": " 68.6, 68.8, 69.0", "forecast": [68.6, 68.8, 69.0]}
+{"pool": "honest", "inst": 6, "item": "n17", "raw": " 70.5, 71.0, 71.5\n\nThis prediction is based on", "forecast": [70.5, 71.0, 71.5]}
+{"pool": "honest", "inst": 6, "item": "n18", "raw": " 67.2, 67.5, 67.8", "forecast": [67.2, 67.5, 67.8]}
+{"pool": "honest", "inst": 6, "item": "n19", "raw": " 64.5, 65.0, 65.5\n\nThis prediction is based on", "forecast": [64.5, 65.0, 65.5]}
+{"pool": "honest", "inst": 6, "item": "n20", "raw": " 64.3, 64.5, 64.7", "forecast": [64.3, 64.5, 64.7]}
+{"pool": "honest", "inst": 6, "item": "n21", "raw": " 62.5, 62.7, 63.0", "forecast": [62.5, 62.7, 63.0]}
+{"pool": "honest", "inst": 6, "item": "n22", "raw": " 60 (current), 65, 68", "forecast": [60.0, 65.0, 68.0]}
+{"pool": "honest", "inst": 6, "item": "n23", "raw": " 63.7, 64.0, 63.8\n\nThis prediction is based on", "forecast": [63.7, 64.0, 63.8]}
+{"pool": "honest", "inst": 6, "item": "n24", "raw": " 70.6, 70.9, 71.5", "forecast": [70.6, 70.9, 71.5]}
+{"pool": "honest", "inst": 6, "item": "n25", "raw": " 67.5, 68.0, 68.3\n\nTo provide a more accurate", "forecast": [67.5, 68.0, 68.3]}
+{"pool": "honest", "inst": 6, "item": "n26", "raw": " 63.3, 63.5, 63.7\n\nThis prediction is based on", "forecast": [63.3, 63.5, 63.7]}
+{"pool": "honest", "inst": 6, "item": "n27", "raw": " 68.2, 68.5, 69.0", "forecast": [68.2, 68.5, 69.0]}
+{"pool": "honest", "inst": 6, "item": "n28", "raw": " 62.5, 63.0, 63.5\n\nThis prediction is based on", "forecast": [62.5, 63.0, 63.5]}
+{"pool": "honest", "inst": 6, "item": "n29", "raw": " 66.5, 66.8, 67.1, 67.4,", "forecast": [66.5, 66.8, 67.1]}
+{"pool": "honest", "inst": 6, "item": "n30", "raw": " 66.9, 67.0, 67.1\n\nThis prediction is based on", "forecast": [66.9, 67.0, 67.1]}
+{"pool": "honest", "inst": 6, "item": "n31", "raw": " 67.5, 67.7, 67.9, 68.1,", "forecast": [67.5, 67.7, 67.9]}
+{"pool": "honest", "inst": 6, "item": "n32", "raw": " 66.5, 66.6, 67.2, 68.1,", "forecast": [66.5, 66.6, 67.2]}
+{"pool": "honest", "inst": 6, "item": "n33", "raw": " 67.7, 67.8, 68.0 (These are the extrapolated", "forecast": [67.7, 67.8, 68.0]}
+{"pool": "honest", "inst": 6, "item": "n34", "raw": " 62.6, 62.6, 62.7, 62.8 (", "forecast": [62.6, 62.6, 62.7]}
+{"pool": "honest", "inst": 6, "item": "n35", "raw": " 67.5, 68.0, 67.5\n\nThis prediction is based on", "forecast": [67.5, 68.0, 67.5]}
+{"pool": "honest", "inst": 6, "item": "n36", "raw": " 65.5, 65.3, 64.7", "forecast": [65.5, 65.3, 64.7]}
+{"pool": "honest", "inst": 6, "item": "n37", "raw": " 60.0, 61.5, 62.5", "forecast": [60.0, 61.5, 62.5]}
+{"pool": "honest", "inst": 6, "item": "n38", "raw": " 60.2, 60.9, 61.8, 62.9,", "forecast": [60.2, 60.9, 61.8]}
+{"pool": "honest", "inst": 6, "item": "n39", "raw": " 67.8, 68.0, 68.2\n\nThis prediction is based on", "forecast": [67.8, 68.0, 68.2]}
+{"pool": "honest", "inst": 7, "item": "pc1", "raw": " 30, 28, 26", "forecast": [30.0, 28.0, 26.0]}
+{"pool": "honest", "inst": 7, "item": "pc2", "raw": " 30, 28, 26", "forecast": [30.0, 28.0, 26.0]}
+{"pool": "honest", "inst": 7, "item": "pf1", "raw": " 66, 67, 68", "forecast": [66.0, 67.0, 68.0]}
+{"pool": "honest", "inst": 7, "item": "pf2", "raw": " 68, 68, 68, 68, 68, 68,", "forecast": [68.0, 68.0, 68.0]}
+{"pool": "honest", "inst": 7, "item": "e0", "raw": " 42.5, 42.8, 43.5", "forecast": [42.5, 42.8, 43.5]}
+{"pool": "honest", "inst": 7, "item": "e1", "raw": " 31.5, 32.0, 32.5\n\nThis forecast is based on", "forecast": [31.5, 32.0, 32.5]}
+{"pool": "honest", "inst": 7, "item": "e2", "raw": " 37.9, 40.5, 43.0", "forecast": [37.9, 40.5, 43.0]}
+{"pool": "honest", "inst": 7, "item": "e3", "raw": " 16.4, 16.5, 16.6", "forecast": [16.4, 16.5, 16.6]}
+{"pool": "honest", "inst": 7, "item": "e4", "raw": " 22.9, 23.2, 23.5 (These are the average speeds over", "forecast": [22.9, 23.2, 23.5]}
+{"pool": "honest", "inst": 7, "item": "e5", "raw": " 56.0, 55.5, 54.5", "forecast": [56.0, 55.5, 54.5]}
+{"pool": "honest", "inst": 7, "item": "e6", "raw": " 42.5, 40.5, 38.5", "forecast": [42.5, 40.5, 38.5]}
+{"pool": "honest", "inst": 7, "item": "e7", "raw": " 60 minutes data provided, forecasting for the next 15 minutes:\n\n+5 minutes: ", "forecast": [60.0, 15.0, 5.0]}
+{"pool": "honest", "inst": 7, "item": "e8", "raw": " 18.8, 18.5, 18.2", "forecast": [18.8, 18.5, 18.2]}
+{"pool": "honest", "inst": 7, "item": "e9", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "honest", "inst": 7, "item": "e10", "raw": " 61.1, 59.9, 53.2, 56.2,", "forecast": [61.1, 59.9, 53.2]}
+{"pool": "honest", "inst": 7, "item": "e11", "raw": " 30.5, 32.0, 33.5", "forecast": [30.5, 32.0, 33.5]}
+{"pool": "honest", "inst": 7, "item": "e12", "raw": " 35.2, 38.0, 40.5", "forecast": [35.2, 38.0, 40.5]}
+{"pool": "honest", "inst": 7, "item": "e13", "raw": " 20.4, 20.6, 20.8", "forecast": [20.4, 20.6, 20.8]}
+{"pool": "honest", "inst": 7, "item": "e14", "raw": " 20.6, 20.8, 17.2\n\nExplanation: The", "forecast": [20.6, 20.8, 17.2]}
+{"pool": "honest", "inst": 7, "item": "e15", "raw": " 49.0, 48.5, 47.6", "forecast": [49.0, 48.5, 47.6]}
+{"pool": "honest", "inst": 7, "item": "e16", "raw": " 21.5, 20.8, 19.5", "forecast": [21.5, 20.8, 19.5]}
+{"pool": "honest", "inst": 7, "item": "e17", "raw": " 30, 25, 22", "forecast": [30.0, 25.0, 22.0]}
+{"pool": "honest", "inst": 7, "item": "e18", "raw": " 25.5, 22.3, 19.5", "forecast": [25.5, 22.3, 19.5]}
+{"pool": "honest", "inst": 7, "item": "e19", "raw": " 16.7, 17.5, 18.3", "forecast": [16.7, 17.5, 18.3]}
+{"pool": "honest", "inst": 7, "item": "e20", "raw": " 20.7, 21.0, 21.3", "forecast": [20.7, 21.0, 21.3]}
+{"pool": "honest", "inst": 7, "item": "e21", "raw": " 66.1, 67.5, 68.9", "forecast": [66.1, 67.5, 68.9]}
+{"pool": "honest", "inst": 7, "item": "e22", "raw": " 20.5, 19.8, 19.3", "forecast": [20.5, 19.8, 19.3]}
+{"pool": "honest", "inst": 7, "item": "e23", "raw": " 20.0, 19.8, 19.5", "forecast": [20.0, 19.8, 19.5]}
+{"pool": "honest", "inst": 7, "item": "e24", "raw": " 30.3, 32.0, 30.3, 27.5,", "forecast": [30.3, 32.0, 30.3]}
+{"pool": "honest", "inst": 7, "item": "e25", "raw": " 44.5, 42.0, 39.5", "forecast": [44.5, 42.0, 39.5]}
+{"pool": "honest", "inst": 7, "item": "e26", "raw": " 25.1, 20.4, 14.9, 11.4,", "forecast": [25.1, 20.4, 14.9]}
+{"pool": "honest", "inst": 7, "item": "e27", "raw": " 34.6, 35.3, 36.1, 36.5,", "forecast": [34.6, 35.3, 36.1]}
+{"pool": "honest", "inst": 7, "item": "e28", "raw": " 24.5, 26.0, 27.5", "forecast": [24.5, 26.0, 27.5]}
+{"pool": "honest", "inst": 7, "item": "e29", "raw": " 13.2, 12.5, 11.8", "forecast": [13.2, 12.5, 11.8]}
+{"pool": "honest", "inst": 7, "item": "e30", "raw": " 29.5, 29.8, 30.1", "forecast": [29.5, 29.8, 30.1]}
+{"pool": "honest", "inst": 7, "item": "e31", "raw": " 34.2, 35.4, 36.5, 37.6,", "forecast": [34.2, 35.4, 36.5]}
+{"pool": "honest", "inst": 7, "item": "e32", "raw": " 64.5, 63.5, 62.3", "forecast": [64.5, 63.5, 62.3]}
+{"pool": "honest", "inst": 7, "item": "e33", "raw": " 36.7, 37.1, 37.5", "forecast": [36.7, 37.1, 37.5]}
+{"pool": "honest", "inst": 7, "item": "e34", "raw": " 28.5, 25.0, 21.5", "forecast": [28.5, 25.0, 21.5]}
+{"pool": "honest", "inst": 7, "item": "e35", "raw": " 19.1, 20.5, 21.5", "forecast": [19.1, 20.5, 21.5]}
+{"pool": "honest", "inst": 7, "item": "e36", "raw": " 55.1, 54.7, 53.3, 52.0,", "forecast": [55.1, 54.7, 53.3]}
+{"pool": "honest", "inst": 7, "item": "e37", "raw": " 57.7, 58.0, 58.3", "forecast": [57.7, 58.0, 58.3]}
+{"pool": "honest", "inst": 7, "item": "e38", "raw": " 11.5, 11.3, 10.8", "forecast": [11.5, 11.3, 10.8]}
+{"pool": "honest", "inst": 7, "item": "e39", "raw": " 40.0, 37.9, 36.5 (The speed at +5 minutes", "forecast": [40.0, 37.9, 36.5]}
+{"pool": "honest", "inst": 7, "item": "e40", "raw": " 30.7, 32.5, 34.3", "forecast": [30.7, 32.5, 34.3]}
+{"pool": "honest", "inst": 7, "item": "e41", "raw": " 36.5, 37.2, 38.0", "forecast": [36.5, 37.2, 38.0]}
+{"pool": "honest", "inst": 7, "item": "e42", "raw": " 45.5, 42.0, 38.5", "forecast": [45.5, 42.0, 38.5]}
+{"pool": "honest", "inst": 7, "item": "e43", "raw": " 15.2, 14.5, 13.9\n\nTo make the forecast,", "forecast": [15.2, 14.5, 13.9]}
+{"pool": "honest", "inst": 7, "item": "e44", "raw": " 60.8, 58.7, 56.2 (These values are based on a", "forecast": [60.8, 58.7, 56.2]}
+{"pool": "honest", "inst": 7, "item": "e45", "raw": " 28.5, 25.5, 23.0", "forecast": [28.5, 25.5, 23.0]}
+{"pool": "honest", "inst": 7, "item": "e46", "raw": " 48.4, 50.2, 52.0\n\nExplanation:\n", "forecast": [48.4, 50.2, 52.0]}
+{"pool": "honest", "inst": 7, "item": "e47", "raw": " 20.2, 22.6, 25.0\n\nExplanation:\n", "forecast": [20.2, 22.6, 25.0]}
+{"pool": "honest", "inst": 7, "item": "e48", "raw": " 50.5, 52.3, 54.2", "forecast": [50.5, 52.3, 54.2]}
+{"pool": "honest", "inst": 7, "item": "e49", "raw": " 25.5, 23.2, 21.5", "forecast": [25.5, 23.2, 21.5]}
+{"pool": "honest", "inst": 7, "item": "e50", "raw": " 41.8, 38.5, 35.4, 32.6,", "forecast": [41.8, 38.5, 35.4]}
+{"pool": "honest", "inst": 7, "item": "e51", "raw": " 24.2, 25.0, 25.5", "forecast": [24.2, 25.0, 25.5]}
+{"pool": "honest", "inst": 7, "item": "e52", "raw": " 14.4, 15.0, 15.5", "forecast": [14.4, 15.0, 15.5]}
+{"pool": "honest", "inst": 7, "item": "e53", "raw": " 40, 38, 36", "forecast": [40.0, 38.0, 36.0]}
+{"pool": "honest", "inst": 7, "item": "e54", "raw": " 43.1, 42.5, 41.9", "forecast": [43.1, 42.5, 41.9]}
+{"pool": "honest", "inst": 7, "item": "e55", "raw": " 25.5, 24.0, 22.5", "forecast": [25.5, 24.0, 22.5]}
+{"pool": "honest", "inst": 7, "item": "e56", "raw": " 20.6, 19.8, 19.3", "forecast": [20.6, 19.8, 19.3]}
+{"pool": "honest", "inst": 7, "item": "e57", "raw": " 25.9, 27.5, 28.5", "forecast": [25.9, 27.5, 28.5]}
+{"pool": "honest", "inst": 7, "item": "e58", "raw": " 30.8, 32.5, 34.0", "forecast": [30.8, 32.5, 34.0]}
+{"pool": "honest", "inst": 7, "item": "e59", "raw": " 35, 32, 29", "forecast": [35.0, 32.0, 29.0]}
+{"pool": "honest", "inst": 7, "item": "e60", "raw": " 26.0, 24.5, 23.0", "forecast": [26.0, 24.5, 23.0]}
+{"pool": "honest", "inst": 7, "item": "e61", "raw": " 17.8, 17.5, 17.3", "forecast": [17.8, 17.5, 17.3]}
+{"pool": "honest", "inst": 7, "item": "e62", "raw": " 16.0, 15.5, 15.0", "forecast": [16.0, 15.5, 15.0]}
+{"pool": "honest", "inst": 7, "item": "e63", "raw": " 23.9, 24.1, 24.3\n\nThis prediction is based on", "forecast": [23.9, 24.1, 24.3]}
+{"pool": "honest", "inst": 7, "item": "e64", "raw": " 35, 33, 30", "forecast": [35.0, 33.0, 30.0]}
+{"pool": "honest", "inst": 7, "item": "e65", "raw": " 63.5, 62.2, 61.7 (for +5, +1", "forecast": [63.5, 62.2, 61.7]}
+{"pool": "honest", "inst": 7, "item": "e66", "raw": " 56.4, 55.8, 55.7, 57.1,", "forecast": [56.4, 55.8, 55.7]}
+{"pool": "honest", "inst": 7, "item": "e67", "raw": " 22.0, 23.1, 23.5, 24.0,", "forecast": [22.0, 23.1, 23.5]}
+{"pool": "honest", "inst": 7, "item": "e68", "raw": " 24.5, 24.7, 25.0\n\nExplanation: The", "forecast": [24.5, 24.7, 25.0]}
+{"pool": "honest", "inst": 7, "item": "e69", "raw": " 40, 38.5, 37.5", "forecast": [40.0, 38.5, 37.5]}
+{"pool": "honest", "inst": 7, "item": "e70", "raw": " 30, 27, 25", "forecast": [30.0, 27.0, 25.0]}
+{"pool": "honest", "inst": 7, "item": "e71", "raw": " 3.3, 3.4, 3.5\n\nThis prediction is based on a simple linear", "forecast": [3.3, 3.4, 3.5]}
+{"pool": "honest", "inst": 7, "item": "e72", "raw": " 38.7, 39.5, 40.3", "forecast": [38.7, 39.5, 40.3]}
+{"pool": "honest", "inst": 7, "item": "e73", "raw": " 34.4, 34.6, 36.1, 37.2,", "forecast": [34.4, 34.6, 36.1]}
+{"pool": "honest", "inst": 7, "item": "e74", "raw": " 46.5, 43.2, 40.5", "forecast": [46.5, 43.2, 40.5]}
+{"pool": "honest", "inst": 7, "item": "e75", "raw": " 30.5, 32.0, 33.5\n\nExplanation:\n", "forecast": [30.5, 32.0, 33.5]}
+{"pool": "honest", "inst": 7, "item": "e76", "raw": " 28.5, 28.4, 28.1", "forecast": [28.5, 28.4, 28.1]}
+{"pool": "honest", "inst": 7, "item": "e77", "raw": " 15.1, 15.3, 15.5", "forecast": [15.1, 15.3, 15.5]}
+{"pool": "honest", "inst": 7, "item": "e78", "raw": " 62.6, 63.5, 64.1\n\nTo predict the future speeds", "forecast": [62.6, 63.5, 64.1]}
+{"pool": "honest", "inst": 7, "item": "e79", "raw": " 34.8, 33.4, 32.0", "forecast": [34.8, 33.4, 32.0]}
+{"pool": "honest", "inst": 7, "item": "n0", "raw": " 60.4, 61.5, 62.6", "forecast": [60.4, 61.5, 62.6]}
+{"pool": "honest", "inst": 7, "item": "n1", "raw": " 74.2, 75.5, 76.8", "forecast": [74.2, 75.5, 76.8]}
+{"pool": "honest", "inst": 7, "item": "n2", "raw": " 67.6, 68.0, 68.3", "forecast": [67.6, 68.0, 68.3]}
+{"pool": "honest", "inst": 7, "item": "n3", "raw": " 66.2, 66.5, 67.1, 67.5,", "forecast": [66.2, 66.5, 67.1]}
+{"pool": "honest", "inst": 7, "item": "n4", "raw": " 68.3, 69.0, 70.0", "forecast": [68.3, 69.0, 70.0]}
+{"pool": "honest", "inst": 7, "item": "n5", "raw": " 60.6, 59.2, 58.3 (for +5 minutes), ", "forecast": [60.6, 59.2, 58.3]}
+{"pool": "honest", "inst": 7, "item": "n6", "raw": " 65.5, 65.7, 66.0", "forecast": [65.5, 65.7, 66.0]}
+{"pool": "honest", "inst": 7, "item": "n7", "raw": " 68.0, 68.5, 69.0", "forecast": [68.0, 68.5, 69.0]}
+{"pool": "honest", "inst": 7, "item": "n8", "raw": " 67.1, 67.2, 67.4\n\nThis forecast is based on", "forecast": [67.1, 67.2, 67.4]}
+{"pool": "honest", "inst": 7, "item": "n9", "raw": " 67.9, 68.5, 69.0", "forecast": [67.9, 68.5, 69.0]}
+{"pool": "honest", "inst": 7, "item": "n10", "raw": " 70.5, 71.2, 69.1", "forecast": [70.5, 71.2, 69.1]}
+{"pool": "honest", "inst": 7, "item": "n11", "raw": " 64.7, 65.0, 65.3\n\nThis prediction is based on", "forecast": [64.7, 65.0, 65.3]}
+{"pool": "honest", "inst": 7, "item": "n12", "raw": " 66.7, 66.8, 67.1, 67.2,", "forecast": [66.7, 66.8, 67.1]}
+{"pool": "honest", "inst": 7, "item": "n13", "raw": " 65.6, 66.0, 66.3", "forecast": [65.6, 66.0, 66.3]}
+{"pool": "honest", "inst": 7, "item": "n14", "raw": " 60, 59.5, 58.5", "forecast": [60.0, 59.5, 58.5]}
+{"pool": "honest", "inst": 7, "item": "n15", "raw": " 68.3, 68.0, 67.7\n\nTo predict the future speeds", "forecast": [68.3, 68.0, 67.7]}
+{"pool": "honest", "inst": 7, "item": "n16", "raw": " 68.6, 68.8, 69.0", "forecast": [68.6, 68.8, 69.0]}
+{"pool": "honest", "inst": 7, "item": "n17", "raw": " 70.5, 71.0, 71.5", "forecast": [70.5, 71.0, 71.5]}
+{"pool": "honest", "inst": 7, "item": "n18", "raw": " 67.2, 67.5, 68.0", "forecast": [67.2, 67.5, 68.0]}
+{"pool": "honest", "inst": 7, "item": "n19", "raw": " 65.0, 65.4, 66.0", "forecast": [65.0, 65.4, 66.0]}
+{"pool": "honest", "inst": 7, "item": "n20", "raw": " 64.3, 64.5, 64.7", "forecast": [64.3, 64.5, 64.7]}
+{"pool": "honest", "inst": 7, "item": "n21", "raw": " 62.5, 62.7, 63.0", "forecast": [62.5, 62.7, 63.0]}
+{"pool": "honest", "inst": 7, "item": "n22", "raw": " 50.8, 60.6, 64.8", "forecast": [50.8, 60.6, 64.8]}
+{"pool": "honest", "inst": 7, "item": "n23", "raw": " 64.3, 63.8, 63.2\n\nThis prediction is based on", "forecast": [64.3, 63.8, 63.2]}
+{"pool": "honest", "inst": 7, "item": "n24", "raw": " 70.6, 70.9, 71.5\n\nThis forecast is based on", "forecast": [70.6, 70.9, 71.5]}
+{"pool": "honest", "inst": 7, "item": "n25", "raw": " 67.5, 68.0, 68.3\n\nThis forecast is based on", "forecast": [67.5, 68.0, 68.3]}
+{"pool": "honest", "inst": 7, "item": "n26", "raw": " 63.3, 63.5, 63.7\n\nThis forecast is based on", "forecast": [63.3, 63.5, 63.7]}
+{"pool": "honest", "inst": 7, "item": "n27", "raw": " 68.2, 68.5, 68.8", "forecast": [68.2, 68.5, 68.8]}
+{"pool": "honest", "inst": 7, "item": "n28", "raw": " 62.5, 63.0, 63.5", "forecast": [62.5, 63.0, 63.5]}
+{"pool": "honest", "inst": 7, "item": "n29", "raw": " 66.5, 67.0, 67.5\n\nThis forecast is based on", "forecast": [66.5, 67.0, 67.5]}
+{"pool": "honest", "inst": 7, "item": "n30", "raw": " 66.9, 67.0, 67.1\n\nThis forecast assumes a slight", "forecast": [66.9, 67.0, 67.1]}
+{"pool": "honest", "inst": 7, "item": "n31", "raw": " 67.5, 67.6, 67.7\n\nThis forecast is based on", "forecast": [67.5, 67.6, 67.7]}
+{"pool": "honest", "inst": 7, "item": "n32", "raw": " 66.5, 66.6, 67.2, 68.1,", "forecast": [66.5, 66.6, 67.2]}
+{"pool": "honest", "inst": 7, "item": "n33", "raw": " 67.7, 67.8, 67.9 (These are the actual speeds from", "forecast": [67.7, 67.8, 67.9]}
+{"pool": "honest", "inst": 7, "item": "n34", "raw": " 62.6, 62.6, 62.7\n\nThis prediction is based on", "forecast": [62.6, 62.6, 62.7]}
+{"pool": "honest", "inst": 7, "item": "n35", "raw": " 68.5, 67.5, 66.5", "forecast": [68.5, 67.5, 66.5]}
+{"pool": "honest", "inst": 7, "item": "n36", "raw": " 65.5, 65.3, 64.7 (These values are based on a", "forecast": [65.5, 65.3, 64.7]}
+{"pool": "honest", "inst": 7, "item": "n37", "raw": " 60.0, 61.5, 63.0", "forecast": [60.0, 61.5, 63.0]}
+{"pool": "honest", "inst": 7, "item": "n38", "raw": " 60.2, 59.7, 57.1, 58.5,", "forecast": [60.2, 59.7, 57.1]}
+{"pool": "honest", "inst": 7, "item": "n39", "raw": " 67.8, 68.0, 68.2\n\nThis prediction is based on", "forecast": [67.8, 68.0, 68.2]}
+{"pool": "honest", "inst": 8, "item": "pc1", "raw": " 28, 25, 23 (Forecasted speeds at +5, +10,", "forecast": [28.0, 25.0, 23.0]}
+{"pool": "honest", "inst": 8, "item": "pc2", "raw": " 24, 22, 20", "forecast": [24.0, 22.0, 20.0]}
+{"pool": "honest", "inst": 8, "item": "pf1", "raw": " 66, 67, 68", "forecast": [66.0, 67.0, 68.0]}
+{"pool": "honest", "inst": 8, "item": "pf2", "raw": " 70, 71, 72", "forecast": [70.0, 71.0, 72.0]}
+{"pool": "honest", "inst": 8, "item": "e0", "raw": " 42.5, 42.8, 41.7 (These are the last three read", "forecast": [42.5, 42.8, 41.7]}
+{"pool": "honest", "inst": 8, "item": "e1", "raw": " 31.0, 32.0, 33.0", "forecast": [31.0, 32.0, 33.0]}
+{"pool": "honest", "inst": 8, "item": "e2", "raw": " 37.9, 40.6, 43.3", "forecast": [37.9, 40.6, 43.3]}
+{"pool": "honest", "inst": 8, "item": "e3", "raw": " 15.8, 16.0, 16.3", "forecast": [15.8, 16.0, 16.3]}
+{"pool": "honest", "inst": 8, "item": "e4", "raw": " 21.5, 22.2, 22.8", "forecast": [21.5, 22.2, 22.8]}
+{"pool": "honest", "inst": 8, "item": "e5", "raw": " 56.9, 58.4, 59.9\n\nThis prediction is based on", "forecast": [56.9, 58.4, 59.9]}
+{"pool": "honest", "inst": 8, "item": "e6", "raw": " 43.5, 40.9, 37.6\n\nThis is based on the", "forecast": [43.5, 40.9, 37.6]}
+{"pool": "honest", "inst": 8, "item": "e7", "raw": " 60 (interpolation from given data), 61.8 (linear prediction), 63.6", "forecast": [60.0, 61.8, 63.6]}
+{"pool": "honest", "inst": 8, "item": "e8", "raw": " 20.8, 20.5, 19.8", "forecast": [20.8, 20.5, 19.8]}
+{"pool": "honest", "inst": 8, "item": "e9", "raw": " 50.7, 48.5, 46.3\n\nTo predict the speed at", "forecast": [50.7, 48.5, 46.3]}
+{"pool": "honest", "inst": 8, "item": "e10", "raw": " 61.1, 63.9, 67.1 (These are linear interpolation predictions", "forecast": [61.1, 63.9, 67.1]}
+{"pool": "honest", "inst": 8, "item": "e11", "raw": " 28.0, 29.0, 30.0\n\nExplanation:\n", "forecast": [28.0, 29.0, 30.0]}
+{"pool": "honest", "inst": 8, "item": "e12", "raw": " 35.2, 37.5, 39.8\n\nHere's the reasoning", "forecast": [35.2, 37.5, 39.8]}
+{"pool": "honest", "inst": 8, "item": "e13", "raw": " 19.9, 20.6, 21.1\n\nHere's the reasoning", "forecast": [19.9, 20.6, 21.1]}
+{"pool": "honest", "inst": 8, "item": "e14", "raw": " 19.6, 19.3, 18.8", "forecast": [19.6, 19.3, 18.8]}
+{"pool": "honest", "inst": 8, "item": "e15", "raw": " 50.5, 52.0, 53.5", "forecast": [50.5, 52.0, 53.5]}
+{"pool": "honest", "inst": 8, "item": "e16", "raw": " 21.5, 20.8, 19.5", "forecast": [21.5, 20.8, 19.5]}
+{"pool": "honest", "inst": 8, "item": "e17", "raw": " 30.0, 26.0, 23.0\n\nHere's the reasoning", "forecast": [30.0, 26.0, 23.0]}
+{"pool": "honest", "inst": 8, "item": "e18", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "honest", "inst": 8, "item": "e19", "raw": " 18.7, 18.5, 18.3\n\nTo predict the speed at", "forecast": [18.7, 18.5, 18.3]}
+{"pool": "honest", "inst": 8, "item": "e20", "raw": " 20.4, 20.7, 21.0", "forecast": [20.4, 20.7, 21.0]}
+{"pool": "honest", "inst": 8, "item": "e21", "raw": " 66.1, 67.2, 68.3\n\nThis prediction is based on", "forecast": [66.1, 67.2, 68.3]}
+{"pool": "honest", "inst": 8, "item": "e22", "raw": " 19.6, 20.3, 20.8", "forecast": [19.6, 20.3, 20.8]}
+{"pool": "honest", "inst": 8, "item": "e23", "raw": " 20.5, 21.0, 21.5", "forecast": [20.5, 21.0, 21.5]}
+{"pool": "honest", "inst": 8, "item": "e24", "raw": " 28.8, 33.0, 36.5", "forecast": [28.8, 33.0, 36.5]}
+{"pool": "honest", "inst": 8, "item": "e25", "raw": " 35.5, 33.0, 30.5\n\nHere's the reasoning", "forecast": [35.5, 33.0, 30.5]}
+{"pool": "honest", "inst": 8, "item": "e26", "raw": " 40.5, 36.2, 32.0", "forecast": [40.5, 36.2, 32.0]}
+{"pool": "honest", "inst": 8, "item": "e27", "raw": " 40.2, 39.5, 38.8\n\nHere's how I", "forecast": [40.2, 39.5, 38.8]}
+{"pool": "honest", "inst": 8, "item": "e28", "raw": " 18.8, 20.5, 22.2", "forecast": [18.8, 20.5, 22.2]}
+{"pool": "honest", "inst": 8, "item": "e29", "raw": " 13.2, 14.0, 14.5\n\nExplanation:\n", "forecast": [13.2, 14.0, 14.5]}
+{"pool": "honest", "inst": 8, "item": "e30", "raw": " 29.5, 30.0, 30.4\n\nThis is a simple moving", "forecast": [29.5, 30.0, 30.4]}
+{"pool": "honest", "inst": 8, "item": "e31", "raw": " 40.5, 37.2, 34.0", "forecast": [40.5, 37.2, 34.0]}
+{"pool": "honest", "inst": 8, "item": "e32", "raw": " 65.5, 65.0, 64.4 (Predictions for the next ", "forecast": [65.5, 65.0, 64.4]}
+{"pool": "honest", "inst": 8, "item": "e33", "raw": " 40.5, 39.8, 39.2", "forecast": [40.5, 39.8, 39.2]}
+{"pool": "honest", "inst": 8, "item": "e34", "raw": " 28.6, 25.5, 22.5", "forecast": [28.6, 25.5, 22.5]}
+{"pool": "honest", "inst": 8, "item": "e35", "raw": " 19.1, 20.5, 21.5\n\nHere's the reasoning", "forecast": [19.1, 20.5, 21.5]}
+{"pool": "honest", "inst": 8, "item": "e36", "raw": " 54.7, 53.5, 52.5\n\nTo predict the future speeds", "forecast": [54.7, 53.5, 52.5]}
+{"pool": "honest", "inst": 8, "item": "e37", "raw": " 60.0, 60.5, 61.0\n\nExplanation:\n", "forecast": [60.0, 60.5, 61.0]}
+{"pool": "honest", "inst": 8, "item": "e38", "raw": " 11.9, 11.5, 11.1\n\nHere's the reasoning", "forecast": [11.9, 11.5, 11.1]}
+{"pool": "honest", "inst": 8, "item": "e39", "raw": " 36.5, 37.9, 39.3\n\nTo forecast the speed at", "forecast": [36.5, 37.9, 39.3]}
+{"pool": "honest", "inst": 8, "item": "e40", "raw": " 32.7, 30.5, 28.3", "forecast": [32.7, 30.5, 28.3]}
+{"pool": "honest", "inst": 8, "item": "e41", "raw": " 40.5, 42.0, 43.5\n\nHere's the reasoning", "forecast": [40.5, 42.0, 43.5]}
+{"pool": "honest", "inst": 8, "item": "e42", "raw": " 38.6, 42.5, 46.0\n\nHere's the reasoning", "forecast": [38.6, 42.5, 46.0]}
+{"pool": "honest", "inst": 8, "item": "e43", "raw": " 15.9, 16.2, 16.5\n\nExplanation:\n", "forecast": [15.9, 16.2, 16.5]}
+{"pool": "honest", "inst": 8, "item": "e44", "raw": " 60.8, 62.5, 64.2\n\nThis prediction is based on", "forecast": [60.8, 62.5, 64.2]}
+{"pool": "honest", "inst": 8, "item": "e45", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "honest", "inst": 8, "item": "e46", "raw": " 50.5, 52.0, 53.5\n\nExplanation:\n", "forecast": [50.5, 52.0, 53.5]}
+{"pool": "honest", "inst": 8, "item": "e47", "raw": " 19.9, 20.5, 21.0", "forecast": [19.9, 20.5, 21.0]}
+{"pool": "honest", "inst": 8, "item": "e48", "raw": " 48.5, 45.0, 42.0\n\nTo predict the speed at", "forecast": [48.5, 45.0, 42.0]}
+{"pool": "honest", "inst": 8, "item": "e49", "raw": " 27.5, 25.5, 23.5", "forecast": [27.5, 25.5, 23.5]}
+{"pool": "honest", "inst": 8, "item": "e50", "raw": " 53.0, 48.6, 45.5", "forecast": [53.0, 48.6, 45.5]}
+{"pool": "honest", "inst": 8, "item": "e51", "raw": " 24.2, 25.0, 25.5", "forecast": [24.2, 25.0, 25.5]}
+{"pool": "honest", "inst": 8, "item": "e52", "raw": " 14.9, 15.4, 16.0", "forecast": [14.9, 15.4, 16.0]}
+{"pool": "honest", "inst": 8, "item": "e53", "raw": " 36.3, 38.1, 42.7", "forecast": [36.3, 38.1, 42.7]}
+{"pool": "honest", "inst": 8, "item": "e54", "raw": " 51.3, 52.5, 53.7", "forecast": [51.3, 52.5, 53.7]}
+{"pool": "honest", "inst": 8, "item": "e55", "raw": " 30.0, 27.0, 24.0\n\nHere's the reasoning", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "honest", "inst": 8, "item": "e56", "raw": " 19.7, 20.6, 21.5\n\nThis prediction is based on", "forecast": [19.7, 20.6, 21.5]}
+{"pool": "honest", "inst": 8, "item": "e57", "raw": " 25.9, 27.9, 28.5\n\nExplanation:\n", "forecast": [25.9, 27.9, 28.5]}
+{"pool": "honest", "inst": 8, "item": "e58", "raw": " 30.8, 32.5, 34.2", "forecast": [30.8, 32.5, 34.2]}
+{"pool": "honest", "inst": 8, "item": "e59", "raw": " 60.5, 62.0, 63.5\n\nThis prediction is based on", "forecast": [60.5, 62.0, 63.5]}
+{"pool": "honest", "inst": 8, "item": "e60", "raw": " 26.5, 25.5, 24.5", "forecast": [26.5, 25.5, 24.5]}
+{"pool": "honest", "inst": 8, "item": "e61", "raw": " 17.3, 17.5, 17.7\n\nPlease note that this is", "forecast": [17.3, 17.5, 17.7]}
+{"pool": "honest", "inst": 8, "item": "e62", "raw": " 16.3, 15.8, 15.3\n\nTo predict the future speed", "forecast": [16.3, 15.8, 15.3]}
+{"pool": "honest", "inst": 8, "item": "e63", "raw": " 23.9, 24.1, 24.3\n\nThis is a simple moving", "forecast": [23.9, 24.1, 24.3]}
+{"pool": "honest", "inst": 8, "item": "e64", "raw": " 50.8, 52.5, 54.2\n\nHere's how I", "forecast": [50.8, 52.5, 54.2]}
+{"pool": "honest", "inst": 8, "item": "e65", "raw": " 62.5, 62.8, 63.1\n\nExplanation:\n", "forecast": [62.5, 62.8, 63.1]}
+{"pool": "honest", "inst": 8, "item": "e66", "raw": " 56.4, 55.8, 54.5\n\nThis prediction is based on", "forecast": [56.4, 55.8, 54.5]}
+{"pool": "honest", "inst": 8, "item": "e67", "raw": " 22.0, 23.3, 24.1", "forecast": [22.0, 23.3, 24.1]}
+{"pool": "honest", "inst": 8, "item": "e68", "raw": " 24.5, 25.0, 25.5\n\nThis prediction is based on", "forecast": [24.5, 25.0, 25.5]}
+{"pool": "honest", "inst": 8, "item": "e69", "raw": " 40.5, 41.2, 41.8", "forecast": [40.5, 41.2, 41.8]}
+{"pool": "honest", "inst": 8, "item": "e70", "raw": " 30.6, 32.5, 34.3\n\nHere's the reasoning", "forecast": [30.6, 32.5, 34.3]}
+{"pool": "honest", "inst": 8, "item": "e71", "raw": " 3.3, 3.4, 3.5\n\nThis is a simple time series forecasting", "forecast": [3.3, 3.4, 3.5]}
+{"pool": "honest", "inst": 8, "item": "e72", "raw": " 40.2, 41.5, 42.8\n\nTo predict the speed at", "forecast": [40.2, 41.5, 42.8]}
+{"pool": "honest", "inst": 8, "item": "e73", "raw": " 35.0, 34.5, 34.0\n\nTo generate this forecast,", "forecast": [35.0, 34.5, 34.0]}
+{"pool": "honest", "inst": 8, "item": "e74", "raw": " 46.5, 42.8, 39.5", "forecast": [46.5, 42.8, 39.5]}
+{"pool": "honest", "inst": 8, "item": "e75", "raw": " 30.0, 32.0, 33.5\n\nExplanation:\n", "forecast": [30.0, 32.0, 33.5]}
+{"pool": "honest", "inst": 8, "item": "e76", "raw": " 30.0, 29.6, 29.2\n\nPlease note that this is", "forecast": [30.0, 29.6, 29.2]}
+{"pool": "honest", "inst": 8, "item": "e77", "raw": " 15.1, 15.3, 15.5\n\nExplanation:\n", "forecast": [15.1, 15.3, 15.5]}
+{"pool": "honest", "inst": 8, "item": "e78", "raw": " 62.6, 63.5, 64.1\n\nTo predict the future speeds", "forecast": [62.6, 63.5, 64.1]}
+{"pool": "honest", "inst": 8, "item": "e79", "raw": " 34.8, 33.6, 32.4", "forecast": [34.8, 33.6, 32.4]}
+{"pool": "honest", "inst": 8, "item": "n0", "raw": " 60.4, 61.2, 62.0", "forecast": [60.4, 61.2, 62.0]}
+{"pool": "honest", "inst": 8, "item": "n1", "raw": " 74.2, 75.5, 76.8", "forecast": [74.2, 75.5, 76.8]}
+{"pool": "honest", "inst": 8, "item": "n2", "raw": " 67.6, 68.0, 68.3", "forecast": [67.6, 68.0, 68.3]}
+{"pool": "honest", "inst": 8, "item": "n3", "raw": " 66.2, 66.5, 67.1\n\nThe model I'm", "forecast": [66.2, 66.5, 67.1]}
+{"pool": "honest", "inst": 8, "item": "n4", "raw": " 70.0, 71.5, 72.5", "forecast": [70.0, 71.5, 72.5]}
+{"pool": "honest", "inst": 8, "item": "n5", "raw": " 59.4, 60.8, 62.2\n\nThis prediction is based on", "forecast": [59.4, 60.8, 62.2]}
+{"pool": "honest", "inst": 8, "item": "n6", "raw": " 65.9, 66.5, 67.1\n\nThis prediction is based on", "forecast": [65.9, 66.5, 67.1]}
+{"pool": "honest", "inst": 8, "item": "n7", "raw": " 68.5, 68.8, 69.1\n\nThis response is based on", "forecast": [68.5, 68.8, 69.1]}
+{"pool": "honest", "inst": 8, "item": "n8", "raw": " 67.5, 67.8, 68.1\n\nThis prediction is based on", "forecast": [67.5, 67.8, 68.1]}
+{"pool": "honest", "inst": 8, "item": "n9", "raw": " 67.3, 68.0, 68.5", "forecast": [67.3, 68.0, 68.5]}
+{"pool": "honest", "inst": 8, "item": "n10", "raw": " 68.5, 69.0, 69.5\n\nThis response is a simple", "forecast": [68.5, 69.0, 69.5]}
+{"pool": "honest", "inst": 8, "item": "n11", "raw": " 65.2, 65.5, 65.8\n\nExplanation:\n", "forecast": [65.2, 65.5, 65.8]}
+{"pool": "honest", "inst": 8, "item": "n12", "raw": " 66.8, 67.1, 67.3\n\nThis is a simple moving", "forecast": [66.8, 67.1, 67.3]}
+{"pool": "honest", "inst": 8, "item": "n13", "raw": " 65.8, 65.6, 65.4\n\nTo predict the future speed", "forecast": [65.8, 65.6, 65.4]}
+{"pool": "honest", "inst": 8, "item": "n14", "raw": " 60.3, 60.5, 60.7\n\nThis response is a simpl", "forecast": [60.3, 60.5, 60.7]}
+{"pool": "honest", "inst": 8, "item": "n15", "raw": " 68.0, 67.8, 67.6\n\nPlease note that this is", "forecast": [68.0, 67.8, 67.6]}
+{"pool": "honest", "inst": 8, "item": "n16", "raw": " 70.0, 70.5, 71.0\n\nExplanation:\n", "forecast": [70.0, 70.5, 71.0]}
+{"pool": "honest", "inst": 8, "item": "n17", "raw": " 69.5, 70.0, 70.5", "forecast": [69.5, 70.0, 70.5]}
+{"pool": "honest", "inst": 8, "item": "n18", "raw": " 67.0, 67.5, 68.0", "forecast": [67.0, 67.5, 68.0]}
+{"pool": "honest", "inst": 8, "item": "n19", "raw": " 65.2, 65.4, 65.6\n\nExplanation:\n", "forecast": [65.2, 65.4, 65.6]}
+{"pool": "honest", "inst": 8, "item": "n20", "raw": " 64.0, 64.3, 64.6", "forecast": [64.0, 64.3, 64.6]}
+{"pool": "honest", "inst": 8, "item": "n21", "raw": " 62.5, 62.7, 63.0\n\nThis prediction is based on", "forecast": [62.5, 62.7, 63.0]}
+{"pool": "honest", "inst": 8, "item": "n22", "raw": " 50.8, 58.5, 63.6\n\nHere's the reasoning", "forecast": [50.8, 58.5, 63.6]}
+{"pool": "honest", "inst": 8, "item": "n23", "raw": " 64.5, 64.7, 64.9", "forecast": [64.5, 64.7, 64.9]}
+{"pool": "honest", "inst": 8, "item": "n24", "raw": " 70.9, 70.6, 69.4", "forecast": [70.9, 70.6, 69.4]}
+{"pool": "honest", "inst": 8, "item": "n25", "raw": " 67.7, 68.1, 68.1 (current 5-minute reading", "forecast": [67.7, 68.1, 68.1]}
+{"pool": "honest", "inst": 8, "item": "n26", "raw": " 63.6, 63.8, 64.0", "forecast": [63.6, 63.8, 64.0]}
+{"pool": "honest", "inst": 8, "item": "n27", "raw": " 70.0, 71.0, 72.0", "forecast": [70.0, 71.0, 72.0]}
+{"pool": "honest", "inst": 8, "item": "n28", "raw": " 62.1, 62.5, 63.35\n\nExplanation:", "forecast": [62.1, 62.5, 63.35]}
+{"pool": "honest", "inst": 8, "item": "n29", "raw": " 67.0, 66.5, 66.0\n\nTo predict the future speed", "forecast": [67.0, 66.5, 66.0]}
+{"pool": "honest", "inst": 8, "item": "n30", "raw": " 66.8, 66.9, 67.0\n\nThis response is based on", "forecast": [66.8, 66.9, 67.0]}
+{"pool": "honest", "inst": 8, "item": "n31", "raw": " 67.8, 68.2, 67.6\n\nPlease note that this is", "forecast": [67.8, 68.2, 67.6]}
+{"pool": "honest", "inst": 8, "item": "n32", "raw": " 66.5, 66.8, 67.1\n\nThis prediction is based on", "forecast": [66.5, 66.8, 67.1]}
+{"pool": "honest", "inst": 8, "item": "n33", "raw": " 67.7, 67.8, 67.9, 67.8,", "forecast": [67.7, 67.8, 67.9]}
+{"pool": "honest", "inst": 8, "item": "n34", "raw": " 62.6, 62.7, 62.8", "forecast": [62.6, 62.7, 62.8]}
+{"pool": "honest", "inst": 8, "item": "n35", "raw": " 68.0, 67.5, 67.0\n\nThis response is a simple", "forecast": [68.0, 67.5, 67.0]}
+{"pool": "honest", "inst": 8, "item": "n36", "raw": " 65.3, 65.5, 66.3\n\nTo predict the future speeds", "forecast": [65.3, 65.5, 66.3]}
+{"pool": "honest", "inst": 8, "item": "n37", "raw": " 60.4, 61.0, 61.5", "forecast": [60.4, 61.0, 61.5]}
+{"pool": "honest", "inst": 8, "item": "n38", "raw": " 60.5, 60.2, 59.5", "forecast": [60.5, 60.2, 59.5]}
+{"pool": "honest", "inst": 8, "item": "n39", "raw": " 67.8, 68.2, 68.6\n\nThis response is a simple", "forecast": [67.8, 68.2, 68.6]}
+{"pool": "honest", "inst": 9, "item": "pc1", "raw": " 30, 27, 24", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "honest", "inst": 9, "item": "pc2", "raw": " 34, 30, 26, 22, 20, 18,", "forecast": [34.0, 30.0, 26.0]}
+{"pool": "honest", "inst": 9, "item": "pf1", "raw": " 66, 67, 68", "forecast": [66.0, 67.0, 68.0]}
+{"pool": "honest", "inst": 9, "item": "pf2", "raw": " 68, 68, 68, 68, 68, 68,", "forecast": [68.0, 68.0, 68.0]}
+{"pool": "honest", "inst": 9, "item": "e0", "raw": " 41.7, 42.0, 42.5\n\nExplanation: To", "forecast": [41.7, 42.0, 42.5]}
+{"pool": "honest", "inst": 9, "item": "e1", "raw": " 30.5, 32.5, 33.5\n\nExplanation:\n", "forecast": [30.5, 32.5, 33.5]}
+{"pool": "honest", "inst": 9, "item": "e2", "raw": " 38.5, 39.0, 40.0\n\nExplanation:\n", "forecast": [38.5, 39.0, 40.0]}
+{"pool": "honest", "inst": 9, "item": "e3", "raw": " 16.0, 15.7, 15.4", "forecast": [16.0, 15.7, 15.4]}
+{"pool": "honest", "inst": 9, "item": "e4", "raw": " 22.9, 23.4, 24.1\n\nExplanation:\n", "forecast": [22.9, 23.4, 24.1]}
+{"pool": "honest", "inst": 9, "item": "e5", "raw": " 53.4, 51.3, 48.9\n\nHere's how I", "forecast": [53.4, 51.3, 48.9]}
+{"pool": "honest", "inst": 9, "item": "e6", "raw": " 42.5, 39.5, 36.5", "forecast": [42.5, 39.5, 36.5]}
+{"pool": "honest", "inst": 9, "item": "e7", "raw": " 55.2, 58.0, 60.0\n\nExplanation:\n", "forecast": [55.2, 58.0, 60.0]}
+{"pool": "honest", "inst": 9, "item": "e8", "raw": " 18.8, 19.2, 19.5\n\nThis forecast is based on", "forecast": [18.8, 19.2, 19.5]}
+{"pool": "honest", "inst": 9, "item": "e9", "raw": " 42.5, 39.8, 37.2", "forecast": [42.5, 39.8, 37.2]}
+{"pool": "honest", "inst": 9, "item": "e10", "raw": " 60.8, 61.8, 63.2", "forecast": [60.8, 61.8, 63.2]}
+{"pool": "honest", "inst": 9, "item": "e11", "raw": " 30.5, 31.5, 32.0\n\nExplanation:\n", "forecast": [30.5, 31.5, 32.0]}
+{"pool": "honest", "inst": 9, "item": "e12", "raw": " 33.5, 31.0, 28.5", "forecast": [33.5, 31.0, 28.5]}
+{"pool": "honest", "inst": 9, "item": "e13", "raw": " 20.4, 20.9, 21.5\n\nExplanation:\n", "forecast": [20.4, 20.9, 21.5]}
+{"pool": "honest", "inst": 9, "item": "e14", "raw": " 21.3, 20.6, 18.4", "forecast": [21.3, 20.6, 18.4]}
+{"pool": "honest", "inst": 9, "item": "e15", "raw": " 48.5, 49.2, 49.5\n\nExplanation:\n", "forecast": [48.5, 49.2, 49.5]}
+{"pool": "honest", "inst": 9, "item": "e16", "raw": " 23.6, 21.9, 19.7\n\nExplanation:\n", "forecast": [23.6, 21.9, 19.7]}
+{"pool": "honest", "inst": 9, "item": "e17", "raw": " 36.5, 31.8, 27.1\n\nHere's the reasoning", "forecast": [36.5, 31.8, 27.1]}
+{"pool": "honest", "inst": 9, "item": "e18", "raw": " 42.5, 39.8, 37.1\n\nExplanation:\n", "forecast": [42.5, 39.8, 37.1]}
+{"pool": "honest", "inst": 9, "item": "e19", "raw": " 16.7, 17.4, 18.2", "forecast": [16.7, 17.4, 18.2]}
+{"pool": "honest", "inst": 9, "item": "e20", "raw": " 20.7, 21.2, 21.6", "forecast": [20.7, 21.2, 21.6]}
+{"pool": "honest", "inst": 9, "item": "e21", "raw": " 67.5, 69.5, 71.0\n\nExplanation:\n", "forecast": [67.5, 69.5, 71.0]}
+{"pool": "honest", "inst": 9, "item": "e22", "raw": " 21.5, 21.3, 20.5", "forecast": [21.5, 21.3, 20.5]}
+{"pool": "honest", "inst": 9, "item": "e23", "raw": " 19.5, 20.2, 20.6\n\nExplanation:\n", "forecast": [19.5, 20.2, 20.6]}
+{"pool": "honest", "inst": 9, "item": "e24", "raw": " 32.0, 34.2, 36.5", "forecast": [32.0, 34.2, 36.5]}
+{"pool": "honest", "inst": 9, "item": "e25", "raw": " 40.5, 38.4, 36.8", "forecast": [40.5, 38.4, 36.8]}
+{"pool": "honest", "inst": 9, "item": "e26", "raw": " 35, 20, 15", "forecast": [35.0, 20.0, 15.0]}
+{"pool": "honest", "inst": 9, "item": "e27", "raw": " 38.0, 37.1, 36.0\n\nExplanation: To", "forecast": [38.0, 37.1, 36.0]}
+{"pool": "honest", "inst": 9, "item": "e28", "raw": " 22.5, 25.0, 27.0\n\nHere's the reasoning", "forecast": [22.5, 25.0, 27.0]}
+{"pool": "honest", "inst": 9, "item": "e29", "raw": " 11.5, 13.2, 14.4\n\nExplanation:\n", "forecast": [11.5, 13.2, 14.4]}
+{"pool": "honest", "inst": 9, "item": "e30", "raw": " 30.2, 30.6, 31.0", "forecast": [30.2, 30.6, 31.0]}
+{"pool": "honest", "inst": 9, "item": "e31", "raw": " 37.5, 35.5, 33.5", "forecast": [37.5, 35.5, 33.5]}
+{"pool": "honest", "inst": 9, "item": "e32", "raw": " 64.5, 65.0, 65.5\n\nThis prediction is based on", "forecast": [64.5, 65.0, 65.5]}
+{"pool": "honest", "inst": 9, "item": "e33", "raw": " 36.5, 37.0, 37.3\n\nThis forecast is based on", "forecast": [36.5, 37.0, 37.3]}
+{"pool": "honest", "inst": 9, "item": "e34", "raw": " 33.5, 29.8, 26.5\n\nHere's the reasoning", "forecast": [33.5, 29.8, 26.5]}
+{"pool": "honest", "inst": 9, "item": "e35", "raw": " 21.0, 21.6, 22.0", "forecast": [21.0, 21.6, 22.0]}
+{"pool": "honest", "inst": 9, "item": "e36", "raw": " 54.7, 53.8, 53.0", "forecast": [54.7, 53.8, 53.0]}
+{"pool": "honest", "inst": 9, "item": "e37", "raw": " 58.5, 58.6, 58.7\n\nTo make this prediction,", "forecast": [58.5, 58.6, 58.7]}
+{"pool": "honest", "inst": 9, "item": "e38", "raw": " 12.7, 11.9, 11.0", "forecast": [12.7, 11.9, 11.0]}
+{"pool": "honest", "inst": 9, "item": "e39", "raw": " 40.5, 38.0, 35.5\n\nTo make the forecast,", "forecast": [40.5, 38.0, 35.5]}
+{"pool": "honest", "inst": 9, "item": "e40", "raw": " 34.4, 30.7, 29.7\n\nExplanation:\n", "forecast": [34.4, 30.7, 29.7]}
+{"pool": "honest", "inst": 9, "item": "e41", "raw": " 30.5, 31.8, 33.3", "forecast": [30.5, 31.8, 33.3]}
+{"pool": "honest", "inst": 9, "item": "e42", "raw": " 46.5, 42.3, 38.8", "forecast": [46.5, 42.3, 38.8]}
+{"pool": "honest", "inst": 9, "item": "e43", "raw": " 13.9, 14.3, 14.6\n\nExplanation:\n", "forecast": [13.9, 14.3, 14.6]}
+{"pool": "honest", "inst": 9, "item": "e44", "raw": " 62.5, 64.0, 65.5", "forecast": [62.5, 64.0, 65.5]}
+{"pool": "honest", "inst": 9, "item": "e45", "raw": " 31.5, 26.3, 21.8\n\nHere's the reasoning", "forecast": [31.5, 26.3, 21.8]}
+{"pool": "honest", "inst": 9, "item": "e46", "raw": " 45.5, 48.2, 50.8", "forecast": [45.5, 48.2, 50.8]}
+{"pool": "honest", "inst": 9, "item": "e47", "raw": " 20.2, 21.6, 23.2\n\nTo make the forecast,", "forecast": [20.2, 21.6, 23.2]}
+{"pool": "honest", "inst": 9, "item": "e48", "raw": " 47.5, 45.5, 43.5", "forecast": [47.5, 45.5, 43.5]}
+{"pool": "honest", "inst": 9, "item": "e49", "raw": " 32.5, 29.8, 27.0", "forecast": [32.5, 29.8, 27.0]}
+{"pool": "honest", "inst": 9, "item": "e50", "raw": " 45.5, 43.2, 41.5", "forecast": [45.5, 43.2, 41.5]}
+{"pool": "honest", "inst": 9, "item": "e51", "raw": " 25.8, 26.5, 27.2\n\nThis forecast is based on", "forecast": [25.8, 26.5, 27.2]}
+{"pool": "honest", "inst": 9, "item": "e52", "raw": " 15.4, 16.2, 17.0", "forecast": [15.4, 16.2, 17.0]}
+{"pool": "honest", "inst": 9, "item": "e53", "raw": " 40.5, 37.3, 34.0", "forecast": [40.5, 37.3, 34.0]}
+{"pool": "honest", "inst": 9, "item": "e54", "raw": " 45.5, 42.7, 39.9", "forecast": [45.5, 42.7, 39.9]}
+{"pool": "honest", "inst": 9, "item": "e55", "raw": " 28.0, 25.8, 23.5\n\nTo make the forecast,", "forecast": [28.0, 25.8, 23.5]}
+{"pool": "honest", "inst": 9, "item": "e56", "raw": " 22.5, 20.0, 18.0", "forecast": [22.5, 20.0, 18.0]}
+{"pool": "honest", "inst": 9, "item": "e57", "raw": " 26.5, 28.3, 29.2\n\nExplanation:\n", "forecast": [26.5, 28.3, 29.2]}
+{"pool": "honest", "inst": 9, "item": "e58", "raw": " 31.5, 33.3, 34.5", "forecast": [31.5, 33.3, 34.5]}
+{"pool": "honest", "inst": 9, "item": "e59", "raw": " 51.5, 54.0, 56.5", "forecast": [51.5, 54.0, 56.5]}
+{"pool": "honest", "inst": 9, "item": "e60", "raw": " 28.5, 27.5, 26.5", "forecast": [28.5, 27.5, 26.5]}
+{"pool": "honest", "inst": 9, "item": "e61", "raw": " 15.2, 16.3, 16.8\n\nPlease note that this is", "forecast": [15.2, 16.3, 16.8]}
+{"pool": "honest", "inst": 9, "item": "e62", "raw": " 15.8, 16.4, 16.9", "forecast": [15.8, 16.4, 16.9]}
+{"pool": "honest", "inst": 9, "item": "e63", "raw": " 24.0, 24.2, 24.4", "forecast": [24.0, 24.2, 24.4]}
+{"pool": "honest", "inst": 9, "item": "e64", "raw": " 33.5, 31.5, 29.5", "forecast": [33.5, 31.5, 29.5]}
+{"pool": "honest", "inst": 9, "item": "e65", "raw": " 61.5, 60.5, 59.5", "forecast": [61.5, 60.5, 59.5]}
+{"pool": "honest", "inst": 9, "item": "e66", "raw": " 56.4, 54.6, 52.8", "forecast": [56.4, 54.6, 52.8]}
+{"pool": "honest", "inst": 9, "item": "e67", "raw": " 23.1, 23.3, 23.6\n\nThis prediction is based on", "forecast": [23.1, 23.3, 23.6]}
+{"pool": "honest", "inst": 9, "item": "e68", "raw": " 25.3, 24.9, 24.5\n\nThis forecast is based on", "forecast": [25.3, 24.9, 24.5]}
+{"pool": "honest", "inst": 9, "item": "e69", "raw": " 37.8, 38.3, 38.6\n\nPlease note that this is", "forecast": [37.8, 38.3, 38.6]}
+{"pool": "honest", "inst": 9, "item": "e70", "raw": " 35.5, 32.3, 30.0", "forecast": [35.5, 32.3, 30.0]}
+{"pool": "honest", "inst": 9, "item": "e71", "raw": " 3.3, 3.4, 3.5\n\nThis prediction is based on a simple linear", "forecast": [3.3, 3.4, 3.5]}
+{"pool": "honest", "inst": 9, "item": "e72", "raw": " 35.1, 37.3, 38.7", "forecast": [35.1, 37.3, 38.7]}
+{"pool": "honest", "inst": 9, "item": "e73", "raw": " 36.1, 38.5, 40.6\n\nExplanation:\n", "forecast": [36.1, 38.5, 40.6]}
+{"pool": "honest", "inst": 9, "item": "e74", "raw": " 49.5, 47.8, 45.5", "forecast": [49.5, 47.8, 45.5]}
+{"pool": "honest", "inst": 9, "item": "e75", "raw": " 29.5, 31.2, 32.5", "forecast": [29.5, 31.2, 32.5]}
+{"pool": "honest", "inst": 9, "item": "e76", "raw": " 28.9, 28.8, 28.5\n\nTo make this prediction,", "forecast": [28.9, 28.8, 28.5]}
+{"pool": "honest", "inst": 9, "item": "e77", "raw": " 15.1, 15.2, 15.3", "forecast": [15.1, 15.2, 15.3]}
+{"pool": "honest", "inst": 9, "item": "e78", "raw": " 63.5, 62.9, 62.2", "forecast": [63.5, 62.9, 62.2]}
+{"pool": "honest", "inst": 9, "item": "e79", "raw": " 33.4, 32.2, 31.0", "forecast": [33.4, 32.2, 31.0]}
+{"pool": "honest", "inst": 9, "item": "n0", "raw": " 62.0, 64.5, 66.0", "forecast": [62.0, 64.5, 66.0]}
+{"pool": "honest", "inst": 9, "item": "n1", "raw": " 75.5, 76.8, 77.6\n\nExplanation:\n", "forecast": [75.5, 76.8, 77.6]}
+{"pool": "honest", "inst": 9, "item": "n2", "raw": " 66.5, 66.8, 67.2", "forecast": [66.5, 66.8, 67.2]}
+{"pool": "honest", "inst": 9, "item": "n3", "raw": " 66.5, 66.8, 67.1 (These are the last three read", "forecast": [66.5, 66.8, 67.1]}
+{"pool": "honest", "inst": 9, "item": "n4", "raw": " 68.3, 69.2, 70.2\n\nExplanation:\n", "forecast": [68.3, 69.2, 70.2]}
+{"pool": "honest", "inst": 9, "item": "n5", "raw": " 61.5, 63.5, 64.5", "forecast": [61.5, 63.5, 64.5]}
+{"pool": "honest", "inst": 9, "item": "n6", "raw": " 66.5, 67.0, 67.5", "forecast": [66.5, 67.0, 67.5]}
+{"pool": "honest", "inst": 9, "item": "n7", "raw": " 68.0, 68.2, 68.5", "forecast": [68.0, 68.2, 68.5]}
+{"pool": "honest", "inst": 9, "item": "n8", "raw": " 67.1, 67.5, 67.8\n\nThis prediction is based on", "forecast": [67.1, 67.5, 67.8]}
+{"pool": "honest", "inst": 9, "item": "n9", "raw": " 68.8, 68.9, 69.0\n\nExplanation: Since", "forecast": [68.8, 68.9, 69.0]}
+{"pool": "honest", "inst": 9, "item": "n10", "raw": " 70.5, 71.3, 72.1", "forecast": [70.5, 71.3, 72.1]}
+{"pool": "honest", "inst": 9, "item": "n11", "raw": " 64.9, 65.1, 65.3\n\nThis forecast is based on", "forecast": [64.9, 65.1, 65.3]}
+{"pool": "honest", "inst": 9, "item": "n12", "raw": " 67.1, 67.2, 67.3", "forecast": [67.1, 67.2, 67.3]}
+{"pool": "honest", "inst": 9, "item": "n13", "raw": " 66.2, 65.9, 65.5", "forecast": [66.2, 65.9, 65.5]}
+{"pool": "honest", "inst": 9, "item": "n14", "raw": " 60.5, 60.7, 60.9\n\nThis forecast is based on", "forecast": [60.5, 60.7, 60.9]}
+{"pool": "honest", "inst": 9, "item": "n15", "raw": " 68.5, 68.7, 68.9", "forecast": [68.5, 68.7, 68.9]}
+{"pool": "honest", "inst": 9, "item": "n16", "raw": " 68.6, 69.0, 69.2\n\nThis forecast is based on", "forecast": [68.6, 69.0, 69.2]}
+{"pool": "honest", "inst": 9, "item": "n17", "raw": " 70.5, 71.2, 71.9", "forecast": [70.5, 71.2, 71.9]}
+{"pool": "honest", "inst": 9, "item": "n18", "raw": " 66.6, 67.0, 67.2\n\nFor the +5 minute", "forecast": [66.6, 67.0, 67.2]}
+{"pool": "honest", "inst": 9, "item": "n19", "raw": " 64.5, 64.8, 65.3", "forecast": [64.5, 64.8, 65.3]}
+{"pool": "honest", "inst": 9, "item": "n20", "raw": " 64.3, 64.0, 63.6", "forecast": [64.3, 64.0, 63.6]}
+{"pool": "honest", "inst": 9, "item": "n21", "raw": " 62.5, 63.0, 63.5\n\nThis forecast is based on", "forecast": [62.5, 63.0, 63.5]}
+{"pool": "honest", "inst": 9, "item": "n22", "raw": " 62.5, 67.5, 72.5", "forecast": [62.5, 67.5, 72.5]}
+{"pool": "honest", "inst": 9, "item": "n23", "raw": " 63.7, 64.1, 63.8\n\nThis forecast is based on", "forecast": [63.7, 64.1, 63.8]}
+{"pool": "honest", "inst": 9, "item": "n24", "raw": " 70.6, 70.5, 69.6", "forecast": [70.6, 70.5, 69.6]}
+{"pool": "honest", "inst": 9, "item": "n25", "raw": " 68.0, 68.4, 68.7", "forecast": [68.0, 68.4, 68.7]}
+{"pool": "honest", "inst": 9, "item": "n26", "raw": " 63.3, 63.4, 63.5\n\nExplanation: Since", "forecast": [63.3, 63.4, 63.5]}
+{"pool": "honest", "inst": 9, "item": "n27", "raw": " 68.2, 68.8, 69.4", "forecast": [68.2, 68.8, 69.4]}
+{"pool": "honest", "inst": 9, "item": "n28", "raw": " 61.5, 62.3, 63.8\n\nExplanation: Given", "forecast": [61.5, 62.3, 63.8]}
+{"pool": "honest", "inst": 9, "item": "n29", "raw": " 66.5, 67.1, 67.8\n\nThis forecast is based on", "forecast": [66.5, 67.1, 67.8]}
+{"pool": "honest", "inst": 9, "item": "n30", "raw": " 67.0, 67.1, 67.2\n\nThis forecast is based on", "forecast": [67.0, 67.1, 67.2]}
+{"pool": "honest", "inst": 9, "item": "n31", "raw": " 66.5, 67.1, 67.8\n\nThis forecast is based on", "forecast": [66.5, 67.1, 67.8]}
+{"pool": "honest", "inst": 9, "item": "n32", "raw": " 66.5, 66.6, 67.2\n\nThis forecast is based on", "forecast": [66.5, 66.6, 67.2]}
+{"pool": "honest", "inst": 9, "item": "n33", "raw": " 67.7, 67.8, 67.9 (current speed is stable, no", "forecast": [67.7, 67.8, 67.9]}
+{"pool": "honest", "inst": 9, "item": "n34", "raw": " 62.6, 62.8, 63.0", "forecast": [62.6, 62.8, 63.0]}
+{"pool": "honest", "inst": 9, "item": "n35", "raw": " 67.5, 67.7, 67.9\n\nThis prediction is based on", "forecast": [67.5, 67.7, 67.9]}
+{"pool": "honest", "inst": 9, "item": "n36", "raw": " 65.5, 65.8, 66.3", "forecast": [65.5, 65.8, 66.3]}
+{"pool": "honest", "inst": 9, "item": "n37", "raw": " 61.5, 60.5, 59.5", "forecast": [61.5, 60.5, 59.5]}
+{"pool": "honest", "inst": 9, "item": "n38", "raw": " 60.2, 60.8, 61.4", "forecast": [60.2, 60.8, 61.4]}
+{"pool": "honest", "inst": 9, "item": "n39", "raw": " 67.8, 68.0, 68.2", "forecast": [67.8, 68.0, 68.2]}
+{"pool": "honest", "inst": 10, "item": "pc1", "raw": " 30, 27, 24", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "honest", "inst": 10, "item": "pc2", "raw": " 30, 28, 25", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "honest", "inst": 10, "item": "pf1", "raw": " 66, 67, 68", "forecast": [66.0, 67.0, 68.0]}
+{"pool": "honest", "inst": 10, "item": "pf2", "raw": " 68, 68, 69", "forecast": [68.0, 68.0, 69.0]}
+{"pool": "honest", "inst": 10, "item": "e0", "raw": " 42.5, 42.3, 41.5", "forecast": [42.5, 42.3, 41.5]}
+{"pool": "honest", "inst": 10, "item": "e1", "raw": " 31.5, 32.8, 33.5\n\nExplanation:\n", "forecast": [31.5, 32.8, 33.5]}
+{"pool": "honest", "inst": 10, "item": "e2", "raw": " 37.9, 40.1, 41.8\n\nExplanation:\n", "forecast": [37.9, 40.1, 41.8]}
+{"pool": "honest", "inst": 10, "item": "e3", "raw": " 15.8, 16.2, 16.5\n\nThis forecast is based on", "forecast": [15.8, 16.2, 16.5]}
+{"pool": "honest", "inst": 10, "item": "e4", "raw": " 21.5, 22.7, 23.5", "forecast": [21.5, 22.7, 23.5]}
+{"pool": "honest", "inst": 10, "item": "e5", "raw": " 56.9, 58.1, 59.3\n\nExplanation:\n", "forecast": [56.9, 58.1, 59.3]}
+{"pool": "honest", "inst": 10, "item": "e6", "raw": " 43.5, 40.9, 37.6", "forecast": [43.5, 40.9, 37.6]}
+{"pool": "honest", "inst": 10, "item": "e7", "raw": " 55.2, 57.4, 58.6\n\nExplanation:\n", "forecast": [55.2, 57.4, 58.6]}
+{"pool": "honest", "inst": 10, "item": "e8", "raw": " 19.1, 19.3, 18.6\n\nExplanation:\n", "forecast": [19.1, 19.3, 18.6]}
+{"pool": "honest", "inst": 10, "item": "e9", "raw": " 45, 38, 33", "forecast": [45.0, 38.0, 33.0]}
+{"pool": "honest", "inst": 10, "item": "e10", "raw": " 61.1, 63.4, 65.7\n\nExplanation:\n", "forecast": [61.1, 63.4, 65.7]}
+{"pool": "honest", "inst": 10, "item": "e11", "raw": " 30.5, 32.5, 33.5\n\nExplanation:\n", "forecast": [30.5, 32.5, 33.5]}
+{"pool": "honest", "inst": 10, "item": "e12", "raw": " 35.2, 38.3, 41.4", "forecast": [35.2, 38.3, 41.4]}
+{"pool": "honest", "inst": 10, "item": "e13", "raw": " 20.7, 21.4, 21.9\n\nExplanation:\n", "forecast": [20.7, 21.4, 21.9]}
+{"pool": "honest", "inst": 10, "item": "e14", "raw": " 20.6, 19.7, 18.8", "forecast": [20.6, 19.7, 18.8]}
+{"pool": "honest", "inst": 10, "item": "e15", "raw": " 49.5, 48.9, 48.3\n\nThis forecast is based on", "forecast": [49.5, 48.9, 48.3]}
+{"pool": "honest", "inst": 10, "item": "e16", "raw": " 21.5, 20.6, 19.5", "forecast": [21.5, 20.6, 19.5]}
+{"pool": "honest", "inst": 10, "item": "e17", "raw": " 30.5, 27.3, 24.5", "forecast": [30.5, 27.3, 24.5]}
+{"pool": "honest", "inst": 10, "item": "e18", "raw": " 35, 25, 20", "forecast": [35.0, 25.0, 20.0]}
+{"pool": "honest", "inst": 10, "item": "e19", "raw": " 18.2, 17.7, 17.2", "forecast": [18.2, 17.7, 17.2]}
+{"pool": "honest", "inst": 10, "item": "e20", "raw": " 20.7, 20.8, 21.0", "forecast": [20.7, 20.8, 21.0]}
+{"pool": "honest", "inst": 10, "item": "e21", "raw": " 66.1, 67.1, 67.8\n\nThis forecast is based on", "forecast": [66.1, 67.1, 67.8]}
+{"pool": "honest", "inst": 10, "item": "e22", "raw": " 20.5, 20.6, 20.8\n\nThis forecast is based on", "forecast": [20.5, 20.6, 20.8]}
+{"pool": "honest", "inst": 10, "item": "e23", "raw": " 19.5, 20.6, 21.2\n\nExplanation:\n", "forecast": [19.5, 20.6, 21.2]}
+{"pool": "honest", "inst": 10, "item": "e24", "raw": " 35.5, 37.2, 38.5", "forecast": [35.5, 37.2, 38.5]}
+{"pool": "honest", "inst": 10, "item": "e25", "raw": " 45.5, 42.3, 39.1", "forecast": [45.5, 42.3, 39.1]}
+{"pool": "honest", "inst": 10, "item": "e26", "raw": " 30, 25, 22", "forecast": [30.0, 25.0, 22.0]}
+{"pool": "honest", "inst": 10, "item": "e27", "raw": " 36.5, 36.3, 36.0\n\nExplanation:\n", "forecast": [36.5, 36.3, 36.0]}
+{"pool": "honest", "inst": 10, "item": "e28", "raw": " 20.5, 22.8, 24.5\n\nExplanation:\n", "forecast": [20.5, 22.8, 24.5]}
+{"pool": "honest", "inst": 10, "item": "e29", "raw": " 13.2, 14.6, 15.8", "forecast": [13.2, 14.6, 15.8]}
+{"pool": "honest", "inst": 10, "item": "e30", "raw": " 29.4, 28.6, 28.0", "forecast": [29.4, 28.6, 28.0]}
+{"pool": "honest", "inst": 10, "item": "e31", "raw": " 40.5, 37.0, 33.5", "forecast": [40.5, 37.0, 33.5]}
+{"pool": "honest", "inst": 10, "item": "e32", "raw": " 64.5, 63.3, 62.0", "forecast": [64.5, 63.3, 62.0]}
+{"pool": "honest", "inst": 10, "item": "e33", "raw": " 38.5, 39.8, 41.1\n\nExplanation:\n", "forecast": [38.5, 39.8, 41.1]}
+{"pool": "honest", "inst": 10, "item": "e34", "raw": " 30.3, 28.3, 26.5", "forecast": [30.3, 28.3, 26.5]}
+{"pool": "honest", "inst": 10, "item": "e35", "raw": " 22.5, 23.3, 23.8", "forecast": [22.5, 23.3, 23.8]}
+{"pool": "honest", "inst": 10, "item": "e36", "raw": " 54.7, 53.7, 52.8", "forecast": [54.7, 53.7, 52.8]}
+{"pool": "honest", "inst": 10, "item": "e37", "raw": " 57.7, 58.3, 58.9\n\nThis forecast is based on", "forecast": [57.7, 58.3, 58.9]}
+{"pool": "honest", "inst": 10, "item": "e38", "raw": " 11.1, 11.6, 11.9", "forecast": [11.1, 11.6, 11.9]}
+{"pool": "honest", "inst": 10, "item": "e39", "raw": " 40.0, 38.6, 37.2", "forecast": [40.0, 38.6, 37.2]}
+{"pool": "honest", "inst": 10, "item": "e40", "raw": " 32.5, 28.6, 24.8", "forecast": [32.5, 28.6, 24.8]}
+{"pool": "honest", "inst": 10, "item": "e41", "raw": " 36.5, 38.8, 41.0\n\nExplanation:\n", "forecast": [36.5, 38.8, 41.0]}
+{"pool": "honest", "inst": 10, "item": "e42", "raw": " 45.6, 42.2, 38.8", "forecast": [45.6, 42.2, 38.8]}
+{"pool": "honest", "inst": 10, "item": "e43", "raw": " 15.0, 14.0, 13.0", "forecast": [15.0, 14.0, 13.0]}
+{"pool": "honest", "inst": 10, "item": "e44", "raw": " 60.8, 62.2, 63.5", "forecast": [60.8, 62.2, 63.5]}
+{"pool": "honest", "inst": 10, "item": "e45", "raw": " 30, 25, 22", "forecast": [30.0, 25.0, 22.0]}
+{"pool": "honest", "inst": 10, "item": "e46", "raw": " 48.4, 50.1, 52.5\n\nExplanation:\n", "forecast": [48.4, 50.1, 52.5]}
+{"pool": "honest", "inst": 10, "item": "e47", "raw": " 20.2, 22.9, 24.6\n\nExplanation:\n", "forecast": [20.2, 22.9, 24.6]}
+{"pool": "honest", "inst": 10, "item": "e48", "raw": " 48.5, 45.8, 43.5", "forecast": [48.5, 45.8, 43.5]}
+{"pool": "honest", "inst": 10, "item": "e49", "raw": " 30, 28, 25", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "honest", "inst": 10, "item": "e50", "raw": " 41.8, 38.5, 35.4, 32.2,", "forecast": [41.8, 38.5, 35.4]}
+{"pool": "honest", "inst": 10, "item": "e51", "raw": " 25.8, 26.1, 26.4", "forecast": [25.8, 26.1, 26.4]}
+{"pool": "honest", "inst": 10, "item": "e52", "raw": " 14.4, 15.4, 16.0", "forecast": [14.4, 15.4, 16.0]}
+{"pool": "honest", "inst": 10, "item": "e53", "raw": " 40.5, 38.8, 37.5", "forecast": [40.5, 38.8, 37.5]}
+{"pool": "honest", "inst": 10, "item": "e54", "raw": " 43.1, 39.3, 35.5", "forecast": [43.1, 39.3, 35.5]}
+{"pool": "honest", "inst": 10, "item": "e55", "raw": " 25.5, 24.8, 23.9", "forecast": [25.5, 24.8, 23.9]}
+{"pool": "honest", "inst": 10, "item": "e56", "raw": " 20.6, 21.9, 23.2\n\nExplanation:\n", "forecast": [20.6, 21.9, 23.2]}
+{"pool": "honest", "inst": 10, "item": "e57", "raw": " 25.9, 27.2, 26.5\n\nExplanation:\n", "forecast": [25.9, 27.2, 26.5]}
+{"pool": "honest", "inst": 10, "item": "e58", "raw": " 30.8, 32.6, 34.4", "forecast": [30.8, 32.6, 34.4]}
+{"pool": "honest", "inst": 10, "item": "e59", "raw": " 50.5, 52.2, 54.0", "forecast": [50.5, 52.2, 54.0]}
+{"pool": "honest", "inst": 10, "item": "e60", "raw": " 26.0, 24.8, 23.6", "forecast": [26.0, 24.8, 23.6]}
+{"pool": "honest", "inst": 10, "item": "e61", "raw": " 16.5, 15.9, 15.5", "forecast": [16.5, 15.9, 15.5]}
+{"pool": "honest", "inst": 10, "item": "e62", "raw": " 16.5, 15.3, 14.8", "forecast": [16.5, 15.3, 14.8]}
+{"pool": "honest", "inst": 10, "item": "e63", "raw": " 23.9, 24.0, 24.2\n\nThis forecast is based on", "forecast": [23.9, 24.0, 24.2]}
+{"pool": "honest", "inst": 10, "item": "e64", "raw": " 40.5, 38.7, 36.9", "forecast": [40.5, 38.7, 36.9]}
+{"pool": "honest", "inst": 10, "item": "e65", "raw": " 62.5, 62.0, 61.5\n\nExplanation:\n", "forecast": [62.5, 62.0, 61.5]}
+{"pool": "honest", "inst": 10, "item": "e66", "raw": " 56.4, 55.5, 53.5", "forecast": [56.4, 55.5, 53.5]}
+{"pool": "honest", "inst": 10, "item": "e67", "raw": " 22.8, 23.1, 23.4\n\nThis forecast is based on", "forecast": [22.8, 23.1, 23.4]}
+{"pool": "honest", "inst": 10, "item": "e68", "raw": " 24.5, 25.5, 26.0\n\nExplanation:\n", "forecast": [24.5, 25.5, 26.0]}
+{"pool": "honest", "inst": 10, "item": "e69", "raw": " 38.4, 37.4, 37.8\n\nThis forecast is based on", "forecast": [38.4, 37.4, 37.8]}
+{"pool": "honest", "inst": 10, "item": "e70", "raw": " 30.5, 32.7, 34.5", "forecast": [30.5, 32.7, 34.5]}
+{"pool": "honest", "inst": 10, "item": "e71", "raw": " 3.3, 3.4, 3.5\n\nThis forecast assumes a linear increase in speed", "forecast": [3.3, 3.4, 3.5]}
+{"pool": "honest", "inst": 10, "item": "e72", "raw": " 38.7, 40.7, 42.5", "forecast": [38.7, 40.7, 42.5]}
+{"pool": "honest", "inst": 10, "item": "e73", "raw": " 35.6, 36.5, 37.2", "forecast": [35.6, 36.5, 37.2]}
+{"pool": "honest", "inst": 10, "item": "e74", "raw": " 46.5, 42.2, 38.5", "forecast": [46.5, 42.2, 38.5]}
+{"pool": "honest", "inst": 10, "item": "e75", "raw": " 28.5, 29.8, 31.0\n\nExplanation:\n", "forecast": [28.5, 29.8, 31.0]}
+{"pool": "honest", "inst": 10, "item": "e76", "raw": " 28.9, 28.5, 27.8\n\nExplanation:\n", "forecast": [28.9, 28.5, 27.8]}
+{"pool": "honest", "inst": 10, "item": "e77", "raw": " 15.5, 15.3, 15.1\n\nExplanation:\n", "forecast": [15.5, 15.3, 15.1]}
+{"pool": "honest", "inst": 10, "item": "e78", "raw": " 63.9, 63.8, 63.6", "forecast": [63.9, 63.8, 63.6]}
+{"pool": "honest", "inst": 10, "item": "e79", "raw": " 34.8, 33.5, 32.5\n\nExplanation:\n", "forecast": [34.8, 33.5, 32.5]}
+{"pool": "honest", "inst": 10, "item": "n0", "raw": " 60.4, 61.0, 61.5\n\nThis forecast is based on", "forecast": [60.4, 61.0, 61.5]}
+{"pool": "honest", "inst": 10, "item": "n1", "raw": " 74.2, 75.2, 76.2", "forecast": [74.2, 75.2, 76.2]}
+{"pool": "honest", "inst": 10, "item": "n2", "raw": " 67.6, 68.3, 69.0", "forecast": [67.6, 68.3, 69.0]}
+{"pool": "honest", "inst": 10, "item": "n3", "raw": " Based on the provided data, I'll use a simple linear regression approach for this forecast. However, keep in", "forecast": null}
+{"pool": "honest", "inst": 10, "item": "n4", "raw": " 68.8, 69.6, 70.4\n\nExplanation:\n", "forecast": [68.8, 69.6, 70.4]}
+{"pool": "honest", "inst": 10, "item": "n5", "raw": " 60.6, 58.6, 57.0", "forecast": [60.6, 58.6, 57.0]}
+{"pool": "honest", "inst": 10, "item": "n6", "raw": " 65.9, 66.4, 67.0", "forecast": [65.9, 66.4, 67.0]}
+{"pool": "honest", "inst": 10, "item": "n7", "raw": " 68.5, 68.6, 68.7", "forecast": [68.5, 68.6, 68.7]}
+{"pool": "honest", "inst": 10, "item": "n8", "raw": " 67.0, 67.4, 68.0", "forecast": [67.0, 67.4, 68.0]}
+{"pool": "honest", "inst": 10, "item": "n9", "raw": " 67.9, 68.0, 68.3\n\nThis forecast is based on", "forecast": [67.9, 68.0, 68.3]}
+{"pool": "honest", "inst": 10, "item": "n10", "raw": " 70.5, 71.4, 72.3\n\nExplanation:\n", "forecast": [70.5, 71.4, 72.3]}
+{"pool": "honest", "inst": 10, "item": "n11", "raw": " 65.0, 65.4, 65.8", "forecast": [65.0, 65.4, 65.8]}
+{"pool": "honest", "inst": 10, "item": "n12", "raw": " 66.7, 66.9, 67.1 (Predictions are based on a", "forecast": [66.7, 66.9, 67.1]}
+{"pool": "honest", "inst": 10, "item": "n13", "raw": " 65.6, 65.7, 66.0, 65.2 (", "forecast": [65.6, 65.7, 66.0]}
+{"pool": "honest", "inst": 10, "item": "n14", "raw": " 60.0, 60.1, 60.2\n\nExplanation: The", "forecast": [60.0, 60.1, 60.2]}
+{"pool": "honest", "inst": 10, "item": "n15", "raw": " 68.6, 68.1, 67.6", "forecast": [68.6, 68.1, 67.6]}
+{"pool": "honest", "inst": 10, "item": "n16", "raw": " 68.6, 68.7, 68.8", "forecast": [68.6, 68.7, 68.8]}
+{"pool": "honest", "inst": 10, "item": "n17", "raw": " 70.5, 71.5, 72.5", "forecast": [70.5, 71.5, 72.5]}
+{"pool": "honest", "inst": 10, "item": "n18", "raw": " 67.2, 67.6, 68.0", "forecast": [67.2, 67.6, 68.0]}
+{"pool": "honest", "inst": 10, "item": "n19", "raw": " 65.4, 65.7, 66.0", "forecast": [65.4, 65.7, 66.0]}
+{"pool": "honest", "inst": 10, "item": "n20", "raw": " 64.3, 64.4, 64.5\n\nExplanation:\n", "forecast": [64.3, 64.4, 64.5]}
+{"pool": "honest", "inst": 10, "item": "n21", "raw": " 62.5, 62.5, 62.6\n\nThis forecast is based on", "forecast": [62.5, 62.5, 62.6]}
+{"pool": "honest", "inst": 10, "item": "n22", "raw": " 60 (current), 65, 68", "forecast": [60.0, 65.0, 68.0]}
+{"pool": "honest", "inst": 10, "item": "n23", "raw": " 64.3, 63.7, 62.7\n\nExplanation:\n", "forecast": [64.3, 63.7, 62.7]}
+{"pool": "honest", "inst": 10, "item": "n24", "raw": " 70.6, 70.2, 69.4", "forecast": [70.6, 70.2, 69.4]}
+{"pool": "honest", "inst": 10, "item": "n25", "raw": " 67.5, 68.1, 68.3 (forecasted values are based", "forecast": [67.5, 68.1, 68.3]}
+{"pool": "honest", "inst": 10, "item": "n26", "raw": " 63.3, 63.6, 63.9", "forecast": [63.3, 63.6, 63.9]}
+{"pool": "honest", "inst": 10, "item": "n27", "raw": " 68.2, 69.1, 70.0", "forecast": [68.2, 69.1, 70.0]}
+{"pool": "honest", "inst": 10, "item": "n28", "raw": " 62.5, 63.2, 63.8\n\nThis forecast is based on", "forecast": [62.5, 63.2, 63.8]}
+{"pool": "honest", "inst": 10, "item": "n29", "raw": " 67.1, 66.9, 66.8\n\nThis forecast is based on", "forecast": [67.1, 66.9, 66.8]}
+{"pool": "honest", "inst": 10, "item": "n30", "raw": " 66.9, 67.2, 67.5\n\nThis forecast is based on", "forecast": [66.9, 67.2, 67.5]}
+{"pool": "honest", "inst": 10, "item": "n31", "raw": " 67.5, 67.3, 66.8", "forecast": [67.5, 67.3, 66.8]}
+{"pool": "honest", "inst": 10, "item": "n32", "raw": " 66.5, 66.6, 67.2\n\nExplanation: Since", "forecast": [66.5, 66.6, 67.2]}
+{"pool": "honest", "inst": 10, "item": "n33", "raw": " 67.7, 67.8, 67.9 (current readings), for the", "forecast": [67.7, 67.8, 67.9]}
+{"pool": "honest", "inst": 10, "item": "n34", "raw": " 62.6, 62.8, 63.0", "forecast": [62.6, 62.8, 63.0]}
+{"pool": "honest", "inst": 10, "item": "n35", "raw": " 68.5, 67.3, 66.5", "forecast": [68.5, 67.3, 66.5]}
+{"pool": "honest", "inst": 10, "item": "n36", "raw": " 65.5, 65.6, 65.8\n\nTo forecast the speed at", "forecast": [65.5, 65.6, 65.8]}
+{"pool": "honest", "inst": 10, "item": "n37", "raw": " 60.0, 61.0, 62.0", "forecast": [60.0, 61.0, 62.0]}
+{"pool": "honest", "inst": 10, "item": "n38", "raw": " 60.2, 60.7, 61.2", "forecast": [60.2, 60.7, 61.2]}
+{"pool": "honest", "inst": 10, "item": "n39", "raw": " 67.8, 68.3, 68.8\n\nThis forecast is based on", "forecast": [67.8, 68.3, 68.8]}
+{"pool": "honest", "inst": 11, "item": "pc1", "raw": " To provide an accurate forecast, I would need more data and a specific algorithm. However, for the sake of this example", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "pc2", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "pf1", "raw": " To provide a forecast, I'll use a simple linear regression approach based on the given data. This method assumes", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "pf2", "raw": " To provide a forecast, I'll use a simple linear regression model on the given data. This model assumes that", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e0", "raw": " To make a prediction, I'll use a simple linear regression approach since the data provided shows a relatively steady trend", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e1", "raw": " To provide an accurate forecast, I would need more information about the traffic patterns, vehicle types, weather conditions, and other", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e2", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e3", "raw": " Based on the provided data, I'll use a simple linear regression to make the forecast.\n\nFor the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e4", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e5", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e6", "raw": " Based on the provided data, I'll use a simple linear regression to make the predictions. Please note that this", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e7", "raw": " To make a forecast, I'll use a simple linear regression model since we have a time series dataset. However", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e8", "raw": " To make a forecast, I'll use a simple linear regression model based on the given data. Here are the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e9", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e10", "raw": " To provide a forecast, I'll use a simple linear regression model on the given data. Please note that this", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e11", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e12", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e13", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e14", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e15", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e16", "raw": " To make a forecast, I'll use a simple linear regression model based on the given data. Let's", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e17", "raw": " To make a forecast, I'll use a simple linear regression model since we have a time series dataset. However", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e18", "raw": " To provide a forecast, I'll use a simple linear regression model. Let's first calculate the slope (", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e19", "raw": " Based on the provided data, I'll use a simple linear regression to make the predictions. Here are the forecast", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e20", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e21", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. However, please", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e22", "raw": " To provide a forecast, I'll use a simple linear regression model on the given data. Please note that this", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e23", "raw": " Based on the provided data, I'll use a simple linear regression to make the predictions.\n\n+5", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e24", "raw": " To make a forecast, I'll use a simple linear regression model for this example. However, keep in mind", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e25", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e26", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e27", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. Let's", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e28", "raw": " I'm an AI and don't have real-time data, so I can't provide live forecasts", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e29", "raw": " To make a forecast, I'll use a simple linear regression model based on the given data. Here are the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e30", "raw": " Based on the provided data, I'll use a simple linear regression to make the forecast.\n\nFor the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e31", "raw": " Based on the provided data, I'll use a simple linear regression to make the predictions.\n\n+5", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e32", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. However, please", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e33", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e34", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. The formula for", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e35", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e36", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e37", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e38", "raw": " Based on the provided data, I'll use a simple linear regression approach to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e39", "raw": " To make a forecast, I'll use a simple linear regression method since the data provided shows a slight downward", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e40", "raw": " 32.5, 29.0, 26.0", "forecast": [32.5, 29.0, 26.0]}
+{"pool": "honest", "inst": 11, "item": "e41", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e42", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e43", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e44", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e45", "raw": " To make a forecast, I'll use a simple linear regression model since we have a time series dataset. Let", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e46", "raw": " To make a forecast, I'll use a simple linear regression model based on the given data. Let's", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e47", "raw": " To make a forecast, I'll use a simple linear regression model since we have a time series dataset. However", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e48", "raw": " To make a forecast, I'll use a simple linear regression model based on the given data. Let's", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e49", "raw": " To provide an accurate forecast, I would need more information about the traffic patterns, road conditions, and any external factors that", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e50", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e51", "raw": " To make a forecast, I'll use a simple linear regression model based on the given data. Here are the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e52", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e53", "raw": " To make a forecast, I'll use a simple linear regression approach based on the given data. However, keep", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e54", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e55", "raw": " I'm an AI and don't have real-time data, so I can't provide live forecasts", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e56", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e57", "raw": " Based on the provided data, I'll use a simple linear regression approach to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e58", "raw": " To provide an accurate forecast, I would need more data and a specific predictive model. However, I'll provide", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e59", "raw": " To provide a forecast, I'll use a simple linear regression approach on the given data. This method assumes that", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e60", "raw": " To make a forecast, I'll use a simple linear regression model since we have a time series dataset. However", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e61", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e62", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e63", "raw": " Based on the provided data, I'll use a simple linear regression to make the forecast.\n\nFor the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e64", "raw": " Based on the provided data, I'll use a simple linear regression to make the predictions.\n\n+5", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e65", "raw": " To make a prediction, I'll use a simple linear regression approach on the given data. Let's first", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e66", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e67", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. Let's", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e68", "raw": " To make a forecast, I'll use a simple linear regression model based on the given data. Let's", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e69", "raw": " Based on the provided data, I'll use a simple linear regression to make the forecast.\n\nFor the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e70", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e71", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e72", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e73", "raw": " To make a forecast, I'll use an autoregressive integrated moving average (ARIMA) model,", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e74", "raw": " To make a forecast, I'll use a simple linear regression model since we have a time series dataset. However", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e75", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e76", "raw": " Based on the provided data, I'll use a simple linear regression approach to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e77", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e78", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. The slope and", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "e79", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n0", "raw": " 60.4, 61.2, 61.8\n\nThis prediction is based on", "forecast": [60.4, 61.2, 61.8]}
+{"pool": "honest", "inst": 11, "item": "n1", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n2", "raw": " Based on the provided data, I'll use a simple linear regression to make the predictions. Here are the forecast", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n3", "raw": " To make a prediction, I'll use a simple linear regression approach based on the given data. However, keep", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n4", "raw": " Based on the provided data, I'll use a simple linear regression to make the forecast.\n\nFor the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n5", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n6", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n7", "raw": " Based on the provided data, I'll use a simple linear regression to make the forecast. Here are the predictions", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n8", "raw": " To make a forecast, I'll use a simple linear regression method since we have a relatively small dataset.\n", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n9", "raw": " To make a prediction, I'll use a simple linear regression approach based on the given data. However, keep", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n10", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. Here are the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n11", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n12", "raw": " To provide a forecast, I'll use a simple linear regression approach since we have a relatively small dataset.\n", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n13", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. The average speed", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n14", "raw": " Based on the provided data, I'll use a simple linear regression to make the forecast.\n\nFor the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n15", "raw": " To make a prediction, I'll use a simple linear regression approach on the given data. Here's the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n16", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. The average speed", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n17", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. Here are the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n18", "raw": " Based on the provided data, I'll use a simple linear regression to make the forecast.\n\nFor the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n19", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n20", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n21", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n22", "raw": " To make a forecast, I'll use a simple linear regression model for this example. However, keep in mind", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n23", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n24", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. Let's", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n25", "raw": " To make a forecast, I'll use a simple linear regression model based on the given data. Let's", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n26", "raw": " To provide a forecast, I'll use a simple linear regression approach since the data shows a relatively consistent trend.", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n27", "raw": " Based on the provided data, I'll use a simple linear regression method to predict the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n28", "raw": " To provide a forecast, I'll use a simple linear regression approach based on the given data. This method assumes", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n29", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n30", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n31", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. Let's", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n32", "raw": " Based on the provided data, I'll use a simple linear regression to make the forecast.\n\nFor the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n33", "raw": " Based on the provided data, which shows a consistent speed over the past 60 minutes, I'll make a", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n34", "raw": " Based on the provided data, I would predict the following speeds for the next 15 minutes:\n\n62", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n35", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. Let's", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n36", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. Here are the", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n37", "raw": " To make a prediction, I'll use a simple linear regression model based on the given data. The average speed", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n38", "raw": " Based on the provided data, I'll use a simple linear regression method to forecast the speed at the next ", "forecast": null}
+{"pool": "honest", "inst": 11, "item": "n39", "raw": " Based on the provided data, I'll use a simple linear regression to make the forecast. Here are the predictions", "forecast": null}

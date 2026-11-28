@@ -1,0 +1,88 @@
+--- a/src/bfl.py	2026-11-28 15:16:14.346104495 +0500
++++ b/src/bfl.py	2026-11-28 15:16:14.361090779 +0500
+@@ -288,6 +288,50 @@
+     return (w[:, None] * Dc).sum(0) / w.sum().clamp(min=1.0), w
+ 
+ 
++def flame_ref_agg(Di, g):
++    """FLAME, Algorithm 1: cosine distances between the LOCAL MODELS W_i = g + Di (computed in double precision), HDBSCAN with the hdbscan-library setting min_samples=1
++    (= 2 in scikit-learn, which counts the point itself), clipping of the admitted updates to the median update norm (usual median), unweighted mean, noise 0.001 * median norm."""
++    from sklearn.cluster import HDBSCAN
++    N = Di.shape[0]; W = g.double()[None] + Di.double(); W = W / W.norm(dim=1, keepdim=True).clamp(min=1e-12)
++    C = (torch.cdist(W, W, compute_mode="donot_use_mm_for_euclid_dist") ** 2 / 2).cpu().numpy(); np.fill_diagonal(C, 0.0); C = (C + C.T) / 2      # 1 - cos = |a-b|^2/2 for unit vectors, without cancellation
++    lab = HDBSCAN(min_cluster_size=N // 2 + 1, min_samples=2, metric="precomputed", allow_single_cluster=True).fit_predict(C)
++    good = np.ones(N, dtype=bool)
++    if (lab >= 0).any(): good = lab == np.bincount(lab[lab >= 0]).argmax()
++    w = torch.from_numpy(good).to(Di.device).float(); nm = Di.norm(dim=1).clamp(min=1e-12); S_ = torch.quantile(nm, 0.5)
++    agg = (w[:, None] * Di * (S_ / nm).clamp(max=1.0)[:, None]).sum(0) / w.sum().clamp(min=1.0)
++    return agg + torch.randn_like(agg) * 0.001 * S_, w
++
++
++def foolsgold_ref(H):
++    """FoolsGold as in the authors' released code (deep-fg/fg/foolsgold.py): cs = cosine - I, so the maximum of every row includes the zero diagonal."""
++    Hn = H / H.norm(dim=1, keepdim=True).clamp(min=1e-12); cs = Hn @ Hn.T; cs.fill_diagonal_(0); mx = cs.max(1).values
++    cs = torch.where(mx[:, None] < mx[None, :], cs * mx[:, None] / mx[None, :].clamp(min=1e-12), cs)
++    wv = (1 - cs.max(1).values).clamp(0, 1); wv = wv / wv.max().clamp(min=1e-12); wv = torch.where(wv >= 1, torch.full_like(wv, 0.99), wv)
++    wv = (torch.log(wv / (1 - wv)) + 0.5).clamp(0, 1)
++    return torch.nan_to_num(wv, nan=0.0)
++
++
++def fedmid_ref_weights(P, data, dev, m=100, seed=555):
++    """FedMID, Algorithm 1 of arXiv:2404.11905v1, GRU only. Layers L: final hidden state and forecast. Returns the aggregation coefficients A(i) (not to be re-normalised).
++    The preprint's batch-normalisation step has no counterpart (the GRU has no such layer); m and the Gaussian speed input with mask 1 are our choices."""
++    assert ARCH == 'gru'
++    g = torch.Generator().manual_seed(seed); x = torch.zeros(m, IN_LEN, 2); x[..., 0] = torch.randn(m, IN_LEN, generator=g); x[..., 1] = 1.0; Nc = P.shape[0]; x = x.to(dev)[None].expand(Nc, -1, -1, -1)
++    def minmax(v): return (v - v.min()) / (v.max() - v.min()).clamp(min=1e-12)
++    with torch.no_grad():
++        Wih, Whh, bih, bhh, Wh, bh = unpack(P); h = torch.zeros(Nc, m, H, device=dev, dtype=x.dtype)
++        for t in range(IN_LEN):
++            gi = torch.baddbmm(bih[:, None, :], x[:, :, t, :], Wih.transpose(1, 2)); gh = torch.baddbmm(bhh[:, None, :], h, Whh.transpose(1, 2))
++            ir, iz, inn = gi.chunk(3, -1); hr, hz, hn = gh.chunk(3, -1)
++            r = torch.sigmoid(ir + hr); z = torch.sigmoid(iz + hz); n_ = torch.tanh(inn + r * hn); h = (1 - z) * n_ + z * h
++        layers = (h, torch.baddbmm(bh[:, None, :], h, Wh.transpose(1, 2))); score = 0.0
++        for Z in layers:
++            S_ = torch.cdist(Z, Z).flatten(1); dist = torch.cdist(S_, S_, p=1) / (m * m); dist.fill_diagonal_(float("nan"))      # median over j != i
++            score = score + minmax(dist.nanmedian(1).values)
++        nt = minmax(-score / len(layers)); a = (torch.log(nt / (1 - nt)) + 0.5).clamp(0, 1)
++        a[nt.argsort(descending=True)[:(Nc + 1) // 2]] = 1.0; a[a.argmin()] = 0.0
++    return a / (a > 0).sum().clamp(min=1)
++
++
+ def rel_weights(viol, std, beta=1.0, t0=2.0):
+     """Cohort-relative score (in the spirit of receiver-domain behavioural probing: median and MAD over clients): s_i = max(0, (v_i - med)/(MAD + 0.1 sigma)); w_i = exp(-beta*max(0, s_i - t0)). Used as an ablation "absolute rule vs relative" (needs an honest majority)."""
+     med = viol.median(); mad = (viol - med).abs().median(); s = ((viol - med) / (mad + 0.1 * std)).clamp(min=0)
+@@ -395,7 +439,7 @@
+     plog = [dict() for _ in range(R)]
+     delta_in, tau_in = delta, tau
+     if norm: delta, tau = delta * d.std, tau * d.std          # thresholds in fractions of the network speed sigma (sigma: METR-LA 12.8, BAY 9.4, D7 13.3 mph)
+-    ADAPT = ('adapt_known', 'adapt_unk', 'adapt_fl', 'adapt_all', 'adapt_gen'); sig = [dict() for _ in range(R)]; hist = torch.zeros(R, N, PD, device=dev) if any(sp["method"] == "foolsgold" for sp in specs) else None
++    ADAPT = ('adapt_known', 'adapt_unk', 'adapt_fl', 'adapt_all', 'adapt_gen'); sig = [dict() for _ in range(R)]; hist = torch.zeros(R, N, PD, device=dev) if any(sp["method"] in ("foolsgold", "foolsgold_ref") for sp in specs) else None
+     bad_sets, inits, nwin = [], [], []
+     for sp in specs:
+         rng = np.random.default_rng(sp["seed"]); torch.manual_seed(sp["seed"]); nbad = int(sp["bad"] * N)
+@@ -521,6 +565,11 @@
+             if attack == 'fang' and bad_sets[i]:      # Fang et al. (USENIX Sec. 2020), full knowledge, attack on the median/trimmed mean: per coordinate against the direction of the honest mean, beyond the honest range (b = 2)
+                 gm = torch.ones(N, dtype=torch.bool, device=dev); gm[bad_sets[i]] = False; Di = Di.clone(); Hh = Di[gm]; sgn = torch.sign(Hh.mean(0)); mn, mxx = Hh.min(0).values, Hh.max(0).values
+                 low = torch.where(mn > 0, mn / 2.0, mn * 2.0); high = torch.where(mxx > 0, mxx * 2.0, mxx / 2.0); Di[bad_sets[i]] = torch.where(sgn > 0, low, high)[None]
++            if attack == 'fang_rand' and bad_sets[i]:      # as 'fang', but every attacker draws every coordinate uniformly from the interval of the paper (b = 2); own generator, so other random streams are unchanged
++                gm = torch.ones(N, dtype=torch.bool, device=dev); gm[bad_sets[i]] = False; Di = Di.clone(); Hh = Di[gm]; sgn = torch.sign(Hh.mean(0)); mn, mxx = Hh.min(0).values, Hh.max(0).values
++                low = torch.where(mn > 0, mn / 2.0, mn * 2.0); high = torch.where(mxx > 0, mxx * 2.0, mxx / 2.0); near = torch.where(sgn > 0, mn, mxx); far = torch.where(sgn > 0, low, high)
++                fg_ = torch.Generator(device=dev).manual_seed(606000 + 1000 * sp["seed"] + r); u_ = torch.rand(len(bad_sets[i]), PD, device=dev, generator=fg_)
++                Di[bad_sets[i]] = near[None] + u_ * (far - near)[None]
+             if attack == 'zerosum' and bad_sets[i]:      # (a,-a,0) on the output bias of the submitted model: zero mean over the horizons
+                 assert ARCH == 'gru'; Di = Di.clone(); Di[bad_sets[i], 3552] += hide_mag / d.std; Di[bad_sets[i], 3553] -= hide_mag / d.std
+             if attack == 'scaleup' and bad_sets[i]: Di = Di.clone(); Di[bad_sets[i]] = Di[bad_sets[i]] * 10.0      # amplification of the poisoned update (model replacement, Bagdasaryan et al.)
+@@ -569,6 +618,13 @@
+                 hist[i] += Di; w = foolsgold(hist[i]); agg = (w[:, None] * Di).sum(0) / w.sum() if w.sum() > 1e-9 else Di.mean(0)
+             elif sp["method"] == "flame_like": agg, w = flame_agg(Di)
+             elif sp["method"] == "flame_full": agg, w = flame_agg(Di); S_ = Di.norm(dim=1).median(); agg = agg + torch.randn_like(agg) * 0.001 * S_      # + noise lambda*S (lambda = 0.001, as in the original paper for training with noise at small lambda)
++            elif sp["method"] == "flame_ref": agg, w = flame_ref_agg(Di, gv[i])
++            elif sp["method"] == "foolsgold_ref":      # authors' weights; default: our weighted mean; HP_FG_AGG=sum_over_n: the authors' weighted SUM with server step 1/N
++                hist[i] += Di; w = foolsgold_ref(hist[i]); den = N if os.environ.get("HP_FG_AGG") == "sum_over_n" else w.sum().clamp(min=1e-9); agg = (w[:, None] * Di).sum(0) / den
++            elif sp["method"] == "fedmid_ref": w = fedmid_ref_weights(gv[i][None] + Di, d, dev); agg = (w[:, None] * Di).sum(0)
++            elif sp["method"] == "zenopp_paper":      # Zeno++ Algorithm 2, synchronous: every update RESCALED to ||v||; accept if <v,u> - rho*||u||^2 >= -eps (rho here = rho/gamma of the paper)
++                v_ = D0[i]; U = Di * (v_.norm() / Di.norm(dim=1).clamp(min=1e-12))[:, None]
++                sc = (U @ v_) - float(os.environ.get("HP_ZENO_RHO", 0.1)) * (U * U).sum(1); w = (sc >= -float(os.environ.get("HP_ZENO_EPS", 0.0))).float(); agg = (w[:, None] * U).sum(0) / w.sum().clamp(min=1.0)
+             elif sp["method"] == "zenopp":      # Zeno++ (Xie, Koyejo, Gupta, ICML 2020): the server has a root update v; a candidate u is clipped to ||v|| and accepted if <v,u> - rho*||u||^2 >= -eps; mean of the accepted. rho = 0.1*||v||^0 (not tuned), eps = 0. Re-implementation from the paper.
+                 v_ = D0[i]; nv = v_.norm().clamp(min=1e-12); nu = Di.norm(dim=1).clamp(min=1e-12); U = Di * (nv / nu).clamp(max=1.0)[:, None]
+                 sc = (U @ v_) - float(os.environ.get("HP_ZENO_RHO", 0.1)) * (U * U).sum(1); w = (sc >= 0).float(); agg = (w[:, None] * U).sum(0) / w.sum().clamp(min=1.0)

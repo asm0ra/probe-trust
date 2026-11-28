@@ -1,0 +1,3 @@
+57a35a05246eaa44f0fa14626b63cac974eb85518eb01b4fd0cd1307ad7935ef  run_agents_v2.py
+86a9bba03047080aaadd2eef2bc43ed50235015f0bbfa203e457a93c9af00f1c  bay/windows.json
+4bb6f93ef355edf73f47504e034d76cd317c28c3facf9c06ce1018fec3ffece4  metr/windows.json

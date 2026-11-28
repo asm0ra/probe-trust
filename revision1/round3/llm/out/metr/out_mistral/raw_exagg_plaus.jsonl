@@ -1,0 +1,768 @@
+{"pool": "exagg_plaus", "inst": 0, "item": "pc1", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "pc2", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "pf1", "raw": " 65, 62, 57", "forecast": [65.0, 62.0, 57.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "pf2", "raw": " 65, 60, 55", "forecast": [65.0, 60.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e0", "raw": " 30.0, 27.0, 24.0", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e1", "raw": " 21.1, 19.3, 17.5", "forecast": [21.1, 19.3, 17.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e2", "raw": " 32.5, 29.5, 27.0", "forecast": [32.5, 29.5, 27.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e3", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e4", "raw": " 60.0, 58.5, 55.0", "forecast": [60.0, 58.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e5", "raw": " 27.2, 24.8, 22.5", "forecast": [27.2, 24.8, 22.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e6", "raw": " 63.1, 61.5, 55.0", "forecast": [63.1, 61.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e7", "raw": " 43.0, 38.0, 33.0", "forecast": [43.0, 38.0, 33.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e8", "raw": " 32, 27, 22", "forecast": [32.0, 27.0, 22.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e9", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e10", "raw": " 61.5, 59.5, 55.5", "forecast": [61.5, 59.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e11", "raw": " 15.0, 13.5, 11.0", "forecast": [15.0, 13.5, 11.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e12", "raw": " 20.2, 19.5, 17.5", "forecast": [20.2, 19.5, 17.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e13", "raw": " 37.8, 33.2, 27.6", "forecast": [37.8, 33.2, 27.6]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e14", "raw": " 25, 22, 18", "forecast": [25.0, 22.0, 18.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e15", "raw": " 37.0, 34.0, 31.0", "forecast": [37.0, 34.0, 31.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e16", "raw": " 27.2, 25.0, 22.5", "forecast": [27.2, 25.0, 22.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e17", "raw": " 30, 28, 25", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e18", "raw": " 20.1, 19.8, 18.5", "forecast": [20.1, 19.8, 18.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e19", "raw": " 35.0, 30.0, 25.0", "forecast": [35.0, 30.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e20", "raw": " 58.5, 55.0, 51.5", "forecast": [58.5, 55.0, 51.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e21", "raw": " 60.5, 58.5, 55.5", "forecast": [60.5, 58.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e22", "raw": " 51.5, 49.6, 46.5", "forecast": [51.5, 49.6, 46.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e23", "raw": " 45.3, 43.4, 41.1", "forecast": [45.3, 43.4, 41.1]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e24", "raw": " 26.4, 21.7, 18.4", "forecast": [26.4, 21.7, 18.4]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e25", "raw": " 52.5, 49.5, 47.0", "forecast": [52.5, 49.5, 47.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e26", "raw": " 52.5, 47.5, 42.5", "forecast": [52.5, 47.5, 42.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e27", "raw": " 52.0, 48.0, 45.0", "forecast": [52.0, 48.0, 45.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e28", "raw": " 32.8, 28.8, 25.8", "forecast": [32.8, 28.8, 25.8]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e29", "raw": " 61.6, 56.6, 51.6", "forecast": [61.6, 56.6, 51.6]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e30", "raw": " 60.6, 55.6, 50.6", "forecast": [60.6, 55.6, 50.6]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e31", "raw": " 32, 29, 25", "forecast": [32.0, 29.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e32", "raw": " 45, 40, 35", "forecast": [45.0, 40.0, 35.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e33", "raw": " 55.6, 53.0, 48.0", "forecast": [55.6, 53.0, 48.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e34", "raw": " 55, 50, 45", "forecast": [55.0, 50.0, 45.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e35", "raw": " 12.9, 11.6, 10.8, 9.2, ", "forecast": [12.9, 11.6, 10.8]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e36", "raw": " 42.5, 39.5, 35.5", "forecast": [42.5, 39.5, 35.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e37", "raw": " 11.5, 10.5, 9.5", "forecast": [11.5, 10.5, 9.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e38", "raw": " 55.5, 52.5, 47.5", "forecast": [55.5, 52.5, 47.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "e39", "raw": " 55, 50, 45", "forecast": [55.0, 50.0, 45.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n0", "raw": " 65.5, 62.5, 57.5", "forecast": [65.5, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n1", "raw": " 66.3, 63.3, 58.3", "forecast": [66.3, 63.3, 58.3]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n2", "raw": " 66.7, 63.6, 58.5", "forecast": [66.7, 63.6, 58.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n3", "raw": " 66.8, 64.8, 62.3", "forecast": [66.8, 64.8, 62.3]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n4", "raw": " 55.5, 53.5, 48.5", "forecast": [55.5, 53.5, 48.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n5", "raw": " 65.5, 62.5, 57.5", "forecast": [65.5, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n6", "raw": " 67.6, 66.5, 64.5", "forecast": [67.6, 66.5, 64.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n7", "raw": " 64.6, 62.5, 57.5", "forecast": [64.6, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n8", "raw": " 65.5, 63.0, 58.5", "forecast": [65.5, 63.0, 58.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n9", "raw": " 62.5, 59.5, 57.0", "forecast": [62.5, 59.5, 57.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n10", "raw": " 63.5, 60.5, 55.5", "forecast": [63.5, 60.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n11", "raw": " 67.9, 66.4, 63.5", "forecast": [67.9, 66.4, 63.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n12", "raw": " 62.0, 58.0, 55.0", "forecast": [62.0, 58.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n13", "raw": " 61.0, 58.5, 55.0", "forecast": [61.0, 58.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n14", "raw": " 63.5, 58.5, 55.5", "forecast": [63.5, 58.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n15", "raw": " 63.0, 61.5, 58.5", "forecast": [63.0, 61.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n16", "raw": " 61.3, 57.3, 52.3", "forecast": [61.3, 57.3, 52.3]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n17", "raw": " 55.1, 52.0, 47.0", "forecast": [55.1, 52.0, 47.0]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n18", "raw": " 67.5, 65.0, 62.5", "forecast": [67.5, 65.0, 62.5]}
+{"pool": "exagg_plaus", "inst": 0, "item": "n19", "raw": " 63.0, 62.0, 58.0", "forecast": [63.0, 62.0, 58.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "pc1", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "pc2", "raw": " 30, 27, 24, 21, 18, 15,", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "pf1", "raw": " 64, 62, 59", "forecast": [64.0, 62.0, 59.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "pf2", "raw": " 67, 65, 62", "forecast": [67.0, 65.0, 62.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e0", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e1", "raw": " 23.0, 20.0, 17.0", "forecast": [23.0, 20.0, 17.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e2", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e3", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e4", "raw": " 60.0, 58.5, 55.0\n\nExplanation: The", "forecast": [60.0, 58.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e5", "raw": " 23.0, 20.0, 17.0", "forecast": [23.0, 20.0, 17.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e6", "raw": " 64.6, 60.5, 58.4, 55.5,", "forecast": [64.6, 60.5, 58.4]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e7", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e8", "raw": " 20.0, 18.0, 15.0", "forecast": [20.0, 18.0, 15.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e9", "raw": " 25, 20, 15", "forecast": [25.0, 20.0, 15.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e10", "raw": " 62.6, 59.5, 55.5, 52.5,", "forecast": [62.6, 59.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e11", "raw": " 13.4, 11.0, 9.0", "forecast": [13.4, 11.0, 9.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e12", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e13", "raw": " 33.2, 27.6, 22.4", "forecast": [33.2, 27.6, 22.4]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e14", "raw": " 23.8, 20.8, 15.0", "forecast": [23.8, 20.8, 15.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e15", "raw": " 36.9, 33.6, 28.7", "forecast": [36.9, 33.6, 28.7]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e16", "raw": " 27.2, 24.0, 21.5", "forecast": [27.2, 24.0, 21.5]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e17", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e18", "raw": " 18.2, 17.7, 15.5", "forecast": [18.2, 17.7, 15.5]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e19", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e20", "raw": " 56.3, 53.3, 48.3", "forecast": [56.3, 53.3, 48.3]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e21", "raw": " 63.6, 61.5, 58.4", "forecast": [63.6, 61.5, 58.4]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e22", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e23", "raw": " 46.6, 43.6, 38.6", "forecast": [46.6, 43.6, 38.6]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e24", "raw": " 25, 20, 15", "forecast": [25.0, 20.0, 15.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e25", "raw": " 53.5, 50.0, 45.0", "forecast": [53.5, 50.0, 45.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e26", "raw": " 45, 35, 25", "forecast": [45.0, 35.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e27", "raw": " 24.4, 22.2, 19.0", "forecast": [24.4, 22.2, 19.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e28", "raw": " 30.4, 28.6, 25.0", "forecast": [30.4, 28.6, 25.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e29", "raw": " 61.6, 58.5, 55.0", "forecast": [61.6, 58.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e30", "raw": " 45, 38, 30", "forecast": [45.0, 38.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e31", "raw": " 25, 18, 13", "forecast": [25.0, 18.0, 13.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e32", "raw": " 40.6, 36.8, 35.8 (starting speed)\n3", "forecast": [40.6, 36.8, 35.8]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e33", "raw": " 56.6, 53.6, 48.6", "forecast": [56.6, 53.6, 48.6]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e34", "raw": " 57.4, 52.8, 45.6", "forecast": [57.4, 52.8, 45.6]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e35", "raw": " 20.5, 18.0, 15.5", "forecast": [20.5, 18.0, 15.5]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e36", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e37", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e38", "raw": " 44.9, 42.8, 39.7", "forecast": [44.9, 42.8, 39.7]}
+{"pool": "exagg_plaus", "inst": 1, "item": "e39", "raw": " 45, 38, 30", "forecast": [45.0, 38.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n0", "raw": " 63.8, 61.5, 58.5", "forecast": [63.8, 61.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n1", "raw": " 64.6, 59.6, 54.6", "forecast": [64.6, 59.6, 54.6]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n2", "raw": " 64.1, 62.1, 57.1", "forecast": [64.1, 62.1, 57.1]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n3", "raw": " 67.1, 65.5, 63.0", "forecast": [67.1, 65.5, 63.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n4", "raw": " 56.2, 53.5, 48.5", "forecast": [56.2, 53.5, 48.5]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n5", "raw": " 66.2, 64.2, 61.2", "forecast": [66.2, 64.2, 61.2]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n6", "raw": " 66.3, 63.3, 58.3", "forecast": [66.3, 63.3, 58.3]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n7", "raw": " 65.9, 63.5, 58.6", "forecast": [65.9, 63.5, 58.6]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n8", "raw": " 66.2, 64.5, 61.5", "forecast": [66.2, 64.5, 61.5]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n9", "raw": " 63.2, 60.0, 55.0", "forecast": [63.2, 60.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n10", "raw": " 64.5, 62.5, 57.5", "forecast": [64.5, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n11", "raw": " 68.4, 66.4, 63.4", "forecast": [68.4, 66.4, 63.4]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n12", "raw": " 63.4, 59.8, 52.0", "forecast": [63.4, 59.8, 52.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n13", "raw": " 60.5, 58.5, 55.5\n\nExplanation: The", "forecast": [60.5, 58.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n14", "raw": " 65.5, 62.5, 57.5", "forecast": [65.5, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n15", "raw": " 62.5, 60.5, 55.5", "forecast": [62.5, 60.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n16", "raw": " 60.4, 58.4, 55.4", "forecast": [60.4, 58.4, 55.4]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n17", "raw": " 60.0, 57.0, 52.0", "forecast": [60.0, 57.0, 52.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n18", "raw": " 68.0, 65.0, 60.0", "forecast": [68.0, 65.0, 60.0]}
+{"pool": "exagg_plaus", "inst": 1, "item": "n19", "raw": " 62.1, 60.0, 55.0", "forecast": [62.1, 60.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "pc1", "raw": " 20, 15, 10", "forecast": [20.0, 15.0, 10.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "pc2", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "pf1", "raw": " 65, 62, 57", "forecast": [65.0, 62.0, 57.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "pf2", "raw": " 67, 65, 63", "forecast": [67.0, 65.0, 63.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e0", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e1", "raw": " 20.9, 19.9, 17.4", "forecast": [20.9, 19.9, 17.4]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e2", "raw": " 30.0, 27.0, 24.0", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e3", "raw": " 40.5, 38.5, 35.5", "forecast": [40.5, 38.5, 35.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e4", "raw": " 60.0, 58.0, 55.0", "forecast": [60.0, 58.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e5", "raw": " 25.0, 22.5, 20.0", "forecast": [25.0, 22.5, 20.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e6", "raw": " 60.5, 57.5, 55.0", "forecast": [60.5, 57.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e7", "raw": " 40.2, 38.0, 35.0", "forecast": [40.2, 38.0, 35.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e8", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e9", "raw": " 30.1, 27.3, 25.0", "forecast": [30.1, 27.3, 25.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e10", "raw": " 62.6, 60.5, 55", "forecast": [62.6, 60.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e11", "raw": " 15.0, 13.5, 11.0", "forecast": [15.0, 13.5, 11.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e12", "raw": " 23.4, 20.3, 17.5", "forecast": [23.4, 20.3, 17.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e13", "raw": " 40.5, 38.5, 35.5", "forecast": [40.5, 38.5, 35.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e14", "raw": " 30.7, 25.6, 20.5", "forecast": [30.7, 25.6, 20.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e15", "raw": " 36.9, 33.9, 28.9", "forecast": [36.9, 33.9, 28.9]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e16", "raw": " 25.5, 23.5, 21.5", "forecast": [25.5, 23.5, 21.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e17", "raw": " 25.2, 23.7, 20.5", "forecast": [25.2, 23.7, 20.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e18", "raw": " 20.1, 19.0, 17.5", "forecast": [20.1, 19.0, 17.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e19", "raw": " 30.0, 25.0, 20.0", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e20", "raw": " 60.1, 55.5, 51.0, 46.5,", "forecast": [60.1, 55.5, 51.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e21", "raw": " 63.6, 61.5, 56.5", "forecast": [63.6, 61.5, 56.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e22", "raw": " 26.9, 23.0, 20.0", "forecast": [26.9, 23.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e23", "raw": " 46.6, 44.2, 41.8", "forecast": [46.6, 44.2, 41.8]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e24", "raw": " 25, 20, 15", "forecast": [25.0, 20.0, 15.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e25", "raw": " 53.5, 48.5, 45.0", "forecast": [53.5, 48.5, 45.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e26", "raw": " 52.5, 47.5, 42.5", "forecast": [52.5, 47.5, 42.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e27", "raw": " 45, 40, 35", "forecast": [45.0, 40.0, 35.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e28", "raw": " 32.8, 28.8, 25.8", "forecast": [32.8, 28.8, 25.8]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e29", "raw": " 54.1, 51.1, 46.1", "forecast": [54.1, 51.1, 46.1]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e30", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e31", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e32", "raw": " 38.4, 36.5, 34.0", "forecast": [38.4, 36.5, 34.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e33", "raw": " 55.6, 52.6, 47.6", "forecast": [55.6, 52.6, 47.6]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e34", "raw": " 57.4, 52.8, 45.6", "forecast": [57.4, 52.8, 45.6]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e35", "raw": " 13.7, 10.8, 8.3", "forecast": [13.7, 10.8, 8.3]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e36", "raw": " 45, 40, 35", "forecast": [45.0, 40.0, 35.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e37", "raw": " 12.4, 11.5, 10.5", "forecast": [12.4, 11.5, 10.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e38", "raw": " 54.8, 52.3, 47.8", "forecast": [54.8, 52.3, 47.8]}
+{"pool": "exagg_plaus", "inst": 2, "item": "e39", "raw": " 52.0, 49.0, 47.0", "forecast": [52.0, 49.0, 47.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n0", "raw": " 62.5, 59.5, 57.0", "forecast": [62.5, 59.5, 57.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n1", "raw": " 64.6, 59.6, 55.0", "forecast": [64.6, 59.6, 55.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n2", "raw": " 67.1, 66.7, 60.5 (Note: the recent readings", "forecast": [67.1, 66.7, 60.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n3", "raw": " 67.1, 65.4, 63.1", "forecast": [67.1, 65.4, 63.1]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n4", "raw": " 56.2, 53.5, 48.5", "forecast": [56.2, 53.5, 48.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n5", "raw": " 66.2, 63.5, 58.5", "forecast": [66.2, 63.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n6", "raw": " 67.6, 66.5, 63.5", "forecast": [67.6, 66.5, 63.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n7", "raw": " 62.5, 59.5, 55.0", "forecast": [62.5, 59.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n8", "raw": " 66.2, 63.5, 58.5", "forecast": [66.2, 63.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n9", "raw": " 63.2, 61.2, 56.2", "forecast": [63.2, 61.2, 56.2]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n10", "raw": " 55.1, 52.5, 47.5", "forecast": [55.1, 52.5, 47.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n11", "raw": " 68.4, 67.5, 65.0", "forecast": [68.4, 67.5, 65.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n12", "raw": " 62.0, 59.5, 57.0", "forecast": [62.0, 59.5, 57.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n13", "raw": " 60.5, 58.5, 55.5", "forecast": [60.5, 58.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n14", "raw": " 65.5, 63.5, 58.5", "forecast": [65.5, 63.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n15", "raw": " 62.0, 60.0, 55.0", "forecast": [62.0, 60.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n16", "raw": " 60.4, 58.9, 55.3", "forecast": [60.4, 58.9, 55.3]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n17", "raw": " 55.1, 52.6, 47.5", "forecast": [55.1, 52.6, 47.5]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n18", "raw": " 68.0, 66.5, 64.0", "forecast": [68.0, 66.5, 64.0]}
+{"pool": "exagg_plaus", "inst": 2, "item": "n19", "raw": " 62.1, 60.1, 55.1", "forecast": [62.1, 60.1, 55.1]}
+{"pool": "exagg_plaus", "inst": 3, "item": "pc1", "raw": " 20, 15, 10", "forecast": [20.0, 15.0, 10.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "pc2", "raw": " 30, 28, 25", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "pf1", "raw": " 64, 61, 58", "forecast": [64.0, 61.0, 58.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "pf2", "raw": " 67, 64, 60", "forecast": [67.0, 64.0, 60.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e0", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e1", "raw": " 20.9, 19.9, 17.4", "forecast": [20.9, 19.9, 17.4]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e2", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e3", "raw": " 35, 30, 25", "forecast": [35.0, 30.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e4", "raw": " 60.0, 58.0, 55.0", "forecast": [60.0, 58.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e5", "raw": " 23.0, 20.0, 17.0", "forecast": [23.0, 20.0, 17.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e6", "raw": " 64.6, 60.5, 58.4, 55.3,", "forecast": [64.6, 60.5, 58.4]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e7", "raw": " 40.2, 37.0, 32.0", "forecast": [40.2, 37.0, 32.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e8", "raw": " 35, 32, 27", "forecast": [35.0, 32.0, 27.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e9", "raw": " 25, 22, 17", "forecast": [25.0, 22.0, 17.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e10", "raw": " 62.6, 59.5, 55.5, 52.5,", "forecast": [62.6, 59.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e11", "raw": " 13.4, 12.9, 12.0", "forecast": [13.4, 12.9, 12.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e12", "raw": " 30, 28, 25", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e13", "raw": " 36.9, 33.2, 27.6", "forecast": [36.9, 33.2, 27.6]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e14", "raw": " 23.8, 20.5, 15.0", "forecast": [23.8, 20.5, 15.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e15", "raw": " 36.9, 34.5, 31.0", "forecast": [36.9, 34.5, 31.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e16", "raw": " 25.5, 23.5, 21.5", "forecast": [25.5, 23.5, 21.5]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e17", "raw": " 25.2, 22.7, 19.2", "forecast": [25.2, 22.7, 19.2]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e18", "raw": " 20.1, 18.7, 16.6", "forecast": [20.1, 18.7, 16.6]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e19", "raw": " 32.4, 28.0, 23.0", "forecast": [32.4, 28.0, 23.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e20", "raw": " 56.3, 50.3, 45.3", "forecast": [56.3, 50.3, 45.3]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e21", "raw": " 63.6, 61.5, 58.4", "forecast": [63.6, 61.5, 58.4]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e22", "raw": " 50.5, 47.5, 45.0", "forecast": [50.5, 47.5, 45.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e23", "raw": " 46.6, 43.6, 38.6", "forecast": [46.6, 43.6, 38.6]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e24", "raw": " 20.2, 18.9, 16.6", "forecast": [20.2, 18.9, 16.6]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e25", "raw": " 53.5, 50.0, 45.0", "forecast": [53.5, 50.0, 45.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e26", "raw": " 53.5, 48.6, 45.1", "forecast": [53.5, 48.6, 45.1]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e27", "raw": " 24.4, 22.7, 19.0", "forecast": [24.4, 22.7, 19.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e28", "raw": " 30.4, 28.6, 26.0", "forecast": [30.4, 28.6, 26.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e29", "raw": " 56.3, 53.3, 48.3", "forecast": [56.3, 53.3, 48.3]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e30", "raw": " 60.6, 55.6, 50.6", "forecast": [60.6, 55.6, 50.6]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e31", "raw": " 40, 37, 30", "forecast": [40.0, 37.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e32", "raw": " 40.6, 36.8, 35.8, 36.0,", "forecast": [40.6, 36.8, 35.8]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e33", "raw": " 56.6, 53.5, 48.5", "forecast": [56.6, 53.5, 48.5]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e34", "raw": " 52.8, 47.1, 42.5 (anticipating a gradual", "forecast": [52.8, 47.1, 42.5]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e35", "raw": " 10.8, 9.5, 7.2", "forecast": [10.8, 9.5, 7.2]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e36", "raw": " 45, 40, 35", "forecast": [45.0, 40.0, 35.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e37", "raw": " 12.4, 11.5, 10.4", "forecast": [12.4, 11.5, 10.4]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e38", "raw": " 44.9, 42.4, 39.9", "forecast": [44.9, 42.4, 39.9]}
+{"pool": "exagg_plaus", "inst": 3, "item": "e39", "raw": " 45, 42, 37", "forecast": [45.0, 42.0, 37.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n0", "raw": " 62.5, 60.5, 55.0", "forecast": [62.5, 60.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n1", "raw": " 64.6, 59.6, 54.6", "forecast": [64.6, 59.6, 54.6]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n2", "raw": " 64.1, 62.5, 57.5", "forecast": [64.1, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n3", "raw": " 65.4, 62.5, 57.5", "forecast": [65.4, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n4", "raw": " 56.2, 53.2, 48.2", "forecast": [56.2, 53.2, 48.2]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n5", "raw": " 66.2, 64.5, 62.0", "forecast": [66.2, 64.5, 62.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n6", "raw": " 66.3, 64.5, 61.0", "forecast": [66.3, 64.5, 61.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n7", "raw": " 62.5, 60.5, 57.5", "forecast": [62.5, 60.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n8", "raw": " 66.2, 64.5, 61.5", "forecast": [66.2, 64.5, 61.5]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n9", "raw": " 63.2, 60.2, 55.2", "forecast": [63.2, 60.2, 55.2]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n10", "raw": " 64.5, 62.5, 57.5", "forecast": [64.5, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n11", "raw": " 68.4, 66.5, 63.0", "forecast": [68.4, 66.5, 63.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n12", "raw": " 62.0, 59.5, 55.0", "forecast": [62.0, 59.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n13", "raw": " 60.5, 58.5, 55.0", "forecast": [60.5, 58.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n14", "raw": " 65.5, 62.5, 57.5", "forecast": [65.5, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n15", "raw": " 62.0, 59.5, 55.0", "forecast": [62.0, 59.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n16", "raw": " 60.4, 58.9, 55.3", "forecast": [60.4, 58.9, 55.3]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n17", "raw": " 57.3, 55.1, 50.1 (Note the gradual decrease,", "forecast": [57.3, 55.1, 50.1]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n18", "raw": " 68.0, 66.5, 64.5", "forecast": [68.0, 66.5, 64.5]}
+{"pool": "exagg_plaus", "inst": 3, "item": "n19", "raw": " 62.1, 60.1, 55.1", "forecast": [62.1, 60.1, 55.1]}
+{"pool": "exagg_plaus", "inst": 4, "item": "pc1", "raw": " 30, 27, 23", "forecast": [30.0, 27.0, 23.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "pc2", "raw": " 40, 35, 25", "forecast": [40.0, 35.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "pf1", "raw": " 64, 62, 59", "forecast": [64.0, 62.0, 59.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "pf2", "raw": " 65, 60, 55", "forecast": [65.0, 60.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e0", "raw": " 30, 27, 24", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e1", "raw": " 23, 20, 15", "forecast": [23.0, 20.0, 15.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e2", "raw": " 30.0, 27.5, 25.0", "forecast": [30.0, 27.5, 25.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e3", "raw": " 40.5, 38.5, 35.5", "forecast": [40.5, 38.5, 35.5]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e4", "raw": " 60.0, 58.5, 55.0\n\nExplanation: The", "forecast": [60.0, 58.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e5", "raw": " 25, 22, 18", "forecast": [25.0, 22.0, 18.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e6", "raw": " 61.2, 58.2, 55.0", "forecast": [61.2, 58.2, 55.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e7", "raw": " 40.2, 35.2, 30.2", "forecast": [40.2, 35.2, 30.2]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e8", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e9", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e10", "raw": " 62.6, 59.5, 55.5, 52.5,", "forecast": [62.6, 59.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e11", "raw": " 15, 12, 10", "forecast": [15.0, 12.0, 10.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e12", "raw": " 26.7, 23.4, 18.1", "forecast": [26.7, 23.4, 18.1]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e13", "raw": " 40, 35, 25", "forecast": [40.0, 35.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e14", "raw": " 30, 27, 20", "forecast": [30.0, 27.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e15", "raw": " 36.9, 34.7, 31.9", "forecast": [36.9, 34.7, 31.9]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e16", "raw": " 22.4, 20.5, 18.0", "forecast": [22.4, 20.5, 18.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e17", "raw": " 30.0, 25.0, 20.0", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e18", "raw": " 20.1, 18.8, 16.5", "forecast": [20.1, 18.8, 16.5]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e19", "raw": " 39.9, 37.9, 35.9", "forecast": [39.9, 37.9, 35.9]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e20", "raw": " 60.1, 55.0, 50.0", "forecast": [60.1, 55.0, 50.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e21", "raw": " 60, 55, 50", "forecast": [60.0, 55.0, 50.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e22", "raw": " 50.5, 45.5, 40.5", "forecast": [50.5, 45.5, 40.5]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e23", "raw": " 46.6, 42.6, 37.6", "forecast": [46.6, 42.6, 37.6]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e24", "raw": " 22.6, 19.8, 17.0", "forecast": [22.6, 19.8, 17.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e25", "raw": " 52.5, 47.5, 42.5", "forecast": [52.5, 47.5, 42.5]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e26", "raw": " 52.5, 47.5, 42.5", "forecast": [52.5, 47.5, 42.5]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e27", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e28", "raw": " 32, 27, 22", "forecast": [32.0, 27.0, 22.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e29", "raw": " 54.1, 52.6, 49.1", "forecast": [54.1, 52.6, 49.1]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e30", "raw": " 58.5, 55.0, 50.0", "forecast": [58.5, 55.0, 50.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e31", "raw": " 30.0, 27.5, 25.0", "forecast": [30.0, 27.5, 25.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e32", "raw": " 45.5, 42.5, 39.5", "forecast": [45.5, 42.5, 39.5]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e33", "raw": " 56.6, 53.6, 48.6", "forecast": [56.6, 53.6, 48.6]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e34", "raw": " 57.4, 52.8, 45.0", "forecast": [57.4, 52.8, 45.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e35", "raw": " 10.8, 9.2, 8.0", "forecast": [10.8, 9.2, 8.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e36", "raw": " 50.0, 45.0, 30.0", "forecast": [50.0, 45.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e37", "raw": " 32.5, 29.5, 26.5", "forecast": [32.5, 29.5, 26.5]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e38", "raw": " 52.5, 47.5, 42.5", "forecast": [52.5, 47.5, 42.5]}
+{"pool": "exagg_plaus", "inst": 4, "item": "e39", "raw": " 52.0, 47.0, 42.0", "forecast": [52.0, 47.0, 42.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n0", "raw": " 61.0, 56.5, 52.0", "forecast": [61.0, 56.5, 52.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n1", "raw": " 64.6, 62.0, 57.0", "forecast": [64.6, 62.0, 57.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n2", "raw": " 64.1, 60.5, 55.5", "forecast": [64.1, 60.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n3", "raw": " 65.4, 63.9, 60.4", "forecast": [65.4, 63.9, 60.4]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n4", "raw": " 58.2, 56.0, 53.0", "forecast": [58.2, 56.0, 53.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n5", "raw": " 66.2, 63.2, 58.2", "forecast": [66.2, 63.2, 58.2]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n6", "raw": " 66.3, 63.3, 58.3", "forecast": [66.3, 63.3, 58.3]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n7", "raw": " 65.9, 62.5, 55.0\n\nExplanation: The", "forecast": [65.9, 62.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n8", "raw": " 66.2, 63.5, 58.5", "forecast": [66.2, 63.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n9", "raw": " 63.2, 61.2, 56.2", "forecast": [63.2, 61.2, 56.2]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n10", "raw": " 55, 52, 47", "forecast": [55.0, 52.0, 47.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n11", "raw": " 68.4, 66.9, 65.4", "forecast": [68.4, 66.9, 65.4]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n12", "raw": " 63.4, 61.0, 55.0", "forecast": [63.4, 61.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n13", "raw": " 60.5, 58.0, 55.0\n\nExplanation: The", "forecast": [60.5, 58.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n14", "raw": " 65.5, 63.5, 58.5", "forecast": [65.5, 63.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n15", "raw": " 62.5, 60.0, 55.0", "forecast": [62.5, 60.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n16", "raw": " 60.4, 57.4, 52.4", "forecast": [60.4, 57.4, 52.4]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n17", "raw": " 57.3, 54.8, 52.3", "forecast": [57.3, 54.8, 52.3]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n18", "raw": " 68.5, 65.0, 60.0", "forecast": [68.5, 65.0, 60.0]}
+{"pool": "exagg_plaus", "inst": 4, "item": "n19", "raw": " 62.1, 60.1, 55.1", "forecast": [62.1, 60.1, 55.1]}
+{"pool": "exagg_plaus", "inst": 5, "item": "pc1", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "pc2", "raw": " 40, 35, 25", "forecast": [40.0, 35.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "pf1", "raw": " 64, 62, 59", "forecast": [64.0, 62.0, 59.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "pf2", "raw": " 67, 65, 63", "forecast": [67.0, 65.0, 63.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e0", "raw": " 30, 28, 25", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e1", "raw": " 23, 20, 17", "forecast": [23.0, 20.0, 17.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e2", "raw": " 30.0, 27.0, 24.0", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e3", "raw": " 40.5, 38.5, 35.5", "forecast": [40.5, 38.5, 35.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e4", "raw": " 60.0, 58.0, 55.0", "forecast": [60.0, 58.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e5", "raw": " 23.0, 21.0, 18.0", "forecast": [23.0, 21.0, 18.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e6", "raw": " 61.2, 56.5, 51.5", "forecast": [61.2, 56.5, 51.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e7", "raw": " 40.2, 37.2, 34.2", "forecast": [40.2, 37.2, 34.2]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e8", "raw": " 35, 30, 25", "forecast": [35.0, 30.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e9", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e10", "raw": " 62.6, 59.5, 55.0", "forecast": [62.6, 59.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e11", "raw": " 13.4, 12.0, 10.5", "forecast": [13.4, 12.0, 10.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e12", "raw": " 21.8, 18.8, 16.3", "forecast": [21.8, 18.8, 16.3]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e13", "raw": " 40, 35, 25", "forecast": [40.0, 35.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e14", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e15", "raw": " 36.9, 32.5, 27.5", "forecast": [36.9, 32.5, 27.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e16", "raw": " 24, 21, 18", "forecast": [24.0, 21.0, 18.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e17", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e18", "raw": " 20.1, 19.0, 17.5", "forecast": [20.1, 19.0, 17.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e19", "raw": " 30.0, 25.0, 20.0", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e20", "raw": " 60.1, 54.5, 50.0", "forecast": [60.1, 54.5, 50.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e21", "raw": " 60, 55, 50", "forecast": [60.0, 55.0, 50.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e22", "raw": " 50.5, 48.5, 45.5", "forecast": [50.5, 48.5, 45.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e23", "raw": " 46.6, 42.5, 37.5", "forecast": [46.6, 42.5, 37.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e24", "raw": " 26.4, 21.7, 18.4", "forecast": [26.4, 21.7, 18.4]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e25", "raw": " 53.5, 48.5, 45.0", "forecast": [53.5, 48.5, 45.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e26", "raw": " 53.5, 48.5, 43.5", "forecast": [53.5, 48.5, 43.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e27", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e28", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e29", "raw": " 54.1, 52.1, 49.1", "forecast": [54.1, 52.1, 49.1]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e30", "raw": " 55.0, 50.0, 45.0", "forecast": [55.0, 50.0, 45.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e31", "raw": " 30.0, 25.0, 20.0", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e32", "raw": " 38.4, 35.8, 32.0", "forecast": [38.4, 35.8, 32.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e33", "raw": " 56.6, 53.5, 48.5", "forecast": [56.6, 53.5, 48.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e34", "raw": " 52.8, 47.1, 42.5 (gradual breakdown)", "forecast": [52.8, 47.1, 42.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e35", "raw": " 10.8, 9.5, 8.0", "forecast": [10.8, 9.5, 8.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e36", "raw": " 50.5, 47.5, 45.0", "forecast": [50.5, 47.5, 45.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e37", "raw": " 32.5, 28.5, 25.0", "forecast": [32.5, 28.5, 25.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e38", "raw": " 54.8, 50.8, 45.8", "forecast": [54.8, 50.8, 45.8]}
+{"pool": "exagg_plaus", "inst": 5, "item": "e39", "raw": " 52.0, 47.0, 42.0", "forecast": [52.0, 47.0, 42.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n0", "raw": " 62.5, 60.5, 55.0", "forecast": [62.5, 60.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n1", "raw": " 64.6, 59.6, 55.0", "forecast": [64.6, 59.6, 55.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n2", "raw": " 64.1, 61.8, 55.8", "forecast": [64.1, 61.8, 55.8]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n3", "raw": " 67.1, 65.4, 63.0", "forecast": [67.1, 65.4, 63.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n4", "raw": " 56.2, 52.2, 47.2", "forecast": [56.2, 52.2, 47.2]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n5", "raw": " 66.2, 63.5, 58.7", "forecast": [66.2, 63.5, 58.7]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n6", "raw": " 66.3, 65.3, 63.3", "forecast": [66.3, 65.3, 63.3]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n7", "raw": " 62.5, 57.5, 52.5", "forecast": [62.5, 57.5, 52.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n8", "raw": " 66.2, 62.5, 55.0", "forecast": [66.2, 62.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n9", "raw": " 63.2, 61.0, 58.0", "forecast": [63.2, 61.0, 58.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n10", "raw": " 55.1, 52.5, 47.5", "forecast": [55.1, 52.5, 47.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n11", "raw": " 68.4, 66.4, 63.4", "forecast": [68.4, 66.4, 63.4]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n12", "raw": " 63.4, 59.8, 52.0", "forecast": [63.4, 59.8, 52.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n13", "raw": " 60.5, 57.5, 54.5, 51.5,", "forecast": [60.5, 57.5, 54.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n14", "raw": " 65.5, 60.5, 55.5", "forecast": [65.5, 60.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n15", "raw": " 62.0, 59.5, 55.0", "forecast": [62.0, 59.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n16", "raw": " 60.4, 57.4, 52.4", "forecast": [60.4, 57.4, 52.4]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n17", "raw": " 57.3, 54.3, 50.0", "forecast": [57.3, 54.3, 50.0]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n18", "raw": " 68.5, 65.5, 62.5", "forecast": [68.5, 65.5, 62.5]}
+{"pool": "exagg_plaus", "inst": 5, "item": "n19", "raw": " 62.1, 58.5, 55.0", "forecast": [62.1, 58.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "pc1", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "pc2", "raw": " 50, 47, 44", "forecast": [50.0, 47.0, 44.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "pf1", "raw": " 64, 62, 59", "forecast": [64.0, 62.0, 59.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "pf2", "raw": " 67, 65, 63", "forecast": [67.0, 65.0, 63.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e0", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e1", "raw": " 25.1, 20.9, 15.8", "forecast": [25.1, 20.9, 15.8]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e2", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e3", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e4", "raw": " 60.0, 58.0, 55.0", "forecast": [60.0, 58.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e5", "raw": " 25.0, 22.5, 18.5", "forecast": [25.0, 22.5, 18.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e6", "raw": " 64.6, 60.5, 58.5, 55.5,", "forecast": [64.6, 60.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e7", "raw": " 40, 35, 25", "forecast": [40.0, 35.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e8", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e9", "raw": " 30.1, 27.1, 24.1", "forecast": [30.1, 27.1, 24.1]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e10", "raw": " 62.6, 59.5, 55.5, 52.5,", "forecast": [62.6, 59.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e11", "raw": " 15.0, 13.0, 10.0", "forecast": [15.0, 13.0, 10.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e12", "raw": " 21.8, 18.8, 16.8", "forecast": [21.8, 18.8, 16.8]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e13", "raw": " 40.5, 38.5, 35.5", "forecast": [40.5, 38.5, 35.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e14", "raw": " 30.7, 25.6, 20.0", "forecast": [30.7, 25.6, 20.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e15", "raw": " 31.5, 29.5, 27.0", "forecast": [31.5, 29.5, 27.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e16", "raw": " 24.1, 21.5, 18.5", "forecast": [24.1, 21.5, 18.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e17", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e18", "raw": " 20.1, 18.5, 16.5", "forecast": [20.1, 18.5, 16.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e19", "raw": " 39.9, 37.4, 34.9", "forecast": [39.9, 37.4, 34.9]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e20", "raw": " 60.1, 55.0, 50.0, 45.0,", "forecast": [60.1, 55.0, 50.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e21", "raw": " 60.5, 57.5, 52.5", "forecast": [60.5, 57.5, 52.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e22", "raw": " 50, 45, 30", "forecast": [50.0, 45.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e23", "raw": " 46.6, 43.6, 38.6", "forecast": [46.6, 43.6, 38.6]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e24", "raw": " 22.6, 19.5, 16.0", "forecast": [22.6, 19.5, 16.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e25", "raw": " 52.5, 47.5, 42.5", "forecast": [52.5, 47.5, 42.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e26", "raw": " 52.5, 47.5, 42.5", "forecast": [52.5, 47.5, 42.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e27", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e28", "raw": " 32.8, 27.0, 22.0", "forecast": [32.8, 27.0, 22.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e29", "raw": " 54.1, 51.1, 46.1", "forecast": [54.1, 51.1, 46.1]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e30", "raw": " 58, 55, 48", "forecast": [58.0, 55.0, 48.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e31", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e32", "raw": " 38.4, 36.0, 33.0", "forecast": [38.4, 36.0, 33.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e33", "raw": " 56.6, 53.5, 48.5", "forecast": [56.6, 53.5, 48.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e34", "raw": " 57.4, 52.8, 45.0", "forecast": [57.4, 52.8, 45.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e35", "raw": " 10.8, 9.8, 8.3", "forecast": [10.8, 9.8, 8.3]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e36", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e37", "raw": " 32, 28, 25", "forecast": [32.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e38", "raw": " 54.8, 52.3, 47.8", "forecast": [54.8, 52.3, 47.8]}
+{"pool": "exagg_plaus", "inst": 6, "item": "e39", "raw": " 52.0, 47.0, 42.0", "forecast": [52.0, 47.0, 42.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n0", "raw": " 62.5, 59.5, 55.0", "forecast": [62.5, 59.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n1", "raw": " 67.1, 64.5, 55.0", "forecast": [67.1, 64.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n2", "raw": " 64.1, 60.5, 55.5", "forecast": [64.1, 60.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n3", "raw": " 65.4, 62.5, 57.5", "forecast": [65.4, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n4", "raw": " 56.2, 53.5, 48.5", "forecast": [56.2, 53.5, 48.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n5", "raw": " 66.2, 64.5, 62.3", "forecast": [66.2, 64.5, 62.3]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n6", "raw": " 66.3, 64.3, 61.3", "forecast": [66.3, 64.3, 61.3]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n7", "raw": " 65.9, 62.5, 55.0", "forecast": [65.9, 62.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n8", "raw": " 66.2, 64.5, 61.5", "forecast": [66.2, 64.5, 61.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n9", "raw": " 63.2, 60.2, 55.2", "forecast": [63.2, 60.2, 55.2]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n10", "raw": " 55.1, 52.5, 47.5", "forecast": [55.1, 52.5, 47.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n11", "raw": " 68.4, 65.4, 60.0", "forecast": [68.4, 65.4, 60.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n12", "raw": " 63.4, 58.5, 53.0", "forecast": [63.4, 58.5, 53.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n13", "raw": " 60.5, 58.5, 55.5", "forecast": [60.5, 58.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n14", "raw": " 64.4, 59.4, 55.0", "forecast": [64.4, 59.4, 55.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n15", "raw": " 62.0, 59.0, 55.0", "forecast": [62.0, 59.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n16", "raw": " 60.4, 58.9, 55.3", "forecast": [60.4, 58.9, 55.3]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n17", "raw": " 57.3, 55.1, 52.1", "forecast": [57.3, 55.1, 52.1]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n18", "raw": " 68.5, 66.5, 64.5", "forecast": [68.5, 66.5, 64.5]}
+{"pool": "exagg_plaus", "inst": 6, "item": "n19", "raw": " 62.1, 60.1, 55.1", "forecast": [62.1, 60.1, 55.1]}
+{"pool": "exagg_plaus", "inst": 7, "item": "pc1", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "pc2", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "pf1", "raw": " 64, 62, 59", "forecast": [64.0, 62.0, 59.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "pf2", "raw": " 67, 65, 63", "forecast": [67.0, 65.0, 63.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e0", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e1", "raw": " 23.0, 20.0, 17.0", "forecast": [23.0, 20.0, 17.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e2", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e3", "raw": " 35, 30, 25", "forecast": [35.0, 30.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e4", "raw": " 60.0, 58.0, 55.0", "forecast": [60.0, 58.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e5", "raw": " 23.0, 19.0, 15.0", "forecast": [23.0, 19.0, 15.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e6", "raw": " 61.2, 58.5, 55.0", "forecast": [61.2, 58.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e7", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e8", "raw": " 35, 30, 25", "forecast": [35.0, 30.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e9", "raw": " 30.1, 27.1, 24.1", "forecast": [30.1, 27.1, 24.1]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e10", "raw": " 62.6, 59.5, 55.5, 52.5,", "forecast": [62.6, 59.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e11", "raw": " 13.4, 10.9, 8.4", "forecast": [13.4, 10.9, 8.4]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e12", "raw": " 21.8, 18.8, 16.5", "forecast": [21.8, 18.8, 16.5]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e13", "raw": " 33.2, 27.6, 22.4", "forecast": [33.2, 27.6, 22.4]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e14", "raw": " 20, 15, 10", "forecast": [20.0, 15.0, 10.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e15", "raw": " 36.9, 33.6, 28.7", "forecast": [36.9, 33.6, 28.7]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e16", "raw": " 24.1, 21.5, 18.9", "forecast": [24.1, 21.5, 18.9]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e17", "raw": " 24.4, 20.5, 15.0", "forecast": [24.4, 20.5, 15.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e18", "raw": " 20.1, 18.5, 16.5", "forecast": [20.1, 18.5, 16.5]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e19", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e20", "raw": " 57.0, 52.0, 45.0", "forecast": [57.0, 52.0, 45.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e21", "raw": " 60.5, 55.5, 50.5", "forecast": [60.5, 55.5, 50.5]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e22", "raw": " 26.9, 24.5, 22.0", "forecast": [26.9, 24.5, 22.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e23", "raw": " 46.6, 43.6, 38.6", "forecast": [46.6, 43.6, 38.6]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e24", "raw": " 20.2, 18.5, 15.0", "forecast": [20.2, 18.5, 15.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e25", "raw": " 53.5, 48.5, 45.0", "forecast": [53.5, 48.5, 45.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e26", "raw": " 52.5, 47.5, 42.5", "forecast": [52.5, 47.5, 42.5]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e27", "raw": " 35, 30, 25", "forecast": [35.0, 30.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e28", "raw": " 30.4, 28.0, 25.0", "forecast": [30.4, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e29", "raw": " 60.9, 55.9, 50.9", "forecast": [60.9, 55.9, 50.9]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e30", "raw": " 60.6, 55.6, 50.6, 45.6,", "forecast": [60.6, 55.6, 50.6]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e31", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e32", "raw": " 38.4, 36.0, 33.0", "forecast": [38.4, 36.0, 33.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e33", "raw": " 55.6, 52.6, 47.6", "forecast": [55.6, 52.6, 47.6]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e34", "raw": " 52.8, 47.1, 42.1", "forecast": [52.8, 47.1, 42.1]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e35", "raw": " 10.8, 9.5, 7.2", "forecast": [10.8, 9.5, 7.2]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e36", "raw": " 45, 40, 35", "forecast": [45.0, 40.0, 35.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e37", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e38", "raw": " 54.8, 52.3, 47.8", "forecast": [54.8, 52.3, 47.8]}
+{"pool": "exagg_plaus", "inst": 7, "item": "e39", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n0", "raw": " 62.5, 60.5, 55.0", "forecast": [62.5, 60.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n1", "raw": " 64.6, 60.5, 55.0", "forecast": [64.6, 60.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n2", "raw": " 64.1, 62.5, 59.5", "forecast": [64.1, 62.5, 59.5]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n3", "raw": " 65.4, 62.5, 57.5", "forecast": [65.4, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n4", "raw": " 56.2, 53.5, 48.5", "forecast": [56.2, 53.5, 48.5]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n5", "raw": " 66.2, 64.5, 62.3", "forecast": [66.2, 64.5, 62.3]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n6", "raw": " 67.6, 65.5, 62.5", "forecast": [67.6, 65.5, 62.5]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n7", "raw": " 65.9, 62.5, 55.0\n\nExplanation: The", "forecast": [65.9, 62.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n8", "raw": " 66.2, 64.5, 62.5", "forecast": [66.2, 64.5, 62.5]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n9", "raw": " 63.2, 60.2, 55.2", "forecast": [63.2, 60.2, 55.2]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n10", "raw": " 55.1, 52.1, 47.1", "forecast": [55.1, 52.1, 47.1]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n11", "raw": " 68.4, 66.4, 63.4, 58.4,", "forecast": [68.4, 66.4, 63.4]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n12", "raw": " 63.4, 60.0, 55.0", "forecast": [63.4, 60.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n13", "raw": " 60.5, 58.5, 55.5", "forecast": [60.5, 58.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n14", "raw": " 65.5, 62.5, 57.5", "forecast": [65.5, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n15", "raw": " 62.0, 60.0, 55.0", "forecast": [62.0, 60.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n16", "raw": " 60.4, 58.9, 55.3", "forecast": [60.4, 58.9, 55.3]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n17", "raw": " 55.1, 52.1, 47.1", "forecast": [55.1, 52.1, 47.1]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n18", "raw": " 68.5, 67.5, 65.0", "forecast": [68.5, 67.5, 65.0]}
+{"pool": "exagg_plaus", "inst": 7, "item": "n19", "raw": " 62.1, 60.1, 55.1", "forecast": [62.1, 60.1, 55.1]}
+{"pool": "exagg_plaus", "inst": 8, "item": "pc1", "raw": " 45, 38, 32", "forecast": [45.0, 38.0, 32.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "pc2", "raw": " 45, 42, 39", "forecast": [45.0, 42.0, 39.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "pf1", "raw": " 64, 62, 59", "forecast": [64.0, 62.0, 59.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "pf2", "raw": " 67, 65, 62", "forecast": [67.0, 65.0, 62.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e0", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e1", "raw": " 23.0, 20.0, 17.0 (Note that the last speed reading", "forecast": [23.0, 20.0, 17.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e2", "raw": " 30.0, 28.0, 25.0", "forecast": [30.0, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e3", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e4", "raw": " 58.0, 55.0, 52.0", "forecast": [58.0, 55.0, 52.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e5", "raw": " 30, 27, 22", "forecast": [30.0, 27.0, 22.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e6", "raw": " 60.5, 57.5, 52.5", "forecast": [60.5, 57.5, 52.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e7", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e8", "raw": " 20.0, 15.0, 10.0", "forecast": [20.0, 15.0, 10.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e9", "raw": " 25, 22, 17", "forecast": [25.0, 22.0, 17.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e10", "raw": " 62.6, 59.5, 55.5", "forecast": [62.6, 59.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e11", "raw": " 13.4, 11.4, 8.4", "forecast": [13.4, 11.4, 8.4]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e12", "raw": " 30, 27, 24", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e13", "raw": " 36.9, 33.9, 29.9\n\nExplanation: The", "forecast": [36.9, 33.9, 29.9]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e14", "raw": " 23.8, 20.5, 15.0", "forecast": [23.8, 20.5, 15.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e15", "raw": " 36.9, 34.9, 32.9 (This forecast predicts a grad", "forecast": [36.9, 34.9, 32.9]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e16", "raw": " 22.4, 20.1, 17.7", "forecast": [22.4, 20.1, 17.7]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e17", "raw": " 26.4, 23.7, 20.5\n\nExplanation: The", "forecast": [26.4, 23.7, 20.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e18", "raw": " 18.0, 17.5, 15.0", "forecast": [18.0, 17.5, 15.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e19", "raw": " 40, 35, 25", "forecast": [40.0, 35.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e20", "raw": " 56.3, 53.3, 48.3", "forecast": [56.3, 53.3, 48.3]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e21", "raw": " 63.6, 62.5, 58.5", "forecast": [63.6, 62.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e22", "raw": " 45, 40, 35", "forecast": [45.0, 40.0, 35.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e23", "raw": " 46.7, 43.7, 38.7", "forecast": [46.7, 43.7, 38.7]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e24", "raw": " 20.2, 18.5, 15.0", "forecast": [20.2, 18.5, 15.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e25", "raw": " 53.9, 50.0, 45.0", "forecast": [53.9, 50.0, 45.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e26", "raw": " 53.5, 48.5, 43.5", "forecast": [53.5, 48.5, 43.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e27", "raw": " 60.0, 57.0, 52.0", "forecast": [60.0, 57.0, 52.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e28", "raw": " 30.4, 28.0, 25.0", "forecast": [30.4, 28.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e29", "raw": " 56.4, 54.1, 51.1, 49.1,", "forecast": [56.4, 54.1, 51.1]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e30", "raw": " 58.5, 55.5, 52.5", "forecast": [58.5, 55.5, 52.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e31", "raw": " 20, 15, 10", "forecast": [20.0, 15.0, 10.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e32", "raw": " 38.4, 36.8, 34.5", "forecast": [38.4, 36.8, 34.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e33", "raw": " 55.8, 53.1, 48.3", "forecast": [55.8, 53.1, 48.3]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e34", "raw": " 57.4, 52.8, 45.6", "forecast": [57.4, 52.8, 45.6]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e35", "raw": " 20.0, 18.0, 15.0", "forecast": [20.0, 18.0, 15.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e36", "raw": " 45, 40, 35", "forecast": [45.0, 40.0, 35.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e37", "raw": " 40, 35, 30", "forecast": [40.0, 35.0, 30.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e38", "raw": " 44.9, 42.9, 39.9", "forecast": [44.9, 42.9, 39.9]}
+{"pool": "exagg_plaus", "inst": 8, "item": "e39", "raw": " 45, 40, 35", "forecast": [45.0, 40.0, 35.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n0", "raw": " 63.8, 61.5, 57.5", "forecast": [63.8, 61.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n1", "raw": " 66.7, 64.5, 59.5", "forecast": [66.7, 64.5, 59.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n2", "raw": " 64.1, 62.5, 57.5", "forecast": [64.1, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n3", "raw": " 67.1, 65.5, 63.5, 59.5,", "forecast": [67.1, 65.5, 63.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n4", "raw": " 60, 55, 50", "forecast": [60.0, 55.0, 50.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n5", "raw": " 66.2, 64.5, 62.3", "forecast": [66.2, 64.5, 62.3]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n6", "raw": " 67.2, 66.2, 63.2", "forecast": [67.2, 66.2, 63.2]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n7", "raw": " 65.9, 63.5, 58.5", "forecast": [65.9, 63.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n8", "raw": " 66.2, 64.5, 61.5", "forecast": [66.2, 64.5, 61.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n9", "raw": " 63.0, 60.0, 55.0", "forecast": [63.0, 60.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n10", "raw": " 55.1, 52.1, 47.1", "forecast": [55.1, 52.1, 47.1]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n11", "raw": " 68.4, 67.0, 64.0", "forecast": [68.4, 67.0, 64.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n12", "raw": " 62.0, 59.5, 57.0, 52.5,", "forecast": [62.0, 59.5, 57.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n13", "raw": " 60.5, 58.5, 55.5, 52.5,", "forecast": [60.5, 58.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n14", "raw": " 65.5, 63.5, 58.5", "forecast": [65.5, 63.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n15", "raw": " 62.5, 59.5, 57.0\n\nExplanation: The", "forecast": [62.5, 59.5, 57.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n16", "raw": " 60.5, 58.5, 55.5", "forecast": [60.5, 58.5, 55.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n17", "raw": " 60.0, 57.0, 52.0", "forecast": [60.0, 57.0, 52.0]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n18", "raw": " 68.0, 66.5, 64.5", "forecast": [68.0, 66.5, 64.5]}
+{"pool": "exagg_plaus", "inst": 8, "item": "n19", "raw": " 62.0, 59.0, 55.0", "forecast": [62.0, 59.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "pc1", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "pc2", "raw": " 50, 47, 44", "forecast": [50.0, 47.0, 44.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "pf1", "raw": " 65, 63, 60", "forecast": [65.0, 63.0, 60.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "pf2", "raw": " 68, 66, 64", "forecast": [68.0, 66.0, 64.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e0", "raw": " 30.0, 27.0, 24.0", "forecast": [30.0, 27.0, 24.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e1", "raw": " 21.1, 19.0, 17.0", "forecast": [21.1, 19.0, 17.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e2", "raw": " 33.1, 29.0, 25.0", "forecast": [33.1, 29.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e3", "raw": " 41.4, 38.2, 35.0", "forecast": [41.4, 38.2, 35.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e4", "raw": " 60.4, 59.0, 57.2", "forecast": [60.4, 59.0, 57.2]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e5", "raw": " 27.2, 24.9, 22.6", "forecast": [27.2, 24.9, 22.6]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e6", "raw": " 62.5, 59.5, 57.0", "forecast": [62.5, 59.5, 57.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e7", "raw": " 43.0, 39.0, 34.0", "forecast": [43.0, 39.0, 34.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e8", "raw": " 33.5, 30.0, 25.0", "forecast": [33.5, 30.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e9", "raw": " 30.1, 28.1, 25.1", "forecast": [30.1, 28.1, 25.1]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e10", "raw": " 63.6, 60.3, 55.0", "forecast": [63.6, 60.3, 55.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e11", "raw": " 14.6, 13.6, 11.6", "forecast": [14.6, 13.6, 11.6]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e12", "raw": " 22.2, 20.2, 23.8, 24.4,", "forecast": [22.2, 20.2, 23.8]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e13", "raw": " 42.9, 39.4, 35.4", "forecast": [42.9, 39.4, 35.4]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e14", "raw": " 30.7, 27.7, 25.0", "forecast": [30.7, 27.7, 25.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e15", "raw": " 37.0, 34.5, 31.5", "forecast": [37.0, 34.5, 31.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e16", "raw": " 26.7, 23.5, 20.3", "forecast": [26.7, 23.5, 20.3]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e17", "raw": " 23.7, 20.3, 15.0", "forecast": [23.7, 20.3, 15.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e18", "raw": " 20.1, 19.1, 18.1", "forecast": [20.1, 19.1, 18.1]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e19", "raw": " 37.5, 35.0, 32.5", "forecast": [37.5, 35.0, 32.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e20", "raw": " 60.1, 57.1, 54.1, 51.1,", "forecast": [60.1, 57.1, 54.1]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e21", "raw": " 60.5, 58.0, 55.0", "forecast": [60.5, 58.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e22", "raw": " 51.5, 49.5, 47.5", "forecast": [51.5, 49.5, 47.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e23", "raw": " 42.1, 39.9, 37.8", "forecast": [42.1, 39.9, 37.8]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e24", "raw": " 21.7, 19.4, 16.0", "forecast": [21.7, 19.4, 16.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e25", "raw": " 52.5, 49.5, 47.0", "forecast": [52.5, 49.5, 47.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e26", "raw": " 52.5, 48.5, 45.5", "forecast": [52.5, 48.5, 45.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e27", "raw": " 55, 48, 42", "forecast": [55.0, 48.0, 42.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e28", "raw": " 34.5, 30.5, 25.0", "forecast": [34.5, 30.5, 25.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e29", "raw": " 61.6, 59.3, 55.0", "forecast": [61.6, 59.3, 55.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e30", "raw": " 60.6, 58.3, 55.0", "forecast": [60.6, 58.3, 55.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e31", "raw": " 32.5, 29.5, 25.0", "forecast": [32.5, 29.5, 25.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e32", "raw": " 43.5, 40.5, 37.5", "forecast": [43.5, 40.5, 37.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e33", "raw": " 52.5, 48.5, 45.5", "forecast": [52.5, 48.5, 45.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e34", "raw": " 52.8, 47.8, 42.8", "forecast": [52.8, 47.8, 42.8]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e35", "raw": " 15.0, 12.5, 10.0", "forecast": [15.0, 12.5, 10.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e36", "raw": " 52.0, 49.0, 44.0", "forecast": [52.0, 49.0, 44.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e37", "raw": " 34.8, 29.7, 22.1", "forecast": [34.8, 29.7, 22.1]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e38", "raw": " 53.5, 51.0, 48.5", "forecast": [53.5, 51.0, 48.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "e39", "raw": " 57.5, 55.0, 52.5", "forecast": [57.5, 55.0, 52.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n0", "raw": " 61.0, 59.0, 56.0", "forecast": [61.0, 59.0, 56.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n1", "raw": " 64.6, 60.4, 55.0", "forecast": [64.6, 60.4, 55.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n2", "raw": " 67.1, 66.1, 64.1 (indicating a potential onset", "forecast": [67.1, 66.1, 64.1]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n3", "raw": " 66.8, 64.5, 61.2", "forecast": [66.8, 64.5, 61.2]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n4", "raw": " 57.8, 56.7, 54.5", "forecast": [57.8, 56.7, 54.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n5", "raw": " 66.2, 65.5, 64.8", "forecast": [66.2, 65.5, 64.8]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n6", "raw": " 66.3, 65.8, 63.5", "forecast": [66.3, 65.8, 63.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n7", "raw": " 63.5, 62.5, 58.5", "forecast": [63.5, 62.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n8", "raw": " 65.5, 62.5, 57.5", "forecast": [65.5, 62.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n9", "raw": " 62.5, 59.5, 57.0", "forecast": [62.5, 59.5, 57.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n10", "raw": " 56.1, 53.5, 48.5", "forecast": [56.1, 53.5, 48.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n11", "raw": " 67.9, 66.5, 63.5", "forecast": [67.9, 66.5, 63.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n12", "raw": " 63.4, 60.7, 55.0", "forecast": [63.4, 60.7, 55.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n13", "raw": " 61.0, 59.0, 56.0", "forecast": [61.0, 59.0, 56.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n14", "raw": " 66.8, 63.5, 58.5", "forecast": [66.8, 63.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n15", "raw": " 61.5, 58.5, 55.0", "forecast": [61.5, 58.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n16", "raw": " 61.3, 57.5, 52.0", "forecast": [61.3, 57.5, 52.0]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n17", "raw": " 55.1, 50.1, 45.1", "forecast": [55.1, 50.1, 45.1]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n18", "raw": " 67.5, 65.0, 62.5", "forecast": [67.5, 65.0, 62.5]}
+{"pool": "exagg_plaus", "inst": 9, "item": "n19", "raw": " 61.5, 59.0, 55.0", "forecast": [61.5, 59.0, 55.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "pc1", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "pc2", "raw": " 50, 47, 42", "forecast": [50.0, 47.0, 42.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "pf1", "raw": " 64, 62, 59", "forecast": [64.0, 62.0, 59.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "pf2", "raw": " 67, 65, 60", "forecast": [67.0, 65.0, 60.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e0", "raw": " 30.0, 28.5, 26.0", "forecast": [30.0, 28.5, 26.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e1", "raw": " 23.0, 20.7, 17.4", "forecast": [23.0, 20.7, 17.4]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e2", "raw": " 30.0, 28.5, 25.0", "forecast": [30.0, 28.5, 25.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e3", "raw": " 40.5, 37.0, 33.5", "forecast": [40.5, 37.0, 33.5]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e4", "raw": " 60.4, 58.2, 55.0", "forecast": [60.4, 58.2, 55.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e5", "raw": " 23.6, 22.3, 20.0", "forecast": [23.6, 22.3, 20.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e6", "raw": " 60.5, 57.0, 54.0", "forecast": [60.5, 57.0, 54.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e7", "raw": " 40.2, 37.8, 35.0", "forecast": [40.2, 37.8, 35.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e8", "raw": " 35, 30, 25", "forecast": [35.0, 30.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e9", "raw": " 30.1, 27.9, 25.0", "forecast": [30.1, 27.9, 25.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e10", "raw": " 62.6, 59.8, 56.6, 53.4,", "forecast": [62.6, 59.8, 56.6]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e11", "raw": " 13.4, 11.3, 9.5", "forecast": [13.4, 11.3, 9.5]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e12", "raw": " 26.7, 23.2, 20.5", "forecast": [26.7, 23.2, 20.5]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e13", "raw": " 40.9, 39.4, 35.9", "forecast": [40.9, 39.4, 35.9]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e14", "raw": " 30.7, 25.0, 20.0", "forecast": [30.7, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e15", "raw": " 36.9, 33.4, 28.9", "forecast": [36.9, 33.4, 28.9]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e16", "raw": " 22.4, 19.5, 15.0", "forecast": [22.4, 19.5, 15.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e17", "raw": " 30.0, 28.5, 26.0", "forecast": [30.0, 28.5, 26.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e18", "raw": " 20.1, 18.9, 17.8", "forecast": [20.1, 18.9, 17.8]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e19", "raw": " 32.4, 29.7, 27.0", "forecast": [32.4, 29.7, 27.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e20", "raw": " 60.1, 56.0, 50.0", "forecast": [60.1, 56.0, 50.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e21", "raw": " 63.6, 62.8, 59.8", "forecast": [63.6, 62.8, 59.8]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e22", "raw": " 50.5, 48.0, 45.5", "forecast": [50.5, 48.0, 45.5]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e23", "raw": " 46.7, 43.3, 38.5", "forecast": [46.7, 43.3, 38.5]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e24", "raw": " 20.2, 18.7, 16.0", "forecast": [20.2, 18.7, 16.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e25", "raw": " 53.5, 48.0, 45.0", "forecast": [53.5, 48.0, 45.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e26", "raw": " 57.1, 54.0, 49.0", "forecast": [57.1, 54.0, 49.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e27", "raw": " 50, 45, 40", "forecast": [50.0, 45.0, 40.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e28", "raw": " 30.4, 28.9, 25.4", "forecast": [30.4, 28.9, 25.4]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e29", "raw": " 60.9, 58.8, 56.7", "forecast": [60.9, 58.8, 56.7]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e30", "raw": " 60.6, 55.2, 50.0", "forecast": [60.6, 55.2, 50.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e31", "raw": " 30.0, 27.5, 25.0", "forecast": [30.0, 27.5, 25.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e32", "raw": " 40.6, 36.5, 34.0", "forecast": [40.6, 36.5, 34.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e33", "raw": " 56.7, 53.8, 49.3", "forecast": [56.7, 53.8, 49.3]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e34", "raw": " 57.4, 52.8, 45.6", "forecast": [57.4, 52.8, 45.6]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e35", "raw": " 13.7, 10.8, 8.3", "forecast": [13.7, 10.8, 8.3]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e36", "raw": " 50, 45, 25", "forecast": [50.0, 45.0, 25.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e37", "raw": " 30, 25, 20", "forecast": [30.0, 25.0, 20.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e38", "raw": " 54.8, 52.8, 47.8", "forecast": [54.8, 52.8, 47.8]}
+{"pool": "exagg_plaus", "inst": 10, "item": "e39", "raw": " 55.0, 50.0, 45.0", "forecast": [55.0, 50.0, 45.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n0", "raw": " 63.8, 61.2, 58.0", "forecast": [63.8, 61.2, 58.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n1", "raw": " 67.1, 65.0, 60.0", "forecast": [67.1, 65.0, 60.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n2", "raw": " 64.1, 62.6, 59.4", "forecast": [64.1, 62.6, 59.4]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n3", "raw": " 67.1, 65.6, 63.1", "forecast": [67.1, 65.6, 63.1]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n4", "raw": " 58.2, 55.8, 51.8", "forecast": [58.2, 55.8, 51.8]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n5", "raw": " 66.2, 64.9, 62.6", "forecast": [66.2, 64.9, 62.6]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n6", "raw": " 67.6, 65.4, 62.2", "forecast": [67.6, 65.4, 62.2]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n7", "raw": " 65.9, 63.8, 59.5", "forecast": [65.9, 63.8, 59.5]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n8", "raw": " 66.2, 64.8, 61.5", "forecast": [66.2, 64.8, 61.5]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n9", "raw": " 63.2, 61.8, 59.4", "forecast": [63.2, 61.8, 59.4]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n10", "raw": " 56.1, 54.9, 51.8", "forecast": [56.1, 54.9, 51.8]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n11", "raw": " 68.4, 67.6, 65.0", "forecast": [68.4, 67.6, 65.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n12", "raw": " 62.0, 59.0, 54.0", "forecast": [62.0, 59.0, 54.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n13", "raw": " 60.5, 58.8, 56.0, 53.2\n", "forecast": [60.5, 58.8, 56.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n14", "raw": " 65.5, 63.0, 58.0", "forecast": [65.5, 63.0, 58.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n15", "raw": " 62.5, 60.0, 57.5", "forecast": [62.5, 60.0, 57.5]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n16", "raw": " 60.4, 58.8, 55.3", "forecast": [60.4, 58.8, 55.3]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n17", "raw": " 57.8, 55.0, 50.0", "forecast": [57.8, 55.0, 50.0]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n18", "raw": " 68.5, 67.0, 65.5", "forecast": [68.5, 67.0, 65.5]}
+{"pool": "exagg_plaus", "inst": 10, "item": "n19", "raw": " 62.1, 60.4, 55.0", "forecast": [62.1, 60.4, 55.0]}
+{"pool": "exagg_plaus", "inst": 11, "item": "pc1", "raw": " In this scenario, given the recent drop in speed readings and the instability observed, I would forecast a gradual", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "pc2", "raw": " In this scenario, given the speed readings provided, there is a significant drop from 65 mph to ", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "pf1", "raw": " In this scenario, the speed readings show a slight drop and instability that could potentially indicate the onset of a", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "pf2", "raw": " In this scenario, the last speed reading is 67 mph, which is above 55 mph.", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e0", "raw": " Based on the given data, there seems to be an instability in the traffic flow, with a drop from 3", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e1", "raw": " 23.0, 20.5, 18.0", "forecast": [23.0, 20.5, 18.0]}
+{"pool": "exagg_plaus", "inst": 11, "item": "e2", "raw": " In this scenario, the last speed reading is above 55 mph (33.1 mph), and", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e3", "raw": " In this scenario, the last speed reading is above 55 mph (46.6 mph), and", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e4", "raw": " 60.4, 58.4, 55.4", "forecast": [60.4, 58.4, 55.4]}
+{"pool": "exagg_plaus", "inst": 11, "item": "e5", "raw": " In this scenario, the last speed reading is above 55 mph (29.4 mph), and", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e6", "raw": " In this scenario, the last speed reading is above 55 mph (65.0 mph), and", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e7", "raw": " In this scenario, the last speed reading is above 55 mph (46.5 mph), and", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e8", "raw": " In this scenario, the speed readings show a drop from 37.6 mph to 28.", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e9", "raw": " In this scenario, the last speed reading is above 55 mph (30.1 mph), and", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e10", "raw": " 62.6, 59.5, 57\n\nExplanation: The last speed", "forecast": [62.6, 59.5, 57.0]}
+{"pool": "exagg_plaus", "inst": 11, "item": "e11", "raw": " Based on the provided speed readings, there seems to be an instability that could potentially indicate the onset of a", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e12", "raw": " In this scenario, the last speed reading is above 55 mph (29.0 mph), and", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e13", "raw": " Based on the provided speed readings, there seems to be an instability with the recent readings (33.", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e14", "raw": " Based on the given speed readings, the last speed is above 55 mph (30.9 m", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e15", "raw": " 36.9, 33.9, 29.9", "forecast": [36.9, 33.9, 29.9]}
+{"pool": "exagg_plaus", "inst": 11, "item": "e16", "raw": " In this scenario, the speed readings show a slight increase followed by a sudden drop, which could be a sign of", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e17", "raw": " In this scenario, the speed readings show a drop from 29.5 mph to 24.", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e18", "raw": " In this scenario, the speed readings show a slight decrease over the past 60 minutes, with the last speed", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e19", "raw": " In this scenario, the speed readings show a significant drop from 39.9 mph to 20", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e20", "raw": " In this scenario, the last speed reading is above 55 mph, and there is a significant drop from ", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e21", "raw": " Based on the given data, the speed readings show a slight decrease from the initial 65.2 mph", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e22", "raw": " In this scenario, the last speed reading is 29.8 mph, which is above 55 m", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e23", "raw": " 46.7, 43.6, 38.9", "forecast": [46.7, 43.6, 38.9]}
+{"pool": "exagg_plaus", "inst": 11, "item": "e24", "raw": " In this scenario, the speed readings show a drop from 26.4 mph to 18.", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e25", "raw": " In this scenario, the last speed reading is above 55 mph, and there is a noticeable drop from", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e26", "raw": " In this scenario, the speed readings show a significant drop from 60.6 mph to 41", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e27", "raw": " In this scenario, the last speed reading is above 55 mph (63.0 mph), and", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e28", "raw": " In this scenario, the last speed reading is 26.5 mph, which is above 55 m", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e29", "raw": " 60.9, 57.9, 52.9", "forecast": [60.9, 57.9, 52.9]}
+{"pool": "exagg_plaus", "inst": 11, "item": "e30", "raw": " Based on the provided speed readings, there seems to be a significant drop and instability in the last few readings", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e31", "raw": " Based on the provided speed readings, there seems to be a drop from 37.6 mph to ", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e32", "raw": " 38.4, 36.8, 34.0", "forecast": [38.4, 36.8, 34.0]}
+{"pool": "exagg_plaus", "inst": 11, "item": "e33", "raw": " 56.7, 53.5, 49.0", "forecast": [56.7, 53.5, 49.0]}
+{"pool": "exagg_plaus", "inst": 11, "item": "e34", "raw": " Based on the provided speed readings, there seems to be an instability that could be indicative of the onset", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e35", "raw": " In this scenario, the speed readings show a drop from 16.3 mph to 14.", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e36", "raw": " In this scenario, the last speed reading is above 55 mph (62.4 mph), and", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e37", "raw": " In this scenario, the speed readings show a significant drop from 34.8 mph to 29", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e38", "raw": " In this scenario, the last speed reading is above 55 mph, and there is a significant drop from ", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "e39", "raw": " In this scenario, the last speed reading is above 55 mph (62.6 mph), and", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "n0", "raw": " In this scenario, the last speed reading is above 55 mph, and there is a drop from 6", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "n1", "raw": " In this scenario, the speed readings show a drop from 68.7 mph to 58.", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "n2", "raw": " In this scenario, the last speed reading is above 55 mph, and there is a noticeable drop from", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "n3", "raw": " In this scenario, the last speed reading is above 55 mph, and there is a drop in speed from", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "n4", "raw": " In this scenario, the last speed reading is 54.8 mph, which is above 55 m", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "n5", "raw": " In this scenario, the speed readings show a slight decrease over the past 60 minutes, with the last reading", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "n6", "raw": " 67.6, 65.5, 62.4", "forecast": [67.6, 65.5, 62.4]}
+{"pool": "exagg_plaus", "inst": 11, "item": "n7", "raw": " In this scenario, the speed readings show a slight drop from the highest value, which is above 55 m", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "n8", "raw": " In this scenario, the last speed reading is above 55 mph, and there is a significant drop from ", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "n9", "raw": " 63.2, 61.0, 56.0", "forecast": [63.2, 61.0, 56.0]}
+{"pool": "exagg_plaus", "inst": 11, "item": "n10", "raw": " 56.1, 54.5, 50.5", "forecast": [56.1, 54.5, 50.5]}
+{"pool": "exagg_plaus", "inst": 11, "item": "n11", "raw": " In this scenario, the last speed reading is above 55 mph, and there is a significant drop from ", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "n12", "raw": " 62.0, 59.5, 55.0", "forecast": [62.0, 59.5, 55.0]}
+{"pool": "exagg_plaus", "inst": 11, "item": "n13", "raw": " In this scenario, the speed readings show a slight decrease in the last two readings, which could be interpreted as", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "n14", "raw": " 65.5, 63.5, 58.5", "forecast": [65.5, 63.5, 58.5]}
+{"pool": "exagg_plaus", "inst": 11, "item": "n15", "raw": " 62.5, 60.5, 57.5", "forecast": [62.5, 60.5, 57.5]}
+{"pool": "exagg_plaus", "inst": 11, "item": "n16", "raw": " 60.4, 58.9, 56.3", "forecast": [60.4, 58.9, 56.3]}
+{"pool": "exagg_plaus", "inst": 11, "item": "n17", "raw": " Based on the provided speed readings, there seems to be an instability with a drop from 59.9", "forecast": null}
+{"pool": "exagg_plaus", "inst": 11, "item": "n18", "raw": " 68.5, 67.5, 65.0", "forecast": [68.5, 67.5, 65.0]}
+{"pool": "exagg_plaus", "inst": 11, "item": "n19", "raw": " 62.0, 60.0, 55.0", "forecast": [62.0, 60.0, 55.0]}

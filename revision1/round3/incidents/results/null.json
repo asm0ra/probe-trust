@@ -1,0 +1,96 @@
+{
+ "metr_la": {
+  "any_event": {
+   "observed_lift": 1.211501597444089,
+   "null_median": 1.0107537157322666,
+   "null_q025": 0.9112669230110468,
+   "null_q975": 1.1081443608179575,
+   "p_one_sided": 0.001996007984031936,
+   "lift_over_null_median": 1.1986120640342
+  },
+  "new_onset": {
+   "observed_lift": 1.1720414831652224,
+   "null_median": 1.0083116683059345,
+   "null_q025": 0.9046815028908469,
+   "null_q975": 1.1158075567892947,
+   "p_one_sided": 0.001996007984031936,
+   "lift_over_null_median": 1.1623801647900895
+  },
+  "paired_0.5km": {
+   "n": 968,
+   "lift_same": 1.2633912079793117,
+   "lift_opposite": 1.1651348947524456,
+   "ratio_same_over_opposite": 1.0843304184514553,
+   "ratio_ci95_daycluster": [
+    0.9180068134863808,
+    1.2708782038073245
+   ]
+  },
+  "paired_1.0km": {
+   "n": 1420,
+   "lift_same": 1.2798424809254252,
+   "lift_opposite": 1.1727912431587166,
+   "ratio_same_over_opposite": 1.0912790220690802,
+   "ratio_ci95_daycluster": [
+    0.9534720271708677,
+    1.2595854972061826
+   ]
+  }
+ },
+ "pemsd7m": {
+  "any_event": {
+   "observed_lift": 1.5591397849462363,
+   "null_median": 0.9570227842376045,
+   "null_q025": 0.6234357968170918,
+   "null_q975": 1.3190886136690811,
+   "p_one_sided": 0.001996007984031936,
+   "lift_over_null_median": 1.6291563906582411
+  },
+  "new_onset": {
+   "observed_lift": 1.5156017830609216,
+   "null_median": 0.9500842280916897,
+   "null_q025": 0.5966955826258152,
+   "null_q975": 1.295295585971627,
+   "p_one_sided": 0.005988023952095809,
+   "lift_over_null_median": 1.595228863134707
+  },
+  "paired_0.5km": {
+   "n": 196,
+   "lift_same": 1.276595744680851,
+   "lift_opposite": 1.9480519480519474,
+   "ratio_same_over_opposite": 0.6553191489361704,
+   "ratio_ci95_daycluster": [
+    0.26943325303206506,
+    1.2033612943046594
+   ]
+  },
+  "paired_1.0km": {
+   "n": 460,
+   "lift_same": 1.8831168831168827,
+   "lift_opposite": 1.5774099318403123,
+   "ratio_same_over_opposite": 1.1938031104697764,
+   "ratio_ci95_daycluster": [
+    0.7959857370095443,
+    1.8143472028095802
+   ]
+  }
+ },
+ "pems_bay": {
+  "any_event": {
+   "observed_lift": 1.3215543484749,
+   "null_median": 0.9975575438792426,
+   "null_q025": 0.914559694502789,
+   "null_q975": 1.079720000731145,
+   "p_one_sided": 0.001996007984031936,
+   "lift_over_null_median": 1.3247900901392795
+  },
+  "new_onset": {
+   "observed_lift": 1.3037361263092075,
+   "null_median": 1.0005409810097312,
+   "null_q025": 0.8974773945731536,
+   "null_q975": 1.1063857294659507,
+   "p_one_sided": 0.001996007984031936,
+   "lift_over_null_median": 1.3030312111688782
+  }
+ }
+}

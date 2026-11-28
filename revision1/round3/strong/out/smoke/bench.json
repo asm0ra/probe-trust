@@ -1,0 +1,46 @@
+{
+ "stgcn|none": {
+  "s_per_run_60_rounds_projected": 9.704580307006836,
+  "parts_3_rounds_s": {
+   "local_s": 4.916015863418579,
+   "repair_s": 2.6464462280273438e-05,
+   "root_s": 1.5544695854187012,
+   "server_s": 0.25447821617126465,
+   "total_s": 6.793206214904785
+  },
+  "peak_mem_gb": 3.1799552
+ },
+ "stgcn|con": {
+  "s_per_run_60_rounds_projected": 13.062721661158971,
+  "parts_3_rounds_s": {
+   "local_s": 4.917214632034302,
+   "repair_s": 2.3237111568450928,
+   "root_s": 1.5773239135742188,
+   "server_s": 0.25555920600891113,
+   "total_s": 9.14390516281128
+  },
+  "peak_mem_gb": 3.207596544
+ },
+ "gwn_local|none": {
+  "s_per_run_60_rounds_projected": 23.943640845162527,
+  "parts_3_rounds_s": {
+   "local_s": 11.048317432403564,
+   "repair_s": 2.7179718017578125e-05,
+   "root_s": 4.430990219116211,
+   "server_s": 1.0969977378845215,
+   "total_s": 16.76054859161377
+  },
+  "peak_mem_gb": 5.822657024
+ },
+ "gwn_local|con": {
+  "s_per_run_60_rounds_projected": 31.618642125810897,
+  "parts_3_rounds_s": {
+   "local_s": 11.05294680595398,
+   "repair_s": 5.368656158447266,
+   "root_s": 4.455097436904907,
+   "server_s": 1.0715534687042236,
+   "total_s": 22.133049488067627
+  },
+  "peak_mem_gb": 5.854065152
+ }
+}

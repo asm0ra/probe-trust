@@ -1,0 +1,5 @@
+# key	url (pinned to a repo commit)	sha256 (HF LFS oid, HEAD + tree API 2026-11-28)	size_bytes	NO_SYSTEM	fixed_suffix
+qwen3	https://huggingface.co/unsloth/Qwen3-30B-A3B-Instruct-2507-GGUF/resolve/eea7b2be5805a5f151f8847ede8e5f9a9284bf77/Qwen3-30B-A3B-Instruct-2507-Q4_K_M.gguf	6c997b8af17debdfb01d890214400ccbab00db6acc0ba8da5de1cc906c4774d0	18556686752	0	0
+gemma2b	https://huggingface.co/bartowski/gemma-2-9b-it-GGUF/resolve/d731033f3dc4018261fd39896e50984d398b4ac5/gemma-2-9b-it-Q4_K_M.gguf	13b2a7b4115bbd0900162edcebe476da1ba1fc24e718e8b40d32f6e300f56dfe	5761057728	1	1
+mistral	https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf	1270d22c0fbb3d092fb725d4d96c457b7b687a5f5a715abe1e818da303e562b6	4372812000	1	0
+qwen25	https://huggingface.co/bartowski/Qwen2.5-14B-Instruct-GGUF/resolve/05244aa5d871c661c80082a15d3bce44714d068d/Qwen2.5-14B-Instruct-Q4_K_M.gguf	e47ad95dad6ff848b431053b375adb5d39321290ea2c638682577dafca87c008	8988110976	0	0

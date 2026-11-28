@@ -1,0 +1,548 @@
+{
+ "metr_la": {
+  "c_10_35 (current; HICOMP/Caltrans 35) delta=2.5": {
+   "n": 115806,
+   "share_of_windows": 0.09893729084774955,
+   "frac_any": 0.5981728062449269,
+   "mean_excess_mph": 3.0661227703094482,
+   "train_percentiles": [
+    0.4299018810646717,
+    8.620783867295495
+   ]
+  },
+  "c_10_35 (current; HICOMP/Caltrans 35) delta=5.0": {
+   "n": 115806,
+   "share_of_windows": 0.09893729084774955,
+   "frac_any": 0.4342348410272352,
+   "mean_excess_mph": 2.2679367065429688,
+   "train_percentiles": [
+    0.4299018810646717,
+    8.620783867295495
+   ]
+  },
+  "c_10_35 (current; HICOMP/Caltrans 35) delta=10.0": {
+   "n": 115806,
+   "share_of_windows": 0.09893729084774955,
+   "frac_any": 0.2342279329223011,
+   "mean_excess_mph": 1.332868218421936,
+   "train_percentiles": [
+    0.4299018810646717,
+    8.620783867295495
+   ]
+  },
+  "c_10_39 (23 CFR 490: 0.6*65) delta=2.5": {
+   "n": 135104,
+   "share_of_windows": 0.11542427631292294,
+   "frac_any": 0.5891313358597821,
+   "mean_excess_mph": 3.065753698348999,
+   "train_percentiles": [
+    0.4299018810646717,
+    10.154409931154117
+   ]
+  },
+  "c_10_39 (23 CFR 490: 0.6*65) delta=5.0": {
+   "n": 135104,
+   "share_of_windows": 0.11542427631292294,
+   "frac_any": 0.43057200378967314,
+   "mean_excess_mph": 2.2733893394470215,
+   "train_percentiles": [
+    0.4299018810646717,
+    10.154409931154117
+   ]
+  },
+  "c_10_39 (23 CFR 490: 0.6*65) delta=10.0": {
+   "n": 135104,
+   "share_of_windows": 0.11542427631292294,
+   "frac_any": 0.2377723827569872,
+   "mean_excess_mph": 1.3260531425476074,
+   "train_percentiles": [
+    0.4299018810646717,
+    10.154409931154117
+   ]
+  },
+  "c_10_40 (Caltrans bottleneck) delta=2.5": {
+   "n": 139287,
+   "share_of_windows": 0.11899796582483198,
+   "frac_any": 0.5890930237567038,
+   "mean_excess_mph": 3.077913999557495,
+   "train_percentiles": [
+    0.4299018810646717,
+    10.495451834986719
+   ]
+  },
+  "c_10_40 (Caltrans bottleneck) delta=5.0": {
+   "n": 139287,
+   "share_of_windows": 0.11899796582483198,
+   "frac_any": 0.4316770409298786,
+   "mean_excess_mph": 2.2828550338745117,
+   "train_percentiles": [
+    0.4299018810646717,
+    10.495451834986719
+   ]
+  },
+  "c_10_40 (Caltrans bottleneck) delta=10.0": {
+   "n": 139287,
+   "share_of_windows": 0.11899796582483198,
+   "frac_any": 0.2395916345387581,
+   "mean_excess_mph": 1.3277878761291504,
+   "train_percentiles": [
+    0.4299018810646717,
+    10.495451834986719
+   ]
+  },
+  "f_60_70 (current; Caltrans 60, CVC 22356 70) delta=2.5": {
+   "n": 754562,
+   "share_of_windows": 0.6446498459204152,
+   "frac_any": 0.3199684055120719,
+   "mean_excess_mph": 0.5815078616142273,
+   "train_percentiles": [
+    33.64208814441373,
+    99.47946007480891
+   ]
+  },
+  "f_60_70 (current; Caltrans 60, CVC 22356 70) delta=5.0": {
+   "n": 754562,
+   "share_of_windows": 0.6446498459204152,
+   "frac_any": 0.15269918177697792,
+   "mean_excess_mph": 0.32539308071136475,
+   "train_percentiles": [
+    33.64208814441373,
+    99.47946007480891
+   ]
+  },
+  "f_60_70 (current; Caltrans 60, CVC 22356 70) delta=10.0": {
+   "n": 754562,
+   "share_of_windows": 0.6446498459204152,
+   "frac_any": 0.036191856997834504,
+   "mean_excess_mph": 0.13921864330768585,
+   "train_percentiles": [
+    33.64208814441373,
+    99.47946007480891
+   ]
+  },
+  "f_60_65 (CVC 22349 65) delta=2.5": {
+   "n": 346033,
+   "share_of_windows": 0.29562861651312816,
+   "frac_any": 0.34955336629743405,
+   "mean_excess_mph": 0.7080674767494202,
+   "train_percentiles": [
+    33.64208814441373,
+    62.217834878299996
+   ]
+  },
+  "f_60_65 (CVC 22349 65) delta=5.0": {
+   "n": 346033,
+   "share_of_windows": 0.29562861651312816,
+   "frac_any": 0.17028433704299878,
+   "mean_excess_mph": 0.4150985777378082,
+   "train_percentiles": [
+    33.64208814441373,
+    62.217834878299996
+   ]
+  },
+  "f_60_65 (CVC 22349 65) delta=10.0": {
+   "n": 346033,
+   "share_of_windows": 0.29562861651312816,
+   "frac_any": 0.04626437362910474,
+   "mean_excess_mph": 0.19675247371196747,
+   "train_percentiles": [
+    33.64208814441373,
+    62.217834878299996
+   ]
+  },
+  "f_62.7_76.5 (Bickel et al. Table 1) delta=2.5": {
+   "n": 596011,
+   "share_of_windows": 0.5091939420708603,
+   "frac_any": 0.31150096223056284,
+   "mean_excess_mph": 0.5318416953086853,
+   "train_percentiles": [
+    47.0425109773947,
+    100.0
+   ]
+  },
+  "f_62.7_76.5 (Bickel et al. Table 1) delta=5.0": {
+   "n": 596011,
+   "share_of_windows": 0.5091939420708603,
+   "frac_any": 0.14665836704356128,
+   "mean_excess_mph": 0.28832265734672546,
+   "train_percentiles": [
+    47.0425109773947,
+    100.0
+   ]
+  },
+  "f_62.7_76.5 (Bickel et al. Table 1) delta=10.0": {
+   "n": 596011,
+   "share_of_windows": 0.5091939420708603,
+   "frac_any": 0.031871894981804025,
+   "mean_excess_mph": 0.11530067026615143,
+   "train_percentiles": [
+    47.0425109773947,
+    100.0
+   ]
+  }
+ },
+ "pems_bay": {
+  "c_10_35 (current; HICOMP/Caltrans 35) delta=2.5": {
+   "n": 135506,
+   "share_of_windows": 0.04009059184998794,
+   "frac_any": 0.3634230218588107,
+   "mean_excess_mph": 1.7426398992538452,
+   "train_percentiles": [
+    0.0790306940202273,
+    3.742428087761688
+   ]
+  },
+  "c_10_35 (current; HICOMP/Caltrans 35) delta=5.0": {
+   "n": 135506,
+   "share_of_windows": 0.04009059184998794,
+   "frac_any": 0.22829985388100896,
+   "mean_excess_mph": 1.2791754007339478,
+   "train_percentiles": [
+    0.0790306940202273,
+    3.742428087761688
+   ]
+  },
+  "c_10_35 (current; HICOMP/Caltrans 35) delta=10.0": {
+   "n": 135506,
+   "share_of_windows": 0.04009059184998794,
+   "frac_any": 0.13531504140038078,
+   "mean_excess_mph": 0.7452021837234497,
+   "train_percentiles": [
+    0.0790306940202273,
+    3.742428087761688
+   ]
+  },
+  "c_10_39 (23 CFR 490: 0.6*65) delta=2.5": {
+   "n": 164114,
+   "share_of_windows": 0.04855450969602026,
+   "frac_any": 0.3685669717391569,
+   "mean_excess_mph": 1.767634391784668,
+   "train_percentiles": [
+    0.0790306940202273,
+    4.570892430284934
+   ]
+  },
+  "c_10_39 (23 CFR 490: 0.6*65) delta=5.0": {
+   "n": 164114,
+   "share_of_windows": 0.04855450969602026,
+   "frac_any": 0.2361285447920348,
+   "mean_excess_mph": 1.2866129875183105,
+   "train_percentiles": [
+    0.0790306940202273,
+    4.570892430284934
+   ]
+  },
+  "c_10_39 (23 CFR 490: 0.6*65) delta=10.0": {
+   "n": 164114,
+   "share_of_windows": 0.04855450969602026,
+   "frac_any": 0.14104220237152224,
+   "mean_excess_mph": 0.7233642935752869,
+   "train_percentiles": [
+    0.0790306940202273,
+    4.570892430284934
+   ]
+  },
+  "c_10_40 (Caltrans bottleneck) delta=2.5": {
+   "n": 170663,
+   "share_of_windows": 0.050492086526755214,
+   "frac_any": 0.3701505305778054,
+   "mean_excess_mph": 1.7741718292236328,
+   "train_percentiles": [
+    0.0790306940202273,
+    4.7684101242620605
+   ]
+  },
+  "c_10_40 (Caltrans bottleneck) delta=5.0": {
+   "n": 170663,
+   "share_of_windows": 0.050492086526755214,
+   "frac_any": 0.2382121490891406,
+   "mean_excess_mph": 1.2884364128112793,
+   "train_percentiles": [
+    0.0790306940202273,
+    4.7684101242620605
+   ]
+  },
+  "c_10_40 (Caltrans bottleneck) delta=10.0": {
+   "n": 170663,
+   "share_of_windows": 0.050492086526755214,
+   "frac_any": 0.14230969805991925,
+   "mean_excess_mph": 0.7179720401763916,
+   "train_percentiles": [
+    0.0790306940202273,
+    4.7684101242620605
+   ]
+  },
+  "f_60_70 (current; Caltrans 60, CVC 22356 70) delta=2.5": {
+   "n": 2667406,
+   "share_of_windows": 0.789174540199024,
+   "frac_any": 0.062139771748282786,
+   "mean_excess_mph": 0.08493157476186752,
+   "train_percentiles": [
+    16.397823138753353,
+    95.62269481508883
+   ]
+  },
+  "f_60_70 (current; Caltrans 60, CVC 22356 70) delta=5.0": {
+   "n": 2667406,
+   "share_of_windows": 0.789174540199024,
+   "frac_any": 0.017887040817933228,
+   "mean_excess_mph": 0.043933283537626266,
+   "train_percentiles": [
+    16.397823138753353,
+    95.62269481508883
+   ]
+  },
+  "f_60_70 (current; Caltrans 60, CVC 22356 70) delta=10.0": {
+   "n": 2667406,
+   "share_of_windows": 0.789174540199024,
+   "frac_any": 0.005819511540425417,
+   "mean_excess_mph": 0.018935712054371834,
+   "train_percentiles": [
+    16.397823138753353,
+    95.62269481508883
+   ]
+  },
+  "f_60_65 (CVC 22349 65) delta=2.5": {
+   "n": 1069647,
+   "share_of_windows": 0.3164640776095823,
+   "frac_any": 0.06739513129097731,
+   "mean_excess_mph": 0.12118212878704071,
+   "train_percentiles": [
+    16.397823138753353,
+    46.325928823624324
+   ]
+  },
+  "f_60_65 (CVC 22349 65) delta=5.0": {
+   "n": 1069647,
+   "share_of_windows": 0.3164640776095823,
+   "frac_any": 0.023546085764742947,
+   "mean_excess_mph": 0.07006538659334183,
+   "train_percentiles": [
+    16.397823138753353,
+    46.325928823624324
+   ]
+  },
+  "f_60_65 (CVC 22349 65) delta=10.0": {
+   "n": 1069647,
+   "share_of_windows": 0.3164640776095823,
+   "frac_any": 0.008988011932908707,
+   "mean_excess_mph": 0.03298377990722656,
+   "train_percentiles": [
+    16.397823138753353,
+    46.325928823624324
+   ]
+  },
+  "f_62.7_76.5 (Bickel et al. Table 1) delta=2.5": {
+   "n": 2403954,
+   "share_of_windows": 0.7112300461982932,
+   "frac_any": 0.06175492542702564,
+   "mean_excess_mph": 0.07373890280723572,
+   "train_percentiles": [
+    27.401687545698845,
+    99.93647180497756
+   ]
+  },
+  "f_62.7_76.5 (Bickel et al. Table 1) delta=5.0": {
+   "n": 2403954,
+   "share_of_windows": 0.7112300461982932,
+   "frac_any": 0.016442494323934652,
+   "mean_excess_mph": 0.03477759286761284,
+   "train_percentiles": [
+    27.401687545698845,
+    99.93647180497756
+   ]
+  },
+  "f_62.7_76.5 (Bickel et al. Table 1) delta=10.0": {
+   "n": 2403954,
+   "share_of_windows": 0.7112300461982932,
+   "frac_any": 0.0046768781765374875,
+   "mean_excess_mph": 0.013606084510684013,
+   "train_percentiles": [
+    27.401687545698845,
+    99.93647180497756
+   ]
+  }
+ },
+ "pemsd7m": {
+  "c_10_35 (current; HICOMP/Caltrans 35) delta=2.5": {
+   "n": 60897,
+   "share_of_windows": 0.10594688824401345,
+   "frac_any": 0.40217087869681595,
+   "mean_excess_mph": 1.40863037109375,
+   "train_percentiles": [
+    0.22058387230760104,
+    9.239106786131055
+   ]
+  },
+  "c_10_35 (current; HICOMP/Caltrans 35) delta=5.0": {
+   "n": 60897,
+   "share_of_windows": 0.10594688824401345,
+   "frac_any": 0.23610358474144869,
+   "mean_excess_mph": 0.9253066182136536,
+   "train_percentiles": [
+    0.22058387230760104,
+    9.239106786131055
+   ]
+  },
+  "c_10_35 (current; HICOMP/Caltrans 35) delta=10.0": {
+   "n": 60897,
+   "share_of_windows": 0.10594688824401345,
+   "frac_any": 0.10903656994597435,
+   "mean_excess_mph": 0.45503395795822144,
+   "train_percentiles": [
+    0.22058387230760104,
+    9.239106786131055
+   ]
+  },
+  "c_10_39 (23 CFR 490: 0.6*65) delta=2.5": {
+   "n": 72522,
+   "share_of_windows": 0.12617173636192822,
+   "frac_any": 0.4054355919583023,
+   "mean_excess_mph": 1.467249870300293,
+   "train_percentiles": [
+    0.22058387230760104,
+    11.000267014774817
+   ]
+  },
+  "c_10_39 (23 CFR 490: 0.6*65) delta=5.0": {
+   "n": 72522,
+   "share_of_windows": 0.12617173636192822,
+   "frac_any": 0.2440087145969499,
+   "mean_excess_mph": 0.9671602249145508,
+   "train_percentiles": [
+    0.22058387230760104,
+    11.000267014774817
+   ]
+  },
+  "c_10_39 (23 CFR 490: 0.6*65) delta=10.0": {
+   "n": 72522,
+   "share_of_windows": 0.12617173636192822,
+   "frac_any": 0.11549598742450566,
+   "mean_excess_mph": 0.4674452841281891,
+   "train_percentiles": [
+    0.22058387230760104,
+    11.000267014774817
+   ]
+  },
+  "c_10_40 (Caltrans bottleneck) delta=2.5": {
+   "n": 75237,
+   "share_of_windows": 0.13089521701914444,
+   "frac_any": 0.40630274997674015,
+   "mean_excess_mph": 1.4818493127822876,
+   "train_percentiles": [
+    0.22058387230760104,
+    11.428974069898533
+   ]
+  },
+  "c_10_40 (Caltrans bottleneck) delta=5.0": {
+   "n": 75237,
+   "share_of_windows": 0.13089521701914444,
+   "frac_any": 0.24594282068663026,
+   "mean_excess_mph": 0.9778105616569519,
+   "train_percentiles": [
+    0.22058387230760104,
+    11.428974069898533
+   ]
+  },
+  "c_10_40 (Caltrans bottleneck) delta=10.0": {
+   "n": 75237,
+   "share_of_windows": 0.13089521701914444,
+   "frac_any": 0.11699031061844571,
+   "mean_excess_mph": 0.4703443944454193,
+   "train_percentiles": [
+    0.22058387230760104,
+    11.428974069898533
+   ]
+  },
+  "f_60_70 (current; Caltrans 60, CVC 22356 70) delta=2.5": {
+   "n": 347047,
+   "share_of_windows": 0.6037826120239115,
+   "frac_any": 0.11945067959094878,
+   "mean_excess_mph": 0.2064804881811142,
+   "train_percentiles": [
+    29.986451472537034,
+    91.31455329417116
+   ]
+  },
+  "f_60_70 (current; Caltrans 60, CVC 22356 70) delta=5.0": {
+   "n": 347047,
+   "share_of_windows": 0.6037826120239115,
+   "frac_any": 0.03856250018009088,
+   "mean_excess_mph": 0.1167580634355545,
+   "train_percentiles": [
+    29.986451472537034,
+    91.31455329417116
+   ]
+  },
+  "f_60_70 (current; Caltrans 60, CVC 22356 70) delta=10.0": {
+   "n": 347047,
+   "share_of_windows": 0.6037826120239115,
+   "frac_any": 0.01472711188974404,
+   "mean_excess_mph": 0.05596580728888512,
+   "train_percentiles": [
+    29.986451472537034,
+    91.31455329417116
+   ]
+  },
+  "f_60_65 (CVC 22349 65) delta=2.5": {
+   "n": 185183,
+   "share_of_windows": 0.3221761762597688,
+   "frac_any": 0.11036110226100668,
+   "mean_excess_mph": 0.24616120755672455,
+   "train_percentiles": [
+    29.986451472537034,
+    58.71659842955754
+   ]
+  },
+  "f_60_65 (CVC 22349 65) delta=5.0": {
+   "n": 185183,
+   "share_of_windows": 0.3221761762597688,
+   "frac_any": 0.04350291333437734,
+   "mean_excess_mph": 0.15221212804317474,
+   "train_percentiles": [
+    29.986451472537034,
+    58.71659842955754
+   ]
+  },
+  "f_60_65 (CVC 22349 65) delta=10.0": {
+   "n": 185183,
+   "share_of_windows": 0.3221761762597688,
+   "frac_any": 0.019488829968193625,
+   "mean_excess_mph": 0.0750097706913948,
+   "train_percentiles": [
+    29.986451472537034,
+    58.71659842955754
+   ]
+  },
+  "f_62.7_76.5 (Bickel et al. Table 1) delta=2.5": {
+   "n": 322045,
+   "share_of_windows": 0.5602848354523755,
+   "frac_any": 0.1300967256128802,
+   "mean_excess_mph": 0.1849098801612854,
+   "train_percentiles": [
+    40.05018888822959,
+    99.86955833778359
+   ]
+  },
+  "f_62.7_76.5 (Bickel et al. Table 1) delta=5.0": {
+   "n": 322045,
+   "share_of_windows": 0.5602848354523755,
+   "frac_any": 0.03787358909469173,
+   "mean_excess_mph": 0.09212864190340042,
+   "train_percentiles": [
+    40.05018888822959,
+    99.86955833778359
+   ]
+  },
+  "f_62.7_76.5 (Bickel et al. Table 1) delta=10.0": {
+   "n": 322045,
+   "share_of_windows": 0.5602848354523755,
+   "frac_any": 0.011218929031657067,
+   "mean_excess_mph": 0.041214942932128906,
+   "train_percentiles": [
+    40.05018888822959,
+    99.86955833778359
+   ]
+  }
+ }
+}

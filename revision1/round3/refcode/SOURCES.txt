@@ -1,0 +1,11 @@
+Papers read (PDF text), then removed from this synced folder to keep it small; SHA256SUMS.txt holds the hashes of the downloaded PDFs and notebooks.
+https://arxiv.org/pdf/2012.13995  (FLTrust)
+https://arxiv.org/pdf/1808.04866 ; https://www.usenix.org/system/files/raid20-fung.pdf  (FoolsGold)
+https://arxiv.org/pdf/2101.02281v5  (FLAME)
+https://proceedings.mlr.press/v119/xie20c/xie20c.pdf ; https://arxiv.org/pdf/1903.07020  (Zeno++)
+https://arxiv.org/pdf/2404.11905  (FedMID)
+https://arxiv.org/pdf/1911.11815  (Fang et al.)
+https://www.ndss-symposium.org/wp-content/uploads/ndss2021_6C-3_24498_paper.pdf  (Shejwalkar and Houmansadr)
+Notebooks (removed): https://github.com/vrt1shjwlkr/NDSS21-Model-Poisoning at f2879cd5eade97f02ebbaa795c63067a53de7979
+  (ext/ndss21/<dir>_<name>.ipynb = <dir>/<name>.ipynb; femnist-mkrum.ipynb = femnist/release-fedsgd-femnist-mkrum-OUR-AGR.ipynb)
+ext/ keeps small third-party source files (untrusted, read only, never run; their own licences apply).
