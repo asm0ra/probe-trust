@@ -1,0 +1,62 @@
+{
+ "median": {
+  "trials": 60,
+  "max_abs_diff": 0.7739632229775059,
+  "n_over_1e-8": 30
+ },
+ "median_vs_byzfl": {
+  "trials": 60,
+  "max_abs_diff": 0.7739632229775059,
+  "n_over_1e-8": 30
+ },
+ "trimmed": {
+  "trials": 60,
+  "max_abs_diff": 1.7763568394002505e-15,
+  "n_over_1e-8": 0
+ },
+ "trimmed_vs_byzfl": {
+  "trials": 60,
+  "max_abs_diff": 1.7763568394002505e-15,
+  "n_over_1e-8": 0
+ },
+ "krum": {
+  "trials": 60,
+  "max_abs_diff": 1.3322676295501878e-15,
+  "n_over_1e-8": 0
+ },
+ "krum_vs_byzfl": {
+  "trials": 60,
+  "max_abs_diff": 0.14947134493935144,
+  "n_over_1e-8": 1
+ },
+ "bulyan": {
+  "trials": 60,
+  "max_abs_diff": 8.881784197001252e-16,
+  "n_over_1e-8": 0
+ },
+ "normbound": {
+  "trials": 60,
+  "max_abs_diff": 2.220446049250313e-15,
+  "n_over_1e-8": 0
+ },
+ "foolsgold_weights": {
+  "trials": 60,
+  "max_abs_diff": 5.440092820663267e-15,
+  "n_over_1e-8": 0
+ },
+ "fltrust": {
+  "trials": 60,
+  "max_abs_diff": 2.220446049250313e-15,
+  "n_over_1e-8": 0
+ },
+ "median_n_even": {
+  "trials": 30,
+  "max_abs_diff": 0.7739632229775059,
+  "n_over_1e-8": 30
+ },
+ "median_n_odd": {
+  "trials": 30,
+  "max_abs_diff": 0.0,
+  "n_over_1e-8": 0
+ }
+}

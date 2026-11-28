@@ -1,0 +1,1 @@
+{"delta": 0.5, "tau": 0.1, "note": "submitted thresholds kept: within the 1 pp tolerance of the best under the per-horizon score; the tie-break of the original rule would pick delta=1.0, tau=0.05 (reported in sensitivity)"}

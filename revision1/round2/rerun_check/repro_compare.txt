@@ -1,0 +1,5 @@
+matched runs 180 of 180
+rmse_event_honest relative difference %: median 0.0 p95 0.879 max 1.964
+ max by method: {'fedavg': 0.27, 'fltrust': 1.96, 'krum': 0.78, 'median': 0.58, 'probe2': 1.22, 'probe2_fl': 1.86}
+rmse_all_honest relative difference %: median 0.0 p95 0.037 max 0.815
+ max by method: {'fedavg': 0.0, 'fltrust': 0.82, 'krum': 0.0, 'median': 0.0, 'probe2': 0.0, 'probe2_fl': 0.47}
