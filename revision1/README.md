@@ -37,5 +37,6 @@ Table numbers refer to the revised manuscript.
 | Tables 23-24, S7-S14 | `strong/` (`report.py`, `compact.py`, `extra_report.py`) |
 | Table 2 | `empirics/an_proposition.py` |
 | Tables 25-27, S15-S18 | `empirics/` (`an_violations.py`, `an_harm.py`, `an_events.py`, `an_incidents.py`, `an_timing.py`, `make_tables.py`) |
+| Tables S47-S48 (second review round) | `journal_round2/gen_r2_tables.py` |
 
 Paths: the simulator expects the traffic datasets under `data/` next to `src/` (see `src/data.py`). The LLM scripts read the cached answers in `../agentic/` and `llm_rerun/`; model weights are identified by hashes in `llm_rerun/manifest.json`.
